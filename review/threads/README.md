@@ -1,0 +1,5 @@
+# Local team-size sweep
+
+From the lab root: python -B review/threads/run.py (Windows LLVM-MinGW g++, OpenMP, CPU dependencies of the original FPcompress port, local Fresh arrays and review/modern/summary.json). The runner reuses the same codec components. It checks every length against the earlier native comparison and byte-compares all 240 round trips including warm-ups. Run python -B review/threads/run.py --check to recompute batch rates without the inputs.
+
+Fresh four only. Within each input the 15 method/team combinations are shuffled (seed 3131); each combination runs in a new process. Entry zero is a full warm-up, then three measured pairs, with buffers reused within each process. SieveFP uses the checked parallel interface at every team size, including one. Encoding immediately precedes decoding; startup, input I/O and output verification are excluded. Times are seconds. Batch GB/s = total raw decimal GB / sum of per-input median times. Dynamic team resizing is disabled. No CPU pinning, host isolation or hardware counter attribution. This is not a new server run and not a substitute for 44-array timings.

@@ -1,0 +1,74 @@
+=== SieveFP-v3.1 Linux/Server TPDS Suite ===
+Tag=matrix_clang_native Compiler=clang-18.1 ISA=AVX512 MaxThreads=128 Datasets=7
+
+--- Dataset [1/7] astro_mhd_f64 (f64, 548.5 MB) ---
+  SieveFP_v31_SF04   T=  1 CR=36.865 Enc=3.93 GB/s Dec=10.08 GB/s (det=OK)
+  SieveFP_v31_SF04   T= 64 CR=36.865 Enc=92.83 GB/s Dec=135.67 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T=  1 CR=29.494 Enc=1.94 GB/s Dec=7.41 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=29.494 Enc=17.07 GB/s Dec=35.79 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T=  1 CR=28.730 Enc=2.54 GB/s Dec=7.06 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=28.730 Enc=89.26 GB/s Dec=162.93 GB/s (det=OK)
+  Zstd3_MT_4M        T=  1 CR=29.875 Enc=2.70 GB/s Dec=11.18 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=29.875 Enc=53.88 GB/s Dec=140.71 GB/s (det=OK)
+
+--- Dataset [2/7] wave_f32 (f32, 536.9 MB) ---
+  SieveFP_v31_SF04   T=  1 CR=2.852 Enc=0.62 GB/s Dec=1.73 GB/s (det=OK)
+  SieveFP_v31_SF04   T= 64 CR=2.852 Enc=27.04 GB/s Dec=84.26 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T=  1 CR=1.734 Enc=0.69 GB/s Dec=3.57 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=1.734 Enc=7.52 GB/s Dec=29.25 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T=  1 CR=1.406 Enc=0.73 GB/s Dec=3.99 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=1.406 Enc=18.26 GB/s Dec=110.63 GB/s (det=OK)
+  Zstd3_MT_4M        T=  1 CR=1.253 Enc=0.28 GB/s Dec=1.53 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=1.253 Enc=6.15 GB/s Dec=80.97 GB/s (det=OK)
+
+--- Dataset [3/7] hdr_night_f32 (f32, 536.9 MB) ---
+  SieveFP_v31_SF04   T=  1 CR=3.903 Enc=0.46 GB/s Dec=2.18 GB/s (det=OK)
+  SieveFP_v31_SF04   T= 64 CR=3.903 Enc=22.56 GB/s Dec=101.30 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T=  1 CR=3.645 Enc=0.54 GB/s Dec=2.35 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=3.645 Enc=9.40 GB/s Dec=30.28 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T=  1 CR=3.494 Enc=0.58 GB/s Dec=1.95 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=3.494 Enc=23.28 GB/s Dec=108.02 GB/s (det=OK)
+  Zstd3_MT_4M        T=  1 CR=2.839 Enc=0.21 GB/s Dec=1.36 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=2.839 Enc=7.23 GB/s Dec=59.37 GB/s (det=OK)
+
+--- Dataset [4/7] nyc_taxi2015_f64 (f64, 713.9 MB) ---
+  SieveFP_v31_SF04   T=  1 CR=4.488 Enc=0.30 GB/s Dec=1.41 GB/s (det=OK)
+  SieveFP_v31_SF04   T= 64 CR=4.488 Enc=16.52 GB/s Dec=73.83 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T=  1 CR=2.493 Enc=0.23 GB/s Dec=1.19 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=2.493 Enc=6.51 GB/s Dec=28.04 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T=  1 CR=2.175 Enc=0.20 GB/s Dec=1.00 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=2.175 Enc=9.77 GB/s Dec=60.60 GB/s (det=OK)
+  Zstd3_MT_4M        T=  1 CR=2.919 Enc=0.21 GB/s Dec=1.20 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=2.919 Enc=7.88 GB/s Dec=62.25 GB/s (det=OK)
+
+--- Dataset [5/7] msg_bt_f64 (f64, 266.4 MB) ---
+  SieveFP_v31_SF04   T=  1 CR=1.333 Enc=0.84 GB/s Dec=2.68 GB/s (det=OK)
+  SieveFP_v31_SF04   T= 64 CR=1.333 Enc=28.54 GB/s Dec=92.77 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T=  1 CR=1.376 Enc=0.44 GB/s Dec=4.93 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=1.376 Enc=4.75 GB/s Dec=19.83 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T=  1 CR=1.319 Enc=0.31 GB/s Dec=4.79 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=1.319 Enc=11.13 GB/s Dec=109.82 GB/s (det=OK)
+  Zstd3_MT_4M        T=  1 CR=1.125 Enc=0.29 GB/s Dec=1.58 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=1.125 Enc=4.71 GB/s Dec=80.23 GB/s (det=OK)
+
+--- Dataset [6/7] db_food_f64 (f64, 41.7 MB) ---
+  SieveFP_v31_SF04   T=  1 CR=2.548 Enc=0.34 GB/s Dec=3.17 GB/s (det=OK)
+  SieveFP_v31_SF04   T= 64 CR=2.548 Enc=13.45 GB/s Dec=97.85 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T=  1 CR=2.505 Enc=0.53 GB/s Dec=2.27 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=2.505 Enc=2.53 GB/s Dec=10.70 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T=  1 CR=2.407 Enc=0.57 GB/s Dec=1.58 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=2.407 Enc=17.31 GB/s Dec=79.05 GB/s (det=OK)
+  Zstd3_MT_4M        T=  1 CR=2.042 Enc=0.20 GB/s Dec=0.77 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=2.042 Enc=1.77 GB/s Dec=6.98 GB/s (det=OK)
+
+--- Dataset [7/7] blind3_sci_copper_d2x_f32 (f32, 357.7 MB) ---
+  SieveFP_v31_SF04   T=  1 CR=2.175 Enc=0.62 GB/s Dec=2.37 GB/s (det=OK)
+  SieveFP_v31_SF04   T= 64 CR=2.175 Enc=22.91 GB/s Dec=92.60 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T=  1 CR=1.425 Enc=0.66 GB/s Dec=4.47 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=1.425 Enc=5.50 GB/s Dec=23.94 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T=  1 CR=1.336 Enc=0.91 GB/s Dec=3.10 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=1.336 Enc=18.73 GB/s Dec=106.20 GB/s (det=OK)
+  Zstd3_MT_4M        T=  1 CR=1.149 Enc=0.47 GB/s Dec=1.59 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=1.149 Enc=5.37 GB/s Dec=63.60 GB/s (det=OK)
+
+Saved TPDS server benchmark results to server_out/matrix_clang_native.json

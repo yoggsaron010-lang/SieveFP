@@ -1,0 +1,21 @@
+{
+  "preregistered_at": "2026-12-11",
+  "benchmark": "FCBench (VLDB 2024, hipdac-lab/FCBench)",
+  "rule": "DEV datasets are used for SOTA Pareto measurement, codec design, and ablations. HOLDOUT datasets are strictly untouched until codec design & parameters are 100% frozen.",
+  "dev": [
+    {"name": "citytemp_f32",     "domain": "TS",  "dtype": "f32", "dims": [2906326],          "gdrive_id": "1S6MN7A0BxbQJ0MWZWF7HPdFn2-O6fLlb"},
+    {"name": "hst_wfc3_ir_f32",  "domain": "OBS", "dtype": "f32", "dims": [2484, 2417],       "gdrive_id": "1IqngOcGb-Kd8_3qevjwIp3oR88xHTJLM"},
+    {"name": "turbulence_f32",   "domain": "HPC", "dtype": "f32", "dims": [256, 256, 256],    "gdrive_id": "11MNFi9pGpU9IDw1QSZrA-y2oY5xPNyzs"},
+    {"name": "num_brain_f64",    "domain": "HPC", "dtype": "f64", "dims": [17730000],         "gdrive_id": "1D2WEJonO3GWQwAQxSokO6Pn4kffalhCy"},
+    {"name": "spitzer_irac_f32", "domain": "OBS", "dtype": "f32", "dims": [6456, 6389],       "gdrive_id": "167QBkioAKm0lDUn9PaVsCG-5mPxpawSI"},
+    {"name": "msg_bt_f64",       "domain": "HPC", "dtype": "f64", "dims": [33298679],         "gdrive_id": "15S7iTr_Yoo6oVv5TOemah0wP1K7VX5R1"}
+  ],
+  "holdout_locked": [
+    {"name": "rsim_f32",          "domain": "HPC", "dtype": "f32", "dims": [2048, 11509],     "gdrive_id": "1C6opL2ZyJyU4074uc9T9eJBnyTvhW16-"},
+    {"name": "h3d_temp_f32",      "domain": "HPC", "dtype": "f32", "dims": [100, 500, 500],   "gdrive_id": "1h48gO2JNCNWMVaEPsIHPBkNllgtHDzcf"},
+    {"name": "hst_wfc3_uvis_f32", "domain": "OBS", "dtype": "f32", "dims": [5329, 5110],      "gdrive_id": "11CSs6GMg6H_IIXGd_Rzrg6AjbC4fNLrB"},
+    {"name": "num_control_f64",   "domain": "HPC", "dtype": "f64", "dims": [19938093],        "gdrive_id": "13Lpx_S0W4K5hBMOvyW61PFUOv9BXGOMN"},
+    {"name": "jw_mirimage_f32",   "domain": "OBS", "dtype": "f32", "dims": [40, 1024, 1032],  "gdrive_id": "1SIB0wg5SmH0L3i8neoIwLHazuykwcNYK"},
+    {"name": "wesad_chest_f64",   "domain": "TS",  "dtype": "f64", "dims": [4255300, 8],      "gdrive_id": "1v1Mz4ka_kmwFF5Bcb7QXg8pAYZ43_Ptv"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": "SieveFP-v3.1 (SF04) Frozen Release",
+  "wire_format": "SF04 (100% bidirectional wire-compatible with frozen SieveFP-v3.0 SF04 and backward-compatible with SF03)",
+  "files": {
+    "src/sievefp_v31/sieve_bitpack.hpp": {
+      "bytes": 13330,
+      "sha256": "e1bec97811c7368ad81ae57adadfa1116739e672ecbe279b77f0c786e48fa7b0"
+    },
+    "src/sievefp_v31/sieve_rans.hpp": {
+      "bytes": 27489,
+      "sha256": "dbeff9ba7195e09d1dbb4662cac5388a6e81acb777f888cf92d0c5d334a7c848"
+    },
+    "src/sievefp_v31/sieve_codec.hpp": {
+      "bytes": 169691,
+      "sha256": "2b7e4c5abed9e6a77a3c47f6ac59a40aeb8e523726666d461099c51da46f336d"
+    }
+  }
+}

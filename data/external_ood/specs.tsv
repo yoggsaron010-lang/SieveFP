@@ -1,0 +1,15 @@
+db_arade4_f64	DB_CLEAN	f64	data/external_ood/db_arade4_f64.bin	9888775
+db_cms1_f64	DB_CLEAN	f64	data/external_ood/db_cms1_f64.bin	9287876
+db_cms9_f64	DB_CLEAN	f64	data/external_ood/db_cms9_f64.bin	9287876
+db_cms25_f64	DB_CLEAN	f64	data/external_ood/db_cms25_f64.bin	9287876
+db_gov10_f64	DB_CLEAN	f64	data/external_ood/db_gov10_f64.bin	11387079
+db_gov26_f64	DB_SPARSE	f64	data/external_ood/db_gov26_f64.bin	11387079
+db_gov40_f64	DB_SPARSE	f64	data/external_ood/db_gov40_f64.bin	11387079
+db_rent_c99_f64	DB_CLEAN	f64	data/external_ood/db_rent_c99_f64.bin	399545
+db_food_f64	DB_CLEAN	f64	data/external_ood/db_food_f64.bin	5216593
+db_corp_f64	DB_CLEAN	f64	data/external_ood/db_corp_f64.bin	741723
+db_citymax_f64	DB_CLEAN	f64	data/external_ood/db_citymax_f64.bin	912657
+db_euro2016_f64	DB_CLEAN	f64	data/external_ood/db_euro2016_f64.bin	1943450
+sci_exaalt_xx_f32	SCI	f32	data/external_ood/sci_exaalt_xx_f32.bin	2869440
+sci_exaalt_zz_f32	SCI	f32	data/external_ood/sci_exaalt_zz_f32.bin	2869440
+sci_qmcpack_einspline_f32	SCI	f32	data/external_ood/sci_qmcpack_einspline_f32.bin	7935,69,288

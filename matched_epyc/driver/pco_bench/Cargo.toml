@@ -1,0 +1,11 @@
+[package]
+name = "pco-matched-bench"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "pco_matched_bench"
+path = "src/bin/pco_matched_bench.rs"
+
+[dependencies]
+pco = "=1.1.0"

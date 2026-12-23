@@ -1,0 +1,4 @@
+fresh_ligo_gw150914_h1_f64	LIGO_GWOSC	f64	data/fresh_ood_v311/fresh_ligo_gw150914_h1_f64.bin	16777216
+fresh_uci_household_power_f64	UCI_SMARTMETER	f64	data/fresh_ood_v311/fresh_uci_household_power_f64.bin	2049280,7
+fresh_copernicus_alps_dem_f32	ESA_COPERNICUS	f32	data/fresh_ood_v311/fresh_copernicus_alps_dem_f32.bin	3600,3600
+fresh_uci_yearmsd_timbre_f64	UCI_YEARMSD	f64	data/fresh_ood_v311/fresh_uci_yearmsd_timbre_f64.bin	515345,90

@@ -1,0 +1,177 @@
+{
+  "preregistered_at": "2026-12-11",
+  "benchmark": "FCBench (VLDB 2024)",
+  "version": "v2",
+  "substitution_note": "Prior to running any blind evaluation, the 3 TPC DB links (tpch_order_f64, tpcds_web_f32, tpcds_catalog_f32) returned HTTP 404 Not Found from upstream FCBench Google Drive and were transparently substituted with 3 live, previously untouched FCBench datasets (astro_pt_f64, nyc_taxi2015_f64, spain_gas_price_f64).",
+  "rule": "v1 dev (6) and v1 holdout_locked (6) are transparently consolidated into dev_12 after completing v1 evaluation. external_blind_10 (10 previously untouched FCBench datasets spanning HPC, TS/Tabular, and OBS) is locked before running SieveFP-v2. Zero parameter tuning or algorithm changes are permitted once external_blind_10 is downloaded or touched.",
+  "dev_12": [
+    {
+      "name": "citytemp_f32",
+      "source_split": "v1_dev",
+      "domain": "TS",
+      "dtype": "f32",
+      "dims": [2906326],
+      "gdrive_id": "1S6MN7A0BxbQJ0MWZWF7HPdFn2-O6fLlb"
+    },
+    {
+      "name": "hst_wfc3_ir_f32",
+      "source_split": "v1_dev",
+      "domain": "OBS",
+      "dtype": "f32",
+      "dims": [2484, 2417],
+      "gdrive_id": "1IqngOcGb-Kd8_3qevjwIp3oR88xHTJLM"
+    },
+    {
+      "name": "turbulence_f32",
+      "source_split": "v1_dev",
+      "domain": "HPC",
+      "dtype": "f32",
+      "dims": [256, 256, 256],
+      "gdrive_id": "11MNFi9pGpU9IDw1QSZrA-y2oY5xPNyzs"
+    },
+    {
+      "name": "num_brain_f64",
+      "source_split": "v1_dev",
+      "domain": "HPC",
+      "dtype": "f64",
+      "dims": [17730000],
+      "gdrive_id": "1D2WEJonO3GWQwAQxSokO6Pn4kffalhCy"
+    },
+    {
+      "name": "spitzer_irac_f32",
+      "source_split": "v1_dev",
+      "domain": "OBS",
+      "dtype": "f32",
+      "dims": [6456, 6389],
+      "gdrive_id": "167QBkioAKm0lDUn9PaVsCG-5mPxpawSI"
+    },
+    {
+      "name": "msg_bt_f64",
+      "source_split": "v1_dev",
+      "domain": "HPC",
+      "dtype": "f64",
+      "dims": [33298679],
+      "gdrive_id": "15S7iTr_Yoo6oVv5TOemah0wP1K7VX5R1"
+    },
+    {
+      "name": "rsim_f32",
+      "source_split": "v1_holdout",
+      "domain": "HPC",
+      "dtype": "f32",
+      "dims": [2048, 11509],
+      "gdrive_id": "1C6opL2ZyJyU4074uc9T9eJBnyTvhW16-"
+    },
+    {
+      "name": "h3d_temp_f32",
+      "source_split": "v1_holdout",
+      "domain": "HPC",
+      "dtype": "f32",
+      "dims": [100, 500, 500],
+      "gdrive_id": "1h48gO2JNCNWMVaEPsIHPBkNllgtHDzcf"
+    },
+    {
+      "name": "hst_wfc3_uvis_f32",
+      "source_split": "v1_holdout",
+      "domain": "OBS",
+      "dtype": "f32",
+      "dims": [5329, 5110],
+      "gdrive_id": "11CSs6GMg6H_IIXGd_Rzrg6AjbC4fNLrB"
+    },
+    {
+      "name": "num_control_f64",
+      "source_split": "v1_holdout",
+      "domain": "HPC",
+      "dtype": "f64",
+      "dims": [19938093],
+      "gdrive_id": "13Lpx_S0W4K5hBMOvyW61PFUOv9BXGOMN"
+    },
+    {
+      "name": "jw_mirimage_f32",
+      "source_split": "v1_holdout",
+      "domain": "OBS",
+      "dtype": "f32",
+      "dims": [40, 1024, 1032],
+      "gdrive_id": "1SIB0wg5SmH0L3i8neoIwLHazuykwcNYK"
+    },
+    {
+      "name": "wesad_chest_f64",
+      "source_split": "v1_holdout",
+      "domain": "TS",
+      "dtype": "f64",
+      "dims": [4255300, 8],
+      "gdrive_id": "1v1Mz4ka_kmwFF5Bcb7QXg8pAYZ43_Ptv"
+    }
+  ],
+  "external_blind_10": [
+    {
+      "name": "wave_f32",
+      "domain": "HPC",
+      "dtype": "f32",
+      "dims": [512, 512, 512],
+      "gdrive_id": "1jokNzOoEHOrXpCw8glhGzA_1lJxedKx2"
+    },
+    {
+      "name": "astro_mhd_f64",
+      "domain": "HPC",
+      "dtype": "f64",
+      "dims": [130, 514, 1026],
+      "gdrive_id": "1gp2pUEtr8FP3g7hbu4EhDYtTyg2eVoBr"
+    },
+    {
+      "name": "ts_gas_f32",
+      "domain": "TS",
+      "dtype": "f32",
+      "dims": [76863200],
+      "gdrive_id": "1P2rLx16bVLJZEdnwGYipXk0aHlkOJtQl"
+    },
+    {
+      "name": "phone_gyro_f64",
+      "domain": "TS",
+      "dtype": "f64",
+      "dims": [13932632, 3],
+      "gdrive_id": "18WPrgYKUKg1vOuKatDgAQu7_2iDQ6EnK"
+    },
+    {
+      "name": "solar_wind_f32",
+      "domain": "TS",
+      "dtype": "f32",
+      "dims": [7571081, 14],
+      "gdrive_id": "1sVAEV0wLdfrrXFm6uQKvYU0412vKlaQa"
+    },
+    {
+      "name": "acs_wht_f32",
+      "domain": "OBS",
+      "dtype": "f32",
+      "dims": [7500, 7500],
+      "gdrive_id": "1i0AK1sLjYBnISDU9e8_FbV0OsowExHV3"
+    },
+    {
+      "name": "hdr_night_f32",
+      "domain": "OBS",
+      "dtype": "f32",
+      "dims": [8192, 16384],
+      "gdrive_id": "1zgHWgF3xYTeQXHY04P6vewcgzMgsQQrZ"
+    },
+    {
+      "name": "astro_pt_f64",
+      "domain": "HPC",
+      "dtype": "f64",
+      "dims": [512, 256, 640],
+      "gdrive_id": "1ZI6h-8OOW2h7DG9L4P9tIGrUo_KBMH2R"
+    },
+    {
+      "name": "nyc_taxi2015_f64",
+      "domain": "TS",
+      "dtype": "f64",
+      "dims": [12748986, 7],
+      "gdrive_id": "1ODXvl_gsohxv4z29aNfL0gk458fiZYYO"
+    },
+    {
+      "name": "spain_gas_price_f64",
+      "domain": "TS",
+      "dtype": "f64",
+      "dims": [36942486, 3],
+      "gdrive_id": "1n4ihLBaIbQji2iMjlAzTDL1_ryhG6E5z"
+    }
+  ]
+}

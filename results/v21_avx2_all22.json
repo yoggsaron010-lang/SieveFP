@@ -1,0 +1,115 @@
+{
+  "isa": "AVX2_ONLY",
+  "datasets": [
+    {"name": "citytemp_f32", "split": "v1_dev", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 2863942, "cr": 4.0592, "comp_gbs": 0.845391, "decomp_gbs": 2.46205, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 3572856, "cr": 3.25378, "comp_gbs": 1.50542, "decomp_gbs": 4.32795, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 2861980, "cr": 4.06198, "comp_gbs": 0.667362, "decomp_gbs": 1.17442, "bit_exact": true}
+    ]},
+    {"name": "hst_wfc3_ir_f32", "split": "v1_dev", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 11110284, "cr": 2.16154, "comp_gbs": 1.16762, "decomp_gbs": 3.09384, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 12223406, "cr": 1.9647, "comp_gbs": 2.17477, "decomp_gbs": 4.91241, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 11108248, "cr": 2.16194, "comp_gbs": 0.951007, "decomp_gbs": 1.59941, "bit_exact": true}
+    ]},
+    {"name": "turbulence_f32", "split": "v1_dev", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 48202425, "cr": 1.39223, "comp_gbs": 0.754715, "decomp_gbs": 2.08221, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 54373259, "cr": 1.23423, "comp_gbs": 1.45734, "decomp_gbs": 3.54887, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 48167870, "cr": 1.39323, "comp_gbs": 0.609195, "decomp_gbs": 1.04862, "bit_exact": true}
+    ]},
+    {"name": "num_brain_f64", "split": "v1_dev", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 113422574, "cr": 1.25054, "comp_gbs": 1.22412, "decomp_gbs": 3.21533, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 124153597, "cr": 1.14246, "comp_gbs": 2.42899, "decomp_gbs": 4.70957, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 113448116, "cr": 1.25026, "comp_gbs": 1.01015, "decomp_gbs": 1.83735, "bit_exact": true}
+    ]},
+    {"name": "spitzer_irac_f32", "split": "v1_dev", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 116184965, "cr": 1.42006, "comp_gbs": 0.775525, "decomp_gbs": 2.7128, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 133171087, "cr": 1.23893, "comp_gbs": 1.30205, "decomp_gbs": 6.66649, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 116113657, "cr": 1.42093, "comp_gbs": 0.657115, "decomp_gbs": 1.60977, "bit_exact": true}
+    ]},
+    {"name": "msg_bt_f64", "split": "v1_dev", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 208334308, "cr": 1.27866, "comp_gbs": 1.21287, "decomp_gbs": 2.89995, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 236176170, "cr": 1.12793, "comp_gbs": 2.48331, "decomp_gbs": 5.10827, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 208170800, "cr": 1.27967, "comp_gbs": 1.0159, "decomp_gbs": 1.81632, "bit_exact": true}
+    ]},
+    {"name": "rsim_f32", "split": "v1_holdout", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 38349594, "cr": 2.45848, "comp_gbs": 1.01928, "decomp_gbs": 2.63615, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 44923708, "cr": 2.09871, "comp_gbs": 1.94417, "decomp_gbs": 4.27523, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 38324909, "cr": 2.46006, "comp_gbs": 0.821508, "decomp_gbs": 1.32571, "bit_exact": true}
+    ]},
+    {"name": "h3d_temp_f32", "split": "v1_holdout", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 48746240, "cr": 2.05144, "comp_gbs": 0.728459, "decomp_gbs": 1.98233, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 65183236, "cr": 1.53414, "comp_gbs": 1.26265, "decomp_gbs": 3.12261, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 48763404, "cr": 2.05072, "comp_gbs": 0.606377, "decomp_gbs": 1.07737, "bit_exact": true}
+    ]},
+    {"name": "hst_wfc3_uvis_f32", "split": "v1_holdout", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 57736889, "cr": 1.88657, "comp_gbs": 0.972752, "decomp_gbs": 2.90484, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 66847426, "cr": 1.62945, "comp_gbs": 1.97953, "decomp_gbs": 6.98365, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 57718728, "cr": 1.88716, "comp_gbs": 0.805712, "decomp_gbs": 1.64681, "bit_exact": true}
+    ]},
+    {"name": "num_control_f64", "split": "v1_holdout", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 144772407, "cr": 1.10176, "comp_gbs": 0.910438, "decomp_gbs": 2.83707, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 157802144, "cr": 1.01079, "comp_gbs": 2.11793, "decomp_gbs": 9.35035, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 144766604, "cr": 1.10181, "comp_gbs": 0.774471, "decomp_gbs": 1.59045, "bit_exact": true}
+    ]},
+    {"name": "jw_mirimage_f32", "split": "v1_holdout", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 103561210, "cr": 1.63269, "comp_gbs": 0.607354, "decomp_gbs": 1.9438, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 128073240, "cr": 1.3202, "comp_gbs": 1.30538, "decomp_gbs": 3.81012, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 103671710, "cr": 1.63095, "comp_gbs": 0.514089, "decomp_gbs": 0.989336, "bit_exact": true}
+    ]},
+    {"name": "wesad_chest_f64", "split": "v1_holdout", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 105300279, "cr": 2.58631, "comp_gbs": 1.16041, "decomp_gbs": 2.96911, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 120292568, "cr": 2.26397, "comp_gbs": 2.10602, "decomp_gbs": 4.68386, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 105236158, "cr": 2.58789, "comp_gbs": 0.985201, "decomp_gbs": 1.7215, "bit_exact": true}
+    ]},
+    {"name": "wave_f32", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 188139171, "cr": 2.85358, "comp_gbs": 0.645259, "decomp_gbs": 1.62643, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 308520651, "cr": 1.74015, "comp_gbs": 1.46415, "decomp_gbs": 4.13898, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 187615054, "cr": 2.86156, "comp_gbs": 0.612068, "decomp_gbs": 1.25151, "bit_exact": true}
+    ]},
+    {"name": "astro_mhd_f64", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 14941714, "cr": 36.7065, "comp_gbs": 5.14449, "decomp_gbs": 6.89393, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 17002425, "cr": 32.2577, "comp_gbs": 5.68578, "decomp_gbs": 7.13403, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 14979603, "cr": 36.6137, "comp_gbs": 5.08792, "decomp_gbs": 6.70243, "bit_exact": true}
+    ]},
+    {"name": "ts_gas_f32", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 121076632, "cr": 2.53932, "comp_gbs": 0.874306, "decomp_gbs": 2.44949, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 148173381, "cr": 2.07495, "comp_gbs": 1.62276, "decomp_gbs": 4.15196, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 120826948, "cr": 2.54457, "comp_gbs": 0.709136, "decomp_gbs": 1.29185, "bit_exact": true}
+    ]},
+    {"name": "phone_gyro_f64", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 181710662, "cr": 1.8402, "comp_gbs": 0.773036, "decomp_gbs": 3.14518, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 193314334, "cr": 1.72974, "comp_gbs": 1.06262, "decomp_gbs": 4.50541, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 181674685, "cr": 1.84056, "comp_gbs": 0.710163, "decomp_gbs": 1.88279, "bit_exact": true}
+    ]},
+    {"name": "solar_wind_f32", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 127160222, "cr": 3.33422, "comp_gbs": 0.78094, "decomp_gbs": 2.07912, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 156592246, "cr": 2.70754, "comp_gbs": 1.42563, "decomp_gbs": 3.35718, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 126833862, "cr": 3.3428, "comp_gbs": 0.630124, "decomp_gbs": 1.04478, "bit_exact": true}
+    ]},
+    {"name": "acs_wht_f32", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 133457116, "cr": 1.68593, "comp_gbs": 0.998892, "decomp_gbs": 2.86933, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 145536008, "cr": 1.54601, "comp_gbs": 1.91044, "decomp_gbs": 4.98828, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 133382539, "cr": 1.68688, "comp_gbs": 0.781653, "decomp_gbs": 1.338, "bit_exact": true}
+    ]},
+    {"name": "hdr_night_f32", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 140975976, "cr": 3.80824, "comp_gbs": 0.663169, "decomp_gbs": 2.0263, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 198225382, "cr": 2.70839, "comp_gbs": 1.17527, "decomp_gbs": 3.08227, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 140926757, "cr": 3.80957, "comp_gbs": 0.56837, "decomp_gbs": 1.05854, "bit_exact": true}
+    ]},
+    {"name": "astro_pt_f64", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 427127317, "cr": 1.57117, "comp_gbs": 1.15525, "decomp_gbs": 2.81932, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 501473572, "cr": 1.33823, "comp_gbs": 1.97857, "decomp_gbs": 4.00324, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 426923695, "cr": 1.57192, "comp_gbs": 0.960722, "decomp_gbs": 1.80537, "bit_exact": true}
+    ]},
+    {"name": "nyc_taxi2015_f64", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 335389492, "cr": 2.1287, "comp_gbs": 1.0161, "decomp_gbs": 3.23504, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 461312258, "cr": 1.54764, "comp_gbs": 1.56376, "decomp_gbs": 5.35004, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 335612672, "cr": 2.12728, "comp_gbs": 0.872965, "decomp_gbs": 1.79529, "bit_exact": true}
+    ]},
+    {"name": "spain_gas_price_f64", "split": "external_blind", "results": [
+      {"method": "SieveFP_v2.1_full", "comp_bytes": 97437027, "cr": 9.09941, "comp_gbs": 1.12436, "decomp_gbs": 3.87347, "bit_exact": true},
+      {"method": "SieveFP_v2.1_fast", "comp_bytes": 106277900, "cr": 8.34247, "comp_gbs": 1.51584, "decomp_gbs": 5.31897, "bit_exact": true},
+      {"method": "SieveFP_v2.1_no_huf4", "comp_bytes": 97481237, "cr": 9.09529, "comp_gbs": 1.04313, "decomp_gbs": 2.48706, "bit_exact": true}
+    ]}
+  ]
+}

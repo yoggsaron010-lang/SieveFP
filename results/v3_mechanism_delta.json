@@ -1,0 +1,326 @@
+{
+  "datasets": [
+    {"name": "citytemp_f32", "suite": "fcbench22", "group": "DEV12", "dtype": "f32", "orig_bytes": 11625304, "variants": [
+      {"variant": "v3_full", "comp_bytes": 2866331, "cr": 4.055814, "enc_gbs": 0.380712, "dec_gbs": 2.540217, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_bplane", "comp_bytes": 2866331, "cr": 4.055814, "enc_gbs": 0.380387, "dec_gbs": 2.538442, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_f32_narrow", "comp_bytes": 2866331, "cr": 4.055814, "enc_gbs": 0.379614, "dec_gbs": 2.540661, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_dict10", "comp_bytes": 2866802, "cr": 4.055147, "enc_gbs": 0.914025, "dec_gbs": 2.562050, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 2866802, "cr": 4.055147, "enc_gbs": 0.910953, "dec_gbs": 2.553833, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "hst_wfc3_ir_f32", "suite": "fcbench22", "group": "DEV12", "dtype": "f32", "orig_bytes": 24015312, "variants": [
+      {"variant": "v3_full", "comp_bytes": 11110606, "cr": 2.161476, "enc_gbs": 0.454018, "dec_gbs": 3.467314, "n_bplane": 9, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 11116232, "cr": 2.160382, "enc_gbs": 1.188036, "dec_gbs": 3.370523, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 11110606, "cr": 2.161476, "enc_gbs": 0.452351, "dec_gbs": 3.435028, "n_bplane": 9, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 11110606, "cr": 2.161476, "enc_gbs": 0.452892, "dec_gbs": 3.404206, "n_bplane": 9, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 11116232, "cr": 2.160382, "enc_gbs": 1.318943, "dec_gbs": 3.386875, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "turbulence_f32", "suite": "fcbench22", "group": "DEV12", "dtype": "f32", "orig_bytes": 67108864, "variants": [
+      {"variant": "v3_full", "comp_bytes": 48218829, "cr": 1.391756, "enc_gbs": 0.422036, "dec_gbs": 2.363970, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 48218829, "cr": 1.391756, "enc_gbs": 0.851099, "dec_gbs": 2.376460, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 48218829, "cr": 1.391756, "enc_gbs": 0.422838, "dec_gbs": 2.371497, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 48218829, "cr": 1.391756, "enc_gbs": 0.417497, "dec_gbs": 2.219421, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 48218829, "cr": 1.391756, "enc_gbs": 0.755102, "dec_gbs": 1.647462, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "num_brain_f64", "suite": "fcbench22", "group": "DEV12", "dtype": "f64", "orig_bytes": 141840000, "variants": [
+      {"variant": "v3_full", "comp_bytes": 113465876, "cr": 1.250067, "enc_gbs": 0.500772, "dec_gbs": 3.048009, "n_bplane": 11, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 113477611, "cr": 1.249938, "enc_gbs": 1.319030, "dec_gbs": 3.264720, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 113465876, "cr": 1.250067, "enc_gbs": 0.506469, "dec_gbs": 2.852586, "n_bplane": 11, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 113465876, "cr": 1.250067, "enc_gbs": 0.511801, "dec_gbs": 3.095578, "n_bplane": 11, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 113477611, "cr": 1.249938, "enc_gbs": 1.319167, "dec_gbs": 3.220401, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "spitzer_irac_f32", "suite": "fcbench22", "group": "DEV12", "dtype": "f32", "orig_bytes": 164989536, "variants": [
+      {"variant": "v3_full", "comp_bytes": 111930569, "cr": 1.474035, "enc_gbs": 0.456596, "dec_gbs": 3.578553, "n_bplane": 4177, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 116225385, "cr": 1.419565, "enc_gbs": 0.831932, "dec_gbs": 2.802679, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 111930569, "cr": 1.474035, "enc_gbs": 0.450555, "dec_gbs": 3.599413, "n_bplane": 4177, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 111930569, "cr": 1.474035, "enc_gbs": 0.456446, "dec_gbs": 3.571906, "n_bplane": 4177, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 116225385, "cr": 1.419565, "enc_gbs": 0.840717, "dec_gbs": 2.916380, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "msg_bt_f64", "suite": "fcbench22", "group": "DEV12", "dtype": "f64", "orig_bytes": 266389432, "variants": [
+      {"variant": "v3_full", "comp_bytes": 199806359, "cr": 1.333238, "enc_gbs": 0.354074, "dec_gbs": 2.813996, "n_bplane": 315, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 200677859, "cr": 1.327448, "enc_gbs": 1.251077, "dec_gbs": 3.085657, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 199806359, "cr": 1.333238, "enc_gbs": 0.356591, "dec_gbs": 2.850765, "n_bplane": 315, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 199806359, "cr": 1.333238, "enc_gbs": 0.356871, "dec_gbs": 2.836719, "n_bplane": 315, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 200677859, "cr": 1.327448, "enc_gbs": 1.276398, "dec_gbs": 3.080494, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "rsim_f32", "suite": "fcbench22", "group": "DEV12", "dtype": "f32", "orig_bytes": 94281728, "variants": [
+      {"variant": "v3_full", "comp_bytes": 38175305, "cr": 2.469705, "enc_gbs": 0.543071, "dec_gbs": 2.849656, "n_bplane": 68, "n_f32_narrow": 0, "n_dict10": 43},
+      {"variant": "no_bplane", "comp_bytes": 38200819, "cr": 2.468055, "enc_gbs": 1.078546, "dec_gbs": 2.829151, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 43},
+      {"variant": "no_f32_narrow", "comp_bytes": 38175305, "cr": 2.469705, "enc_gbs": 0.544582, "dec_gbs": 2.870653, "n_bplane": 68, "n_f32_narrow": 0, "n_dict10": 43},
+      {"variant": "no_dict10", "comp_bytes": 38307872, "cr": 2.461158, "enc_gbs": 0.553365, "dec_gbs": 2.810856, "n_bplane": 109, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 38372654, "cr": 2.457003, "enc_gbs": 1.132825, "dec_gbs": 2.855854, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "h3d_temp_f32", "suite": "fcbench22", "group": "DEV12", "dtype": "f32", "orig_bytes": 100000000, "variants": [
+      {"variant": "v3_full", "comp_bytes": 48779028, "cr": 2.050061, "enc_gbs": 0.540220, "dec_gbs": 2.124739, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 48779028, "cr": 2.050061, "enc_gbs": 0.800282, "dec_gbs": 2.152788, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 48779028, "cr": 2.050061, "enc_gbs": 0.548318, "dec_gbs": 2.163280, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 48779028, "cr": 2.050061, "enc_gbs": 0.547153, "dec_gbs": 2.139454, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 48779028, "cr": 2.050061, "enc_gbs": 0.814058, "dec_gbs": 2.133725, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "hst_wfc3_uvis_f32", "suite": "fcbench22", "group": "DEV12", "dtype": "f32", "orig_bytes": 108924760, "variants": [
+      {"variant": "v3_full", "comp_bytes": 55590505, "cr": 1.959413, "enc_gbs": 0.551611, "dec_gbs": 4.158640, "n_bplane": 1891, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 57763789, "cr": 1.885693, "enc_gbs": 1.000718, "dec_gbs": 3.025881, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 55590505, "cr": 1.959413, "enc_gbs": 0.548936, "dec_gbs": 4.058194, "n_bplane": 1891, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 55590505, "cr": 1.959413, "enc_gbs": 0.549680, "dec_gbs": 4.085194, "n_bplane": 1891, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 57763789, "cr": 1.885693, "enc_gbs": 1.007267, "dec_gbs": 3.094225, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "num_control_f64", "suite": "fcbench22", "group": "DEV12", "dtype": "f64", "orig_bytes": 159504744, "variants": [
+      {"variant": "v3_full", "comp_bytes": 140341629, "cr": 1.136546, "enc_gbs": 0.417671, "dec_gbs": 3.397050, "n_bplane": 1924, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 145140077, "cr": 1.098971, "enc_gbs": 0.949150, "dec_gbs": 2.882638, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 140341629, "cr": 1.136546, "enc_gbs": 0.415759, "dec_gbs": 3.391683, "n_bplane": 1924, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 140341629, "cr": 1.136546, "enc_gbs": 0.417958, "dec_gbs": 3.358850, "n_bplane": 1924, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 145140077, "cr": 1.098971, "enc_gbs": 0.951413, "dec_gbs": 2.876805, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "jw_mirimage_f32", "suite": "fcbench22", "group": "DEV12", "dtype": "f32", "orig_bytes": 169082880, "variants": [
+      {"variant": "v3_full", "comp_bytes": 99777700, "cr": 1.694596, "enc_gbs": 0.231468, "dec_gbs": 2.049484, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 3355},
+      {"variant": "no_bplane", "comp_bytes": 99777700, "cr": 1.694596, "enc_gbs": 0.465392, "dec_gbs": 2.058823, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 3355},
+      {"variant": "no_f32_narrow", "comp_bytes": 99777700, "cr": 1.694596, "enc_gbs": 0.199450, "dec_gbs": 1.835521, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 3355},
+      {"variant": "no_dict10", "comp_bytes": 103299839, "cr": 1.636816, "enc_gbs": 0.250122, "dec_gbs": 1.664487, "n_bplane": 1571, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 103627790, "cr": 1.631636, "enc_gbs": 0.611087, "dec_gbs": 1.960677, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "wesad_chest_f64", "suite": "fcbench22", "group": "DEV12", "dtype": "f64", "orig_bytes": 272339200, "variants": [
+      {"variant": "v3_full", "comp_bytes": 50747353, "cr": 5.366570, "enc_gbs": 0.350797, "dec_gbs": 3.004300, "n_bplane": 0, "n_f32_narrow": 1086, "n_dict10": 1961},
+      {"variant": "no_bplane", "comp_bytes": 60324205, "cr": 4.514592, "enc_gbs": 0.561685, "dec_gbs": 3.160088, "n_bplane": 0, "n_f32_narrow": 918, "n_dict10": 2127},
+      {"variant": "no_f32_narrow", "comp_bytes": 51274067, "cr": 5.311441, "enc_gbs": 0.559809, "dec_gbs": 2.169802, "n_bplane": 877, "n_f32_narrow": 0, "n_dict10": 2127},
+      {"variant": "no_dict10", "comp_bytes": 59935040, "cr": 4.543906, "enc_gbs": 0.426383, "dec_gbs": 2.801152, "n_bplane": 0, "n_f32_narrow": 2341, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 105535624, "cr": 2.580543, "enc_gbs": 1.279735, "dec_gbs": 3.083820, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "wave_f32", "suite": "fcbench22", "group": "BLIND10", "dtype": "f32", "orig_bytes": 536870912, "variants": [
+      {"variant": "v3_full", "comp_bytes": 188270263, "cr": 2.851597, "enc_gbs": 0.701663, "dec_gbs": 1.793429, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 188270263, "cr": 2.851597, "enc_gbs": 0.703837, "dec_gbs": 1.776870, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 188270263, "cr": 2.851597, "enc_gbs": 0.699798, "dec_gbs": 1.784517, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 188270263, "cr": 2.851597, "enc_gbs": 0.710895, "dec_gbs": 1.825572, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 188270263, "cr": 2.851597, "enc_gbs": 0.713298, "dec_gbs": 1.808367, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "astro_mhd_f64", "suite": "fcbench22", "group": "BLIND10", "dtype": "f64", "orig_bytes": 548458560, "variants": [
+      {"variant": "v3_full", "comp_bytes": 14870980, "cr": 36.881131, "enc_gbs": 2.456948, "dec_gbs": 7.299243, "n_bplane": 257, "n_f32_narrow": 0, "n_dict10": 354},
+      {"variant": "no_bplane", "comp_bytes": 14954276, "cr": 36.675701, "enc_gbs": 4.577564, "dec_gbs": 7.403808, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 354},
+      {"variant": "no_f32_narrow", "comp_bytes": 14870980, "cr": 36.881131, "enc_gbs": 2.453937, "dec_gbs": 7.220655, "n_bplane": 257, "n_f32_narrow": 0, "n_dict10": 354},
+      {"variant": "no_dict10", "comp_bytes": 14943499, "cr": 36.702151, "enc_gbs": 2.529318, "dec_gbs": 7.223080, "n_bplane": 276, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 15027534, "cr": 36.496910, "enc_gbs": 4.704500, "dec_gbs": 7.114735, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "ts_gas_f32", "suite": "fcbench22", "group": "BLIND10", "dtype": "f32", "orig_bytes": 307452800, "variants": [
+      {"variant": "v3_full", "comp_bytes": 110663754, "cr": 2.778261, "enc_gbs": 0.343481, "dec_gbs": 2.277008, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 2355},
+      {"variant": "no_bplane", "comp_bytes": 110663754, "cr": 2.778261, "enc_gbs": 0.517394, "dec_gbs": 2.326694, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 2355},
+      {"variant": "no_f32_narrow", "comp_bytes": 110663754, "cr": 2.778261, "enc_gbs": 0.347075, "dec_gbs": 2.320651, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 2355},
+      {"variant": "no_dict10", "comp_bytes": 121151716, "cr": 2.537750, "enc_gbs": 0.380552, "dec_gbs": 2.659875, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 121151716, "cr": 2.537750, "enc_gbs": 0.908797, "dec_gbs": 2.659488, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "phone_gyro_f64", "suite": "fcbench22", "group": "BLIND10", "dtype": "f64", "orig_bytes": 334383168, "variants": [
+      {"variant": "v3_full", "comp_bytes": 150437229, "cr": 2.222742, "enc_gbs": 0.328486, "dec_gbs": 3.235344, "n_bplane": 53, "n_f32_narrow": 0, "n_dict10": 1025},
+      {"variant": "no_bplane", "comp_bytes": 150789778, "cr": 2.217545, "enc_gbs": 0.708879, "dec_gbs": 3.258616, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 1025},
+      {"variant": "no_f32_narrow", "comp_bytes": 150437229, "cr": 2.222742, "enc_gbs": 0.327131, "dec_gbs": 3.265831, "n_bplane": 53, "n_f32_narrow": 0, "n_dict10": 1025},
+      {"variant": "no_dict10", "comp_bytes": 173089042, "cr": 1.931856, "enc_gbs": 0.259182, "dec_gbs": 2.775162, "n_bplane": 298, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 175325699, "cr": 1.907211, "enc_gbs": 0.715074, "dec_gbs": 2.838791, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "solar_wind_f32", "suite": "fcbench22", "group": "BLIND10", "dtype": "f32", "orig_bytes": 423980536, "variants": [
+      {"variant": "v3_full", "comp_bytes": 126534842, "cr": 3.350702, "enc_gbs": 0.519020, "dec_gbs": 1.770713, "n_bplane": 1, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_bplane", "comp_bytes": 126535025, "cr": 3.350697, "enc_gbs": 0.551120, "dec_gbs": 1.812087, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_f32_narrow", "comp_bytes": 126534842, "cr": 3.350702, "enc_gbs": 0.608276, "dec_gbs": 2.058432, "n_bplane": 1, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_dict10", "comp_bytes": 126540075, "cr": 3.350563, "enc_gbs": 0.812466, "dec_gbs": 2.048869, "n_bplane": 1, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 126540258, "cr": 3.350558, "enc_gbs": 0.846932, "dec_gbs": 2.049507, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "acs_wht_f32", "suite": "fcbench22", "group": "BLIND10", "dtype": "f32", "orig_bytes": 225000000, "variants": [
+      {"variant": "v3_full", "comp_bytes": 133468287, "cr": 1.685794, "enc_gbs": 0.373678, "dec_gbs": 2.944629, "n_bplane": 222, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_bplane", "comp_bytes": 133512733, "cr": 1.685233, "enc_gbs": 1.112388, "dec_gbs": 3.011105, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_f32_narrow", "comp_bytes": 133468287, "cr": 1.685794, "enc_gbs": 0.373878, "dec_gbs": 2.941957, "n_bplane": 222, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_dict10", "comp_bytes": 133468313, "cr": 1.685793, "enc_gbs": 0.372590, "dec_gbs": 2.933672, "n_bplane": 223, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 133512832, "cr": 1.685231, "enc_gbs": 1.113538, "dec_gbs": 2.998689, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "hdr_night_f32", "suite": "fcbench22", "group": "BLIND10", "dtype": "f32", "orig_bytes": 536870912, "variants": [
+      {"variant": "v3_full", "comp_bytes": 137564378, "cr": 3.902688, "enc_gbs": 0.399570, "dec_gbs": 2.449550, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 3498},
+      {"variant": "no_bplane", "comp_bytes": 137564378, "cr": 3.902688, "enc_gbs": 0.395812, "dec_gbs": 2.427297, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 3498},
+      {"variant": "no_f32_narrow", "comp_bytes": 137564378, "cr": 3.902688, "enc_gbs": 0.396450, "dec_gbs": 2.444561, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 3498},
+      {"variant": "no_dict10", "comp_bytes": 141107068, "cr": 3.804706, "enc_gbs": 0.772133, "dec_gbs": 2.424882, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 141107068, "cr": 3.804706, "enc_gbs": 0.769121, "dec_gbs": 2.395381, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "astro_pt_f64", "suite": "fcbench22", "group": "BLIND10", "dtype": "f64", "orig_bytes": 671088640, "variants": [
+      {"variant": "v3_full", "comp_bytes": 427209257, "cr": 1.570866, "enc_gbs": 0.569609, "dec_gbs": 2.907591, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 427209257, "cr": 1.570866, "enc_gbs": 1.287970, "dec_gbs": 2.902910, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 427209257, "cr": 1.570866, "enc_gbs": 0.574008, "dec_gbs": 2.886378, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 427209257, "cr": 1.570866, "enc_gbs": 0.573063, "dec_gbs": 2.908302, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 427209257, "cr": 1.570866, "enc_gbs": 1.291267, "dec_gbs": 2.875901, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "nyc_taxi2015_f64", "suite": "fcbench22", "group": "BLIND10", "dtype": "f64", "orig_bytes": 713943216, "variants": [
+      {"variant": "v3_full", "comp_bytes": 159092565, "cr": 4.487596, "enc_gbs": 0.332280, "dec_gbs": 1.466997, "n_bplane": 6228, "n_f32_narrow": 25, "n_dict10": 53},
+      {"variant": "no_bplane", "comp_bytes": 335584593, "cr": 2.127461, "enc_gbs": 0.772981, "dec_gbs": 3.207551, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 56},
+      {"variant": "no_f32_narrow", "comp_bytes": 159093589, "cr": 4.487567, "enc_gbs": 0.357257, "dec_gbs": 1.466054, "n_bplane": 6228, "n_f32_narrow": 0, "n_dict10": 56},
+      {"variant": "no_dict10", "comp_bytes": 159116750, "cr": 4.486914, "enc_gbs": 0.371353, "dec_gbs": 1.465098, "n_bplane": 6228, "n_f32_narrow": 77, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 335711556, "cr": 2.126657, "enc_gbs": 1.023750, "dec_gbs": 2.878912, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "spain_gas_price_f64", "suite": "fcbench22", "group": "BLIND10", "dtype": "f64", "orig_bytes": 886619664, "variants": [
+      {"variant": "v3_full", "comp_bytes": 95460781, "cr": 9.287790, "enc_gbs": 0.736990, "dec_gbs": 4.205228, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 84},
+      {"variant": "no_bplane", "comp_bytes": 95460781, "cr": 9.287790, "enc_gbs": 0.730692, "dec_gbs": 4.171356, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 84},
+      {"variant": "no_f32_narrow", "comp_bytes": 95460781, "cr": 9.287790, "enc_gbs": 0.735150, "dec_gbs": 4.211376, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 84},
+      {"variant": "no_dict10", "comp_bytes": 97210279, "cr": 9.120637, "enc_gbs": 1.225177, "dec_gbs": 4.161254, "n_bplane": 57, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 97542072, "cr": 9.089613, "enc_gbs": 1.226778, "dec_gbs": 4.201537, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_arade4_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 79110200, "variants": [
+      {"variant": "v3_full", "comp_bytes": 28014478, "cr": 2.823904, "enc_gbs": 1.066642, "dec_gbs": 3.819848, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 28014478, "cr": 2.823904, "enc_gbs": 1.044207, "dec_gbs": 3.853583, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 28014478, "cr": 2.823904, "enc_gbs": 1.071244, "dec_gbs": 3.816016, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 28014478, "cr": 2.823904, "enc_gbs": 1.081560, "dec_gbs": 3.875823, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 28014478, "cr": 2.823904, "enc_gbs": 1.064076, "dec_gbs": 3.856006, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_cms1_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 74303008, "variants": [
+      {"variant": "v3_full", "comp_bytes": 29343775, "cr": 2.532156, "enc_gbs": 0.257113, "dec_gbs": 2.575833, "n_bplane": 81, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_bplane", "comp_bytes": 29427050, "cr": 2.524990, "enc_gbs": 0.818008, "dec_gbs": 2.729180, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_f32_narrow", "comp_bytes": 29343775, "cr": 2.532156, "enc_gbs": 0.255731, "dec_gbs": 2.583024, "n_bplane": 81, "n_f32_narrow": 0, "n_dict10": 1},
+      {"variant": "no_dict10", "comp_bytes": 29345817, "cr": 2.531980, "enc_gbs": 0.263078, "dec_gbs": 2.556082, "n_bplane": 82, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 29429230, "cr": 2.524803, "enc_gbs": 0.882949, "dec_gbs": 2.743327, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_cms9_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 74303008, "variants": [
+      {"variant": "v3_full", "comp_bytes": 10547014, "cr": 7.044933, "enc_gbs": 0.276916, "dec_gbs": 3.762254, "n_bplane": 0, "n_f32_narrow": 17, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 10561429, "cr": 7.035318, "enc_gbs": 0.442051, "dec_gbs": 3.826048, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 10561429, "cr": 7.035318, "enc_gbs": 0.568283, "dec_gbs": 3.825182, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 10547014, "cr": 7.044933, "enc_gbs": 0.360376, "dec_gbs": 3.776116, "n_bplane": 0, "n_f32_narrow": 17, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 10561429, "cr": 7.035318, "enc_gbs": 1.063057, "dec_gbs": 3.841438, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_cms25_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 74303008, "variants": [
+      {"variant": "v3_full", "comp_bytes": 44059309, "cr": 1.686432, "enc_gbs": 0.369302, "dec_gbs": 3.624148, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 44059309, "cr": 1.686432, "enc_gbs": 0.920371, "dec_gbs": 3.625917, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 44059309, "cr": 1.686432, "enc_gbs": 0.372590, "dec_gbs": 3.627067, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 44059309, "cr": 1.686432, "enc_gbs": 0.376716, "dec_gbs": 3.655637, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 44059309, "cr": 1.686432, "enc_gbs": 0.939479, "dec_gbs": 3.661040, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_gov10_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 91096632, "variants": [
+      {"variant": "v3_full", "comp_bytes": 30689021, "cr": 2.968379, "enc_gbs": 0.835810, "dec_gbs": 3.540827, "n_bplane": 3, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 30736851, "cr": 2.963759, "enc_gbs": 0.828053, "dec_gbs": 3.530056, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 30689021, "cr": 2.968379, "enc_gbs": 0.822001, "dec_gbs": 3.509832, "n_bplane": 3, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 30689021, "cr": 2.968379, "enc_gbs": 0.856909, "dec_gbs": 3.549063, "n_bplane": 3, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 30736851, "cr": 2.963759, "enc_gbs": 0.874114, "dec_gbs": 3.554034, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_gov26_f64", "suite": "external_ood", "group": "DB_SPARSE", "dtype": "f64", "orig_bytes": 91096632, "variants": [
+      {"variant": "v3_full", "comp_bytes": 235115, "cr": 387.455637, "enc_gbs": 6.170395, "dec_gbs": 13.136916, "n_bplane": 0, "n_f32_narrow": 7, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 237236, "cr": 383.991603, "enc_gbs": 6.514021, "dec_gbs": 12.878762, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 237236, "cr": 383.991603, "enc_gbs": 6.441794, "dec_gbs": 13.120644, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 235115, "cr": 387.455637, "enc_gbs": 6.170145, "dec_gbs": 13.228676, "n_bplane": 0, "n_f32_narrow": 7, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 237236, "cr": 383.991603, "enc_gbs": 6.684176, "dec_gbs": 13.263538, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_gov40_f64", "suite": "external_ood", "group": "DB_SPARSE", "dtype": "f64", "orig_bytes": 91096632, "variants": [
+      {"variant": "v3_full", "comp_bytes": 432197, "cr": 210.775716, "enc_gbs": 5.349783, "dec_gbs": 12.229542, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 432197, "cr": 210.775716, "enc_gbs": 5.499643, "dec_gbs": 12.325179, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 432197, "cr": 210.775716, "enc_gbs": 5.477684, "dec_gbs": 12.311188, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 432197, "cr": 210.775716, "enc_gbs": 5.432119, "dec_gbs": 11.848119, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 432197, "cr": 210.775716, "enc_gbs": 5.530594, "dec_gbs": 12.159350, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_rent_c99_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 3196360, "variants": [
+      {"variant": "v3_full", "comp_bytes": 2810948, "cr": 1.137111, "enc_gbs": 0.331439, "dec_gbs": 2.757384, "n_bplane": 40, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 2927631, "cr": 1.091791, "enc_gbs": 0.687493, "dec_gbs": 3.159083, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 2810948, "cr": 1.137111, "enc_gbs": 0.333914, "dec_gbs": 2.914791, "n_bplane": 40, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 2810948, "cr": 1.137111, "enc_gbs": 0.332916, "dec_gbs": 2.900508, "n_bplane": 40, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 2927631, "cr": 1.091791, "enc_gbs": 0.709797, "dec_gbs": 3.098149, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_food_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 41732744, "variants": [
+      {"variant": "v3_full", "comp_bytes": 16379095, "cr": 2.547927, "enc_gbs": 0.371976, "dec_gbs": 3.394010, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 16379095, "cr": 2.547927, "enc_gbs": 0.657123, "dec_gbs": 3.417719, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 16379095, "cr": 2.547927, "enc_gbs": 0.973645, "dec_gbs": 3.381470, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 16379095, "cr": 2.547927, "enc_gbs": 0.369221, "dec_gbs": 3.371199, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 16379095, "cr": 2.547927, "enc_gbs": 0.988543, "dec_gbs": 3.364513, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_corp_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 5933784, "variants": [
+      {"variant": "v3_full", "comp_bytes": 1778490, "cr": 3.336417, "enc_gbs": 0.400131, "dec_gbs": 2.960379, "n_bplane": 0, "n_f32_narrow": 48, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 1803820, "cr": 3.289565, "enc_gbs": 0.719814, "dec_gbs": 3.932262, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 1803820, "cr": 3.289565, "enc_gbs": 1.089247, "dec_gbs": 4.027273, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 1778490, "cr": 3.336417, "enc_gbs": 0.402569, "dec_gbs": 3.036892, "n_bplane": 0, "n_f32_narrow": 48, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 1803820, "cr": 3.289565, "enc_gbs": 1.113949, "dec_gbs": 4.095937, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_citymax_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 7301256, "variants": [
+      {"variant": "v3_full", "comp_bytes": 4856967, "cr": 1.503254, "enc_gbs": 0.481581, "dec_gbs": 3.326313, "n_bplane": 6, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 4859256, "cr": 1.502546, "enc_gbs": 0.990740, "dec_gbs": 3.546537, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 4856967, "cr": 1.503254, "enc_gbs": 0.490943, "dec_gbs": 3.298363, "n_bplane": 6, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 4856967, "cr": 1.503254, "enc_gbs": 0.475627, "dec_gbs": 3.354278, "n_bplane": 6, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 4859256, "cr": 1.502546, "enc_gbs": 0.984992, "dec_gbs": 3.510726, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "db_euro2016_f64", "suite": "external_ood", "group": "DB_CLEAN", "dtype": "f64", "orig_bytes": 15547600, "variants": [
+      {"variant": "v3_full", "comp_bytes": 7180787, "cr": 2.165167, "enc_gbs": 0.345357, "dec_gbs": 2.376873, "n_bplane": 238, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 7914171, "cr": 1.964527, "enc_gbs": 0.981671, "dec_gbs": 4.649263, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 7180787, "cr": 2.165167, "enc_gbs": 0.346151, "dec_gbs": 2.361135, "n_bplane": 238, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 7180787, "cr": 2.165167, "enc_gbs": 0.346969, "dec_gbs": 2.343129, "n_bplane": 238, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 7914171, "cr": 1.964527, "enc_gbs": 0.976743, "dec_gbs": 4.583473, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "sci_exaalt_xx_f32", "suite": "external_ood", "group": "SCI", "dtype": "f32", "orig_bytes": 11477760, "variants": [
+      {"variant": "v3_full", "comp_bytes": 9084211, "cr": 1.263485, "enc_gbs": 0.396274, "dec_gbs": 2.588112, "n_bplane": 29, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 9146582, "cr": 1.254869, "enc_gbs": 0.754411, "dec_gbs": 2.508087, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 9084211, "cr": 1.263485, "enc_gbs": 0.389596, "dec_gbs": 2.554417, "n_bplane": 29, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 9084211, "cr": 1.263485, "enc_gbs": 0.391346, "dec_gbs": 2.520756, "n_bplane": 29, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 9146582, "cr": 1.254869, "enc_gbs": 0.756908, "dec_gbs": 2.459608, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "sci_exaalt_zz_f32", "suite": "external_ood", "group": "SCI", "dtype": "f32", "orig_bytes": 11477760, "variants": [
+      {"variant": "v3_full", "comp_bytes": 8989326, "cr": 1.276821, "enc_gbs": 0.379028, "dec_gbs": 2.648062, "n_bplane": 63, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 9085351, "cr": 1.263326, "enc_gbs": 0.714520, "dec_gbs": 2.485063, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 8989326, "cr": 1.276821, "enc_gbs": 0.379836, "dec_gbs": 2.631186, "n_bplane": 63, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 8989326, "cr": 1.276821, "enc_gbs": 0.378150, "dec_gbs": 2.596837, "n_bplane": 63, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 9085351, "cr": 1.263326, "enc_gbs": 0.721563, "dec_gbs": 2.443949, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "sci_qmcpack_einspline_f32", "suite": "external_ood", "group": "SCI", "dtype": "f32", "orig_bytes": 630737280, "variants": [
+      {"variant": "v3_full", "comp_bytes": 462546357, "cr": 1.363620, "enc_gbs": 0.392488, "dec_gbs": 2.165767, "n_bplane": 1, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 462546468, "cr": 1.363619, "enc_gbs": 0.764353, "dec_gbs": 2.171828, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 462546357, "cr": 1.363620, "enc_gbs": 0.401449, "dec_gbs": 2.168300, "n_bplane": 1, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 462546357, "cr": 1.363620, "enc_gbs": 0.405201, "dec_gbs": 2.171686, "n_bplane": 1, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 462546468, "cr": 1.363619, "enc_gbs": 0.779832, "dec_gbs": 2.190853, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "blind3_db_eixo_f64", "suite": "blind_v3", "group": "BLIND_V3_DB", "dtype": "f64", "orig_bytes": 60040024, "variants": [
+      {"variant": "v3_full", "comp_bytes": 14594321, "cr": 4.113931, "enc_gbs": 0.450042, "dec_gbs": 3.850225, "n_bplane": 0, "n_f32_narrow": 37, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 14605575, "cr": 4.110761, "enc_gbs": 0.688252, "dec_gbs": 3.854872, "n_bplane": 0, "n_f32_narrow": 2, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 14606024, "cr": 4.110634, "enc_gbs": 1.079197, "dec_gbs": 3.871227, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 14594321, "cr": 4.113931, "enc_gbs": 0.450278, "dec_gbs": 3.876076, "n_bplane": 0, "n_f32_narrow": 37, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 14606024, "cr": 4.110634, "enc_gbs": 1.087266, "dec_gbs": 3.860251, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "blind3_db_salaries_f64", "suite": "blind_v3", "group": "BLIND_V3_DB", "dtype": "f64", "orig_bytes": 9387640, "variants": [
+      {"variant": "v3_full", "comp_bytes": 8271003, "cr": 1.135006, "enc_gbs": 0.429975, "dec_gbs": 2.454349, "n_bplane": 123, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 8305419, "cr": 1.130303, "enc_gbs": 1.579374, "dec_gbs": 3.829345, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 8271003, "cr": 1.135006, "enc_gbs": 0.432505, "dec_gbs": 2.523152, "n_bplane": 123, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 8271003, "cr": 1.135006, "enc_gbs": 0.434903, "dec_gbs": 2.505576, "n_bplane": 123, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 8305419, "cr": 1.130303, "enc_gbs": 1.603108, "dec_gbs": 3.773016, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "blind3_db_taxpayer_f64", "suite": "blind_v3", "group": "BLIND_V3_DB", "dtype": "f64", "orig_bytes": 73226176, "variants": [
+      {"variant": "v3_full", "comp_bytes": 45322566, "cr": 1.615667, "enc_gbs": 0.258070, "dec_gbs": 3.532888, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 45322566, "cr": 1.615667, "enc_gbs": 0.936151, "dec_gbs": 3.509068, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 45322566, "cr": 1.615667, "enc_gbs": 0.258168, "dec_gbs": 3.517969, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 45322566, "cr": 1.615667, "enc_gbs": 0.259092, "dec_gbs": 3.485898, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 45322566, "cr": 1.615667, "enc_gbs": 0.947854, "dec_gbs": 3.514052, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "blind3_db_motos_f64", "suite": "blind_v3", "group": "BLIND_V3_DB", "dtype": "f64", "orig_bytes": 112857368, "variants": [
+      {"variant": "v3_full", "comp_bytes": 16012011, "cr": 7.048294, "enc_gbs": 0.590620, "dec_gbs": 2.892295, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 401},
+      {"variant": "no_bplane", "comp_bytes": 16012011, "cr": 7.048294, "enc_gbs": 0.591701, "dec_gbs": 2.868842, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 401},
+      {"variant": "no_f32_narrow", "comp_bytes": 16012011, "cr": 7.048294, "enc_gbs": 0.592496, "dec_gbs": 2.898118, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 401},
+      {"variant": "no_dict10", "comp_bytes": 16491495, "cr": 6.843368, "enc_gbs": 0.987421, "dec_gbs": 2.951414, "n_bplane": 18, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 16590043, "cr": 6.802717, "enc_gbs": 1.002432, "dec_gbs": 2.974251, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "blind3_sci_cesm_0_f32", "suite": "blind_v3", "group": "BLIND_V3_SCI", "dtype": "f32", "orig_bytes": 25920000, "variants": [
+      {"variant": "v3_full", "comp_bytes": 11932168, "cr": 2.172279, "enc_gbs": 0.541823, "dec_gbs": 2.425127, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 11932168, "cr": 2.172279, "enc_gbs": 1.056088, "dec_gbs": 2.432821, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 11932168, "cr": 2.172279, "enc_gbs": 0.541468, "dec_gbs": 2.415950, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 11932168, "cr": 2.172279, "enc_gbs": 0.543354, "dec_gbs": 2.391718, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 11932168, "cr": 2.172279, "enc_gbs": 1.063140, "dec_gbs": 2.433414, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "blind3_sci_cesm_1_f32", "suite": "blind_v3", "group": "BLIND_V3_SCI", "dtype": "f32", "orig_bytes": 25920000, "variants": [
+      {"variant": "v3_full", "comp_bytes": 14477486, "cr": 1.790366, "enc_gbs": 0.443730, "dec_gbs": 2.225714, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 14477486, "cr": 1.790366, "enc_gbs": 0.968635, "dec_gbs": 2.228374, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 14477486, "cr": 1.790366, "enc_gbs": 0.445933, "dec_gbs": 2.241575, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 14477486, "cr": 1.790366, "enc_gbs": 0.447050, "dec_gbs": 2.214419, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 14477486, "cr": 1.790366, "enc_gbs": 0.976543, "dec_gbs": 2.235099, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "blind3_sci_cesm_2_f32", "suite": "blind_v3", "group": "BLIND_V3_SCI", "dtype": "f32", "orig_bytes": 25920000, "variants": [
+      {"variant": "v3_full", "comp_bytes": 13439292, "cr": 1.928673, "enc_gbs": 0.466919, "dec_gbs": 2.316188, "n_bplane": 1, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 13439313, "cr": 1.928670, "enc_gbs": 0.975606, "dec_gbs": 2.304635, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 13439292, "cr": 1.928673, "enc_gbs": 0.467301, "dec_gbs": 2.304082, "n_bplane": 1, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 13439292, "cr": 1.928673, "enc_gbs": 0.471409, "dec_gbs": 2.323018, "n_bplane": 1, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 13439313, "cr": 1.928670, "enc_gbs": 0.996295, "dec_gbs": 2.303099, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "blind3_sci_copper_d1x_f32", "suite": "blind_v3", "group": "BLIND_V3_SCI", "dtype": "f32", "orig_bytes": 68047804, "variants": [
+      {"variant": "v3_full", "comp_bytes": 31307558, "cr": 2.173526, "enc_gbs": 0.296186, "dec_gbs": 2.151580, "n_bplane": 309, "n_f32_narrow": 0, "n_dict10": 85},
+      {"variant": "no_bplane", "comp_bytes": 31439153, "cr": 2.164429, "enc_gbs": 0.576476, "dec_gbs": 2.538794, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 85},
+      {"variant": "no_f32_narrow", "comp_bytes": 31307558, "cr": 2.173526, "enc_gbs": 0.294562, "dec_gbs": 2.128802, "n_bplane": 309, "n_f32_narrow": 0, "n_dict10": 85},
+      {"variant": "no_dict10", "comp_bytes": 31682893, "cr": 2.147777, "enc_gbs": 0.298964, "dec_gbs": 2.114244, "n_bplane": 394, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 32086445, "cr": 2.120765, "enc_gbs": 0.619989, "dec_gbs": 2.564735, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]},
+    {"name": "blind3_sci_copper_d2x_f32", "suite": "blind_v3", "group": "BLIND_V3_SCI", "dtype": "f32", "orig_bytes": 357660280, "variants": [
+      {"variant": "v3_full", "comp_bytes": 164450233, "cr": 2.174885, "enc_gbs": 0.462651, "dec_gbs": 2.541020, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_bplane", "comp_bytes": 164450233, "cr": 2.174885, "enc_gbs": 0.696744, "dec_gbs": 2.552383, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_f32_narrow", "comp_bytes": 164450233, "cr": 2.174885, "enc_gbs": 0.463059, "dec_gbs": 2.544382, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "no_dict10", "comp_bytes": 164450233, "cr": 2.174885, "enc_gbs": 0.516304, "dec_gbs": 2.547003, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0},
+      {"variant": "v21_equiv_sf04", "comp_bytes": 164450233, "cr": 2.174885, "enc_gbs": 0.827378, "dec_gbs": 2.543840, "n_bplane": 0, "n_f32_narrow": 0, "n_dict10": 0}
+    ]}
+  ]
+}

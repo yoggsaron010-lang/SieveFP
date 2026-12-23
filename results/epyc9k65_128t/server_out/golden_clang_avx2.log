@@ -1,0 +1,4 @@
+[GOLDEN] db_corp_f64: dec_1T=OK dec_MT(128T)=OK reenc_1T_byte_eq=YES reenc_MT_byte_eq=YES bytes=1778490
+[GOLDEN] blind3_db_salaries_f64: dec_1T=OK dec_MT(128T)=OK reenc_1T_byte_eq=YES reenc_MT_byte_eq=YES bytes=8283042
+[GOLDEN] sci_exaalt_xx_f32: dec_1T=OK dec_MT(128T)=OK reenc_1T_byte_eq=YES reenc_MT_byte_eq=YES bytes=9084211
+CROSS-OS GOLDEN VERIFICATION PASSED (3 datasets, 100% byte-identical).

@@ -1,0 +1,8 @@
+{
+  "sf_flat": 325490760,
+  "sf_shaped": 159092564,
+  "demux": true,
+  "bswap": false,
+  "tiles": 10899,
+  "plan_sha256": "2ef579c7bd7a4c18908400038c97c0e2f1fcb2b516cb61bc798669caa4bd0cda"
+}

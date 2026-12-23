@@ -1,0 +1,11 @@
+[package]
+name = "modern-pco"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "modern-pco"
+path = "main.rs"
+
+[dependencies]
+pco = "=1.1.0"

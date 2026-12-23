@@ -1,0 +1,62 @@
+=== SieveFP-v3.1 Linux/Server TPDS Suite ===
+Tag=perf_snapshot_64t Compiler=clang-18.1 ISA=AVX512 MaxThreads=128 Datasets=7
+
+--- Dataset [1/7] astro_mhd_f64 (f64, 548.5 MB) ---
+  SieveFP_v31_SF04   T= 64 CR=36.865 Enc=86.61 GB/s Dec=125.09 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=29.494 Enc=31.38 GB/s Dec=67.98 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=28.730 Enc=85.17 GB/s Dec=160.73 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=29.875 Enc=53.16 GB/s Dec=143.51 GB/s (det=OK)
+
+--- Dataset [2/7] wave_f32 (f32, 536.9 MB) ---
+  SieveFP_v31_SF04   T= 64 CR=2.852 Enc=26.77 GB/s Dec=84.28 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=1.734 Enc=12.46 GB/s Dec=44.87 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=1.406 Enc=18.02 GB/s Dec=110.77 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=1.253 Enc=9.36 GB/s Dec=77.93 GB/s (det=OK)
+
+--- Dataset [3/7] hdr_night_f32 (f32, 536.9 MB) ---
+  SieveFP_v31_SF04   T= 64 CR=3.903 Enc=22.41 GB/s Dec=99.80 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=3.645 Enc=14.85 GB/s Dec=47.62 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=3.494 Enc=23.29 GB/s Dec=107.57 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=2.839 Enc=9.12 GB/s Dec=58.92 GB/s (det=OK)
+
+--- Dataset [4/7] nyc_taxi2015_f64 (f64, 713.9 MB) ---
+  SieveFP_v31_SF04   T= 64 CR=4.488 Enc=16.32 GB/s Dec=72.63 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=2.493 Enc=8.48 GB/s Dec=41.50 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=2.175 Enc=9.58 GB/s Dec=60.19 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=2.919 Enc=9.04 GB/s Dec=62.05 GB/s (det=OK)
+
+--- Dataset [5/7] msg_bt_f64 (f64, 266.4 MB) ---
+  SieveFP_v31_SF04   T= 64 CR=1.333 Enc=28.23 GB/s Dec=89.91 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=1.376 Enc=9.00 GB/s Dec=35.06 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=1.319 Enc=10.83 GB/s Dec=108.18 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=1.125 Enc=8.32 GB/s Dec=78.18 GB/s (det=OK)
+
+--- Dataset [6/7] db_food_f64 (f64, 41.7 MB) ---
+  SieveFP_v31_SF04   T= 64 CR=2.548 Enc=13.32 GB/s Dec=100.58 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=2.505 Enc=3.89 GB/s Dec=12.45 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=2.407 Enc=17.29 GB/s Dec=78.37 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=2.042 Enc=1.79 GB/s Dec=6.91 GB/s (det=OK)
+
+--- Dataset [7/7] blind3_sci_copper_d2x_f32 (f32, 357.7 MB) ---
+  SieveFP_v31_SF04   T= 64 CR=2.175 Enc=22.96 GB/s Dec=91.33 GB/s (det=OK)
+  BS_Zstd3_MT_4M     T= 64 CR=1.425 Enc=10.00 GB/s Dec=45.14 GB/s (det=OK)
+  BS_Zstd3_MT_64K    T= 64 CR=1.336 Enc=18.34 GB/s Dec=105.04 GB/s (det=OK)
+  Zstd3_MT_4M        T= 64 CR=1.149 Enc=10.04 GB/s Dec=62.59 GB/s (det=OK)
+
+Saved TPDS server benchmark results to server_out/perf_snapshot_64t.json
+
+ Performance counter stats for 'server_out/bin/bench_clang_native --data-dir /home/ubuntu/fcbench-data --threads 64 --skip-stream --skip-ra --tag perf_snapshot_64t --out-json server_out/perf_snapshot_64t.json':
+
+ 1,579,895,715,723      cycles                                                                
+ 2,008,933,990,493      instructions                     #    1.27  insn per cycle            
+    50,578,581,181      cache-references                                                      
+     5,299,833,618      cache-misses                     #   10.48% of all cache refs         
+   <not supported>      LLC-loads                                                             
+   <not supported>      LLC-load-misses                                                       
+
+       7.698250082 seconds time elapsed
+
+     419.822064000 seconds user
+       8.785861000 seconds sys
+
+

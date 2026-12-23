@@ -1,0 +1,135 @@
+[
+  {
+    "name": "astro_mhd_f64",
+    "dtype": "f64",
+    "dims": [
+      130,
+      514,
+      1026
+    ],
+    "path": "data/external_blind/astro_mhd_f64",
+    "bytes": 548458560,
+    "sha256": "6f945440a43c82c8d7bbc279dbe5ca48edd3389910bf7041dd0007a95b4004ef",
+    "sf_bytes": 14877482,
+    "sf_flat_bytes": 17340734,
+    "pco_bytes": 15561867,
+    "pco_flat_bytes": 18042116,
+    "demux": false,
+    "bswap": false,
+    "tiles": 10725,
+    "tiles_flat": 8369
+  },
+  {
+    "name": "wave_f32",
+    "dtype": "f32",
+    "dims": [
+      512,
+      512,
+      512
+    ],
+    "path": "data/external_blind/wave_f32",
+    "bytes": 536870912,
+    "sha256": "c98c61309f70f092d64d44665f3206a5327f0a3ca631df596caf5ad64a39d0e2",
+    "sf_bytes": 188270263,
+    "sf_flat_bytes": 276577868,
+    "pco_bytes": 210587284,
+    "pco_flat_bytes": 181123370,
+    "demux": false,
+    "bswap": false,
+    "tiles": 16384,
+    "tiles_flat": 16384
+  },
+  {
+    "name": "hdr_night_f32",
+    "dtype": "f32",
+    "dims": [
+      8192,
+      16384
+    ],
+    "path": "data/external_blind/hdr_night_f32",
+    "bytes": 536870912,
+    "sha256": "91feee892ab7b57f1fadbfbb58c1e5241a808ca179dbf5f90589799f1013029f",
+    "sf_bytes": 137565510,
+    "sf_flat_bytes": 163622543,
+    "pco_bytes": 127867724,
+    "pco_flat_bytes": 158978886,
+    "demux": false,
+    "bswap": false,
+    "tiles": 16384,
+    "tiles_flat": 16384
+  },
+  {
+    "name": "nyc_taxi2015_f64",
+    "dtype": "f64",
+    "dims": [
+      12748986,
+      7
+    ],
+    "path": "data/external_blind/nyc_taxi2015_f64",
+    "bytes": 713943216,
+    "sha256": "ba74ac209129b007d4c7b78957752a4ec40b26856e3a76db0c98345e51428de1",
+    "sf_bytes": 159092564,
+    "sf_flat_bytes": 325490760,
+    "pco_bytes": 142714628,
+    "pco_flat_bytes": 265855488,
+    "demux": true,
+    "bswap": false,
+    "tiles": 10899,
+    "tiles_flat": 10894
+  },
+  {
+    "name": "msg_bt_f64",
+    "dtype": "f64",
+    "dims": [
+      33298679
+    ],
+    "path": "data/dev/msg_bt_f64",
+    "bytes": 266389432,
+    "sha256": "7894b66d5df6107af74926c40cef1a2a367904f325edfa2e563dff5f71a359e2",
+    "sf_bytes": 199807228,
+    "sf_flat_bytes": 199807228,
+    "pco_bytes": 206394169,
+    "pco_flat_bytes": 206394169,
+    "demux": false,
+    "bswap": false,
+    "tiles": 4065,
+    "tiles_flat": 4065
+  },
+  {
+    "name": "db_food_f64",
+    "dtype": "f64",
+    "dims": [
+      5216593
+    ],
+    "path": "data/external_ood/db_food_f64.bin",
+    "bytes": 41732744,
+    "sha256": "a65d2b7ea6d88125f09ae05af07cd444a65779558faa600a3c864527b37f968b",
+    "sf_bytes": 16379095,
+    "sf_flat_bytes": 16379095,
+    "pco_bytes": 14168591,
+    "pco_flat_bytes": 14168591,
+    "demux": false,
+    "bswap": false,
+    "tiles": 637,
+    "tiles_flat": 637
+  },
+  {
+    "name": "blind3_sci_copper_d2x_f32",
+    "dtype": "f32",
+    "dims": [
+      83,
+      1077290
+    ],
+    "path": "data/blind_v3/blind3_sci_copper_d2x_f32.bin",
+    "bytes": 357660280,
+    "sha256": "54a2020238cf6d84e610be487fe919ef609bf4fe1d5b4830af96f37069a01adf",
+    "sf_bytes": 164450233,
+    "sf_flat_bytes": 200232487,
+    "pco_bytes": 190569749,
+    "pco_flat_bytes": 230055526,
+    "demux": false,
+    "bswap": false,
+    "tiles": 16834,
+    "tiles_flat": 10915
+  }
+]

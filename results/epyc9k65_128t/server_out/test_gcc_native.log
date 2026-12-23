@@ -1,0 +1,9 @@
+  DecodeWorkspace bytes OK (f64=397632, f32=233792)
+  Strict input validation & error contract OK
+  Full 32-bit MXCSR invariance (all 5 modes x 5 paths x caller+workers) OK
+  Bidirectional v3.0 <-> v3.1 SF04 & SF03 backward compat OK
+  Sf04Reader O(1) 1-elem const-tile read_range median ns: 256T=403.072, 4096T=404.147, 16384T=399.942, 32768T=393.493
+  2D copper [83, 1077290] row-wrap fix OK (decoded <= 82 tiles vs 8417 in v3.0)
+  Parallel determinism (1..16T) & exhaustive 1D/2D/3D minimal range queries OK
+  Prefix truncation & 10000-trial fuzzing OK
+ALL SIEVEFP-V3.1 CONTRACT & SAFETY TESTS PASSED!

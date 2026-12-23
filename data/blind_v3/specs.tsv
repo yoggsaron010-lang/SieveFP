@@ -1,0 +1,9 @@
+blind3_db_eixo_f64	BLIND_V3_DB	f64	data/blind_v3/blind3_db_eixo_f64.bin	7505003
+blind3_db_salaries_f64	BLIND_V3_DB	f64	data/blind_v3/blind3_db_salaries_f64.bin	1173455
+blind3_db_taxpayer_f64	BLIND_V3_DB	f64	data/blind_v3/blind3_db_taxpayer_f64.bin	9153272
+blind3_db_motos_f64	BLIND_V3_DB	f64	data/blind_v3/blind3_db_motos_f64.bin	14107171
+blind3_sci_cesm_0_f32	BLIND_V3_SCI	f32	data/blind_v3/blind3_sci_cesm_0_f32.bin	1800,3600
+blind3_sci_cesm_1_f32	BLIND_V3_SCI	f32	data/blind_v3/blind3_sci_cesm_1_f32.bin	1800,3600
+blind3_sci_cesm_2_f32	BLIND_V3_SCI	f32	data/blind_v3/blind3_sci_cesm_2_f32.bin	1800,3600
+blind3_sci_copper_d1x_f32	BLIND_V3_SCI	f32	data/blind_v3/blind3_sci_copper_d1x_f32.bin	5423,3137
+blind3_sci_copper_d2x_f32	BLIND_V3_SCI	f32	data/blind_v3/blind3_sci_copper_d2x_f32.bin	83,1077290

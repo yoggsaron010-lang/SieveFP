@@ -1,0 +1,153 @@
+{
+  "datasets": [
+    {
+      "bytes": 60040024,
+      "n_elems": 7505003,
+      "sha256": "357f9c0afaf510124662a89754f98bfe6e824cccd26978977fc60814aabf78da",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9998,
+      "name": "blind3_db_eixo_f64",
+      "group": "BLIND_V3_DB",
+      "source": "CWI_PublicBI",
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/Eixo/Eixo_1.csv.bz2",
+      "dtype": "f64",
+      "dims": [
+        7505003
+      ],
+      "rel_path": "data/blind_v3/blind3_db_eixo_f64.bin"
+    },
+    {
+      "bytes": 9387640,
+      "n_elems": 1173455,
+      "sha256": "183b3175894ec84f5ac2477543fef7f93c05cd5b0ac5f9606f76fc740e3e4eed",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9384,
+      "name": "blind3_db_salaries_f64",
+      "group": "BLIND_V3_DB",
+      "source": "CWI_PublicBI",
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/SalariesFrance/SalariesFrance_1.csv.bz2",
+      "dtype": "f64",
+      "dims": [
+        1173455
+      ],
+      "rel_path": "data/blind_v3/blind3_db_salaries_f64.bin"
+    },
+    {
+      "bytes": 73226176,
+      "n_elems": 9153272,
+      "sha256": "1acb97ae947cccbb083c587ea36bfb5235ef0e78c073ca8da18901214bbf9bea",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.73,
+      "name": "blind3_db_taxpayer_f64",
+      "group": "BLIND_V3_DB",
+      "source": "CWI_PublicBI",
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/Taxpayer/Taxpayer_1.csv.bz2",
+      "dtype": "f64",
+      "dims": [
+        9153272
+      ],
+      "rel_path": "data/blind_v3/blind3_db_taxpayer_f64.bin"
+    },
+    {
+      "bytes": 112857368,
+      "n_elems": 14107171,
+      "sha256": "997bc42f5365490f617fc5df90cc320c698e98a7feadd694d9de8df8d4b82d01",
+      "zero_frac": 0.0699,
+      "sample_unique_frac": 0.055,
+      "name": "blind3_db_motos_f64",
+      "group": "BLIND_V3_DB",
+      "source": "CWI_PublicBI",
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/Motos/Motos_1.csv.bz2",
+      "dtype": "f64",
+      "dims": [
+        14107171
+      ],
+      "rel_path": "data/blind_v3/blind3_db_motos_f64.bin"
+    },
+    {
+      "bytes": 25920000,
+      "n_elems": 6480000,
+      "sha256": "472f169e668049fa46b69698d8a47ce7d74c557e830344fced47b55c0a3829a4",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9873,
+      "name": "blind3_sci_cesm_0_f32",
+      "group": "BLIND_V3_SCI",
+      "source": "ANL_SDRBench",
+      "source_url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/CESM-ATM/SDRBENCH-CESM-ATM-1800x3600.tar.gz",
+      "dtype": "f32",
+      "dims": [
+        1800,
+        3600
+      ],
+      "rel_path": "data/blind_v3/blind3_sci_cesm_0_f32.bin"
+    },
+    {
+      "bytes": 25920000,
+      "n_elems": 6480000,
+      "sha256": "2f05bb17391c00a6d5948ef062537fafd44b27fc09e47c06c3f0112718be65d8",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9911,
+      "name": "blind3_sci_cesm_1_f32",
+      "group": "BLIND_V3_SCI",
+      "source": "ANL_SDRBench",
+      "source_url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/CESM-ATM/SDRBENCH-CESM-ATM-1800x3600.tar.gz",
+      "dtype": "f32",
+      "dims": [
+        1800,
+        3600
+      ],
+      "rel_path": "data/blind_v3/blind3_sci_cesm_1_f32.bin"
+    },
+    {
+      "bytes": 25920000,
+      "n_elems": 6480000,
+      "sha256": "289f9196036e93e129b9c142444c225065740a783ec76877fc2d5b9fa13d0a3e",
+      "zero_frac": 0.0491,
+      "sample_unique_frac": 0.4267,
+      "name": "blind3_sci_cesm_2_f32",
+      "group": "BLIND_V3_SCI",
+      "source": "ANL_SDRBench",
+      "source_url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/CESM-ATM/SDRBENCH-CESM-ATM-1800x3600.tar.gz",
+      "dtype": "f32",
+      "dims": [
+        1800,
+        3600
+      ],
+      "rel_path": "data/blind_v3/blind3_sci_cesm_2_f32.bin"
+    },
+    {
+      "bytes": 68047804,
+      "n_elems": 17011951,
+      "sha256": "0e18c9f18eefaff93295e892f5407ce5e8b33b230d31ee73f81785d9a76ed246",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.3546,
+      "name": "blind3_sci_copper_d1x_f32",
+      "group": "BLIND_V3_SCI",
+      "source": "ANL_SDRBench",
+      "source_url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/EXAALT/SDRBENCH-EXAALT-copper.tar.gz",
+      "dtype": "f32",
+      "dims": [
+        5423,
+        3137
+      ],
+      "rel_path": "data/blind_v3/blind3_sci_copper_d1x_f32.bin"
+    },
+    {
+      "bytes": 357660280,
+      "n_elems": 89415070,
+      "sha256": "54a2020238cf6d84e610be487fe919ef609bf4fe1d5b4830af96f37069a01adf",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9188,
+      "name": "blind3_sci_copper_d2x_f32",
+      "group": "BLIND_V3_SCI",
+      "source": "ANL_SDRBench",
+      "source_url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/EXAALT/SDRBENCH-EXAALT-copper.tar.gz",
+      "dtype": "f32",
+      "dims": [
+        83,
+        1077290
+      ],
+      "rel_path": "data/blind_v3/blind3_sci_copper_d2x_f32.bin"
+    }
+  ]
+}

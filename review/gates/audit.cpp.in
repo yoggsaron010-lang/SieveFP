@@ -1,0 +1,84 @@
+#include <vector>
+#include <bit>
+struct Trace {
+    unsigned visited=0, rejected=0;
+    bool outer=false, tried[3]={}, complete[3]={}, shorter[3]={}, accepted[3]={};
+};
+std::vector<Trace> trace;
+thread_local Trace* current;
+int arm;
+inline bool reject(int rule, bool denied) {
+    current->visited |= 1u << rule;
+    if (denied) current->rejected |= 1u << rule;
+    return denied && arm != rule;
+}
+inline bool consider(int mode, bool shorter, bool margin) {
+    current->complete[mode]=true;
+    current->shorter[mode]=shorter;
+    return current->accepted[mode]=shorter && (!mode || !reject(6+mode, !margin));
+}
+#include "compare.hpp"
+// HELPERS
+
+template<class PT> void test(const DsSpec& d) {
+    auto raw=read_bin(d.rel_path);
+    size_t n=1;
+    for(auto x:d.dims) n*=x;
+    if(n*sizeof(PT)!=raw.size()) std::exit(2);
+    std::vector<PT> decoded(n);
+    std::vector<uint8_t> baseline;
+    std::vector<Trace> control;
+    sfd::Sf04Index base;
+    std::cerr<<d.name<<std::endl;
+    for(arm=0;arm<=8;++arm) {
+        sf::SieveStats st;
+        std::vector<uint8_t> frame;
+        size_t len=0,m=0;
+        if(sf::compress_parallel_checked<PT>(reinterpret_cast<const PT*>(raw.data()),n,d.dims,
+            frame,len,8,sf::SieveConfig{},&st)!=sf::DecodeStatus::Ok) std::exit(6);
+        if(sf::decompress_parallel_checked<PT>(frame.data(),len,decoded.data(),n,m,8)!=sf::DecodeStatus::Ok
+           || m!=n || std::memcmp(decoded.data(),raw.data(),raw.size())) std::exit(7);
+        frame.resize(len);
+        sfd::Sf04Index idx;
+        if(sfd::parse_sf04_index<PT>(frame.data(),len,idx)!=sf::DecodeStatus::Ok
+           || idx.n_tiles!=trace.size() || idx.n_tiles!=st.n_blocks) std::exit(8);
+        if(!arm) { control=trace; base=idx; }
+        if(idx.n_tiles!=base.n_tiles) std::exit(9);
+        int k=arm==1?0:(arm==5||arm==6||arm==8?2:1);
+        int pred[]={sfd::PRED_F32_NARROW,sfd::PRED_DICT10,sfd::PRED_BPLANE};
+        long long visited=0,blocked=0,overlap=0,extra=0,complete=0,shorter=0,accepted=0,selected=0;
+        long long wins=0,losses=0,saved=0,changed=0,counts[3]={};
+        for(size_t t=0;t<trace.size();++t) {
+            const auto& c=control[t]; const auto& v=trace[t];
+            for(int i=0;i<3;i++) counts[i]+=v.tried[i];
+            auto before=base.tile_end(t)-base.tile_begin(t), after=idx.tile_end(t)-idx.tile_begin(t);
+            auto buf=frame.data()+idx.tile_begin(t);
+            bool diff=arm && (before!=after || std::memcmp(baseline.data()+base.tile_begin(t),buf,after));
+            changed+=diff; wins+=after<before; losses+=after>before;
+            saved+=(long long)before-(long long)after;
+            visited+=(c.visited>>arm)&1;
+            if(c.rejected & (1u<<arm)) {
+                blocked++; overlap+=std::popcount(c.rejected)>1;
+                extra+=v.tried[k] && !c.tried[k]; complete+=v.complete[k];
+                shorter+=v.shorter[k]; accepted+=v.accepted[k];
+                selected+=buf[0]==sfd::BLK_ENCODED && ((buf[1]>>2)&15)==pred[k];
+            } else if(diff) std::exit(10);
+            if(before!=after) std::cout<<"tile "<<d.name<<' '<<arm<<' '<<t<<' '<<before<<' '<<after<<'\n';
+        }
+        if(!arm) baseline.swap(frame);
+        if(saved!=(long long)baseline.size()-(long long)len || counts[0]!=st.n_f32_narrow_tried
+           || counts[1]!=st.n_dict10_tried || counts[2]!=st.n_bplane_tried) std::exit(11);
+        std::cout<<"row "<<d.suite<<' '<<d.group<<' '<<d.name<<' '<<arm<<' '<<trace.size()<<' '<<len
+            <<' '<<visited<<' '<<blocked<<' '<<overlap<<' '<<extra<<' '<<complete<<' '<<shorter
+            <<' '<<accepted<<' '<<selected<<' '<<changed<<' '<<wins<<' '<<losses<<' '<<saved
+            <<' '<<counts[0]<<' '<<counts[1]<<' '<<counts[2]<<'\n';
+    }
+}
+int main() {
+    const std::string base=".";
+    // DATASETS
+    append_tsv(all,base+"/data/fresh_ood_v311/specs.tsv","fresh");
+    for(const auto& d:all) {
+        if(d.dtype=="f32") test<float>(d); else test<double>(d);
+    }
+}

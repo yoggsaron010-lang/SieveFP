@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-12-15T09:55:07.928923+00:00",
+  "datasets": [
+    {
+      "name": "fresh_ligo_gw150914_h1_f64",
+      "source": "LIGO_GWOSC",
+      "dtype": "f64",
+      "dims": "16777216",
+      "bytes": 134217728,
+      "sha256": "3f9eb6b9e8b93af1c290152e1aa1d2e573c133d503e2251c865c61a9576bb2e3",
+      "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/H-H1_GWOSC_4KHZ_R1-1126257415-4096.hdf5"
+    },
+    {
+      "name": "fresh_uci_household_power_f64",
+      "source": "UCI_SMARTMETER",
+      "dtype": "f64",
+      "dims": "2049280,7",
+      "bytes": 114759680,
+      "sha256": "86291a6eeb1077e03c54e5637d1438ae84a8d819831dbd8ede40d90c8449ce45",
+      "url": "https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip"
+    },
+    {
+      "name": "fresh_copernicus_alps_dem_f32",
+      "source": "ESA_COPERNICUS",
+      "dtype": "f32",
+      "dims": "3600,3600",
+      "bytes": 51840000,
+      "sha256": "2c345b5d2f38568f3e0c75bbac0998432b75763677452699c80603be71d270e1",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E008_00_DEM/Copernicus_DSM_COG_10_N46_00_E008_00_DEM.tif"
+    },
+    {
+      "name": "fresh_uci_yearmsd_timbre_f64",
+      "source": "UCI_YEARMSD",
+      "dtype": "f64",
+      "dims": "515345,90",
+      "bytes": 371048400,
+      "sha256": "f80533da49c14bb97a399ff425eabb74a15524d75eba04556260269713d03f96",
+      "url": "https://archive.ics.uci.edu/static/public/203/yearpredictionmsd.zip"
+    }
+  ]
+}

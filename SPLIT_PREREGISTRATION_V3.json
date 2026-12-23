@@ -1,0 +1,76 @@
+{
+  "preregistered_at": "2026-12-14T14:36:00+08:00",
+  "version": "v3",
+  "rule": "BLIND_V3 is locked BEFORE designing, tuning, or implementing SieveFP-v3 (SF04). Zero downloads, inspections, or runs on BLIND_V3 are permitted until FROZEN_V3_MANIFEST.json is generated and hashed.",
+  "amendment": {
+    "recorded_at_utc": "2026-12-14T07:22:00Z",
+    "note": "FROZEN_V3_MANIFEST.json was already locked prior to unpacking SDRBENCH-EXAALT-copper.tar.gz. The tarball contains only dataset1-5423x3137.{x,y,z}.f32.dat and dataset2-83x1077290.{x,y,z}.f32.dat (no xx/vx members). Deterministically selected dataset1-5423x3137.x.f32.dat -> blind3_sci_copper_d1x_f32 ([5423, 3137]) and dataset2-83x1077290.x.f32.dat -> blind3_sci_copper_d2x_f32 ([83, 1077290]) prior to any benchmark execution."
+  },
+  "blind_v3_db": [
+    {
+      "name": "blind3_db_eixo_f64",
+      "source": "CWI_PublicBI",
+      "url": "https://event.cwi.nl/da/PublicBIbenchmark/Eixo/Eixo_1.csv.bz2",
+      "selection_rule": "Deterministic richest non-zero finite f64 column (zero_frac < 0.60, n_uniq >= 100, rows >= 50000; ranked by (has_frac, n_uniq, n_rows, -col_idx))."
+    },
+    {
+      "name": "blind3_db_salaries_f64",
+      "source": "CWI_PublicBI",
+      "url": "https://event.cwi.nl/da/PublicBIbenchmark/SalariesFrance/SalariesFrance_1.csv.bz2",
+      "selection_rule": "Deterministic richest non-zero finite f64 column (zero_frac < 0.60, n_uniq >= 100, rows >= 50000)."
+    },
+    {
+      "name": "blind3_db_taxpayer_f64",
+      "source": "CWI_PublicBI",
+      "url": "https://event.cwi.nl/da/PublicBIbenchmark/Taxpayer/Taxpayer_1.csv.bz2",
+      "selection_rule": "Deterministic richest non-zero finite f64 column (zero_frac < 0.60, n_uniq >= 100, rows >= 50000)."
+    },
+    {
+      "name": "blind3_db_motos_f64",
+      "source": "CWI_PublicBI",
+      "url": "https://event.cwi.nl/da/PublicBIbenchmark/Motos/Motos_1.csv.bz2",
+      "fallback_url": "https://event.cwi.nl/da/PublicBIbenchmark/Generico/Generico_1.csv.bz2",
+      "selection_rule": "Deterministic richest non-zero finite f64 column from Motos_1 (or Generico_1 if Motos_1 has no qualifying f64 column)."
+    }
+  ],
+  "blind_v3_sci": [
+    {
+      "name": "blind3_sci_cesm_0_f32",
+      "source": "ANL_SDRBench",
+      "url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/CESM-ATM/SDRBENCH-CESM-ATM-1800x3600.tar.gz",
+      "dtype": "f32",
+      "dims": [1800, 3600],
+      "selection_rule": "First 3 exact 25,920,000-byte binary fields sorted lexicographically by archive member name (excluding CLEAR/mask files)."
+    },
+    {
+      "name": "blind3_sci_cesm_1_f32",
+      "source": "ANL_SDRBench",
+      "url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/CESM-ATM/SDRBENCH-CESM-ATM-1800x3600.tar.gz",
+      "dtype": "f32",
+      "dims": [1800, 3600],
+      "selection_rule": "2nd exact 25,920,000-byte binary field sorted lexicographically."
+    },
+    {
+      "name": "blind3_sci_cesm_2_f32",
+      "source": "ANL_SDRBench",
+      "url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/CESM-ATM/SDRBENCH-CESM-ATM-1800x3600.tar.gz",
+      "dtype": "f32",
+      "dims": [1800, 3600],
+      "selection_rule": "3rd exact 25,920,000-byte binary field sorted lexicographically."
+    },
+    {
+      "name": "blind3_sci_copper_xx_f32",
+      "source": "ANL_SDRBench",
+      "url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/EXAALT/SDRBENCH-EXAALT-copper.tar.gz",
+      "dtype": "f32",
+      "selection_rule": "Largest-timestep xx particle coordinate .f32/.dat2 member."
+    },
+    {
+      "name": "blind3_sci_copper_vx_f32",
+      "source": "ANL_SDRBench",
+      "url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/EXAALT/SDRBENCH-EXAALT-copper.tar.gz",
+      "dtype": "f32",
+      "selection_rule": "Largest-timestep vx particle velocity .f32/.dat2 member."
+    }
+  ]
+}

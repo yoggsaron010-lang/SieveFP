@@ -1,0 +1,9 @@
+{
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "n_cpus": 2,
+  "isa_flags": [
+    "avx2",
+    "bmi2"
+  ],
+  "bench_output": "wave_3d_f32 | T=1 | CR=1.90094 | Enc=0.13075 GB/s | Dec=0.481664 GB/s\nwave_3d_f32 | T=2 | CR=1.90094 | Enc=0.152875 GB/s | Dec=0.65297 GB/s\nbplane_noisy_f64 | T=1 | CR=1.22948 | Enc=0.183527 GB/s | Dec=1.28924 GB/s\nbplane_noisy_f64 | T=2 | CR=1.22948 | Enc=0.293916 GB/s | Dec=2.44265 GB/s\nf32_narrow_f64 | T=1 | CR=2.34354 | Enc=0.137198 GB/s | Dec=0.445917 GB/s\nf32_narrow_f64 | T=2 | CR=2.34354 | Enc=0.17777 GB/s | Dec=0.501559 GB/s\n"
+}

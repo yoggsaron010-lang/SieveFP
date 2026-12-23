@@ -1,0 +1,270 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "compiler": "clang version 22.1.7 (https://github.com/llvm/llvm-project.git a255c1ed36a1d06f79bd2633ba9f8d900153007c)",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-march=native",
+    "-fopenmp",
+    "-Isrc",
+    "-Ibaselines/zstd/lib",
+    "-Ibuild/review_storage",
+    "review/storage/driver.cpp",
+    "build/libzstd_asm_mt.a",
+    "-o",
+    "build\\review_storage\\storage.exe"
+  ],
+  "seed": 20260712,
+  "threads": 16,
+  "datasets": {
+    "astro_mhd_f64": {
+      "raw": {
+        "bytes": 548458560,
+        "reference_bytes": 548458560,
+        "delta_bytes": 0,
+        "read_ns": 121764700.0,
+        "decode_ns": 0.0,
+        "total_ns": 121764700.0,
+        "GB_s": 4.504249261074843
+      },
+      "SF04": {
+        "bytes": 14877482,
+        "reference_bytes": 14877482,
+        "delta_bytes": 0,
+        "read_ns": 3119750.0,
+        "decode_ns": 32038100.0,
+        "total_ns": 35145600.0,
+        "GB_s": 15.60532641354821
+      },
+      "BSZstd3-64K": {
+        "bytes": 19081370,
+        "reference_bytes": 19081370,
+        "delta_bytes": 0,
+        "read_ns": 4035350.0,
+        "decode_ns": 27473500.0,
+        "total_ns": 31608150.0,
+        "GB_s": 17.351808315260463
+      },
+      "raw_over_SF04": 3.464578780843121,
+      "BS_over_SF04": 0.8993487093690249
+    },
+    "wave_f32": {
+      "raw": {
+        "bytes": 536870912,
+        "reference_bytes": 536870912,
+        "delta_bytes": 0,
+        "read_ns": 127604100.0,
+        "decode_ns": 0.0,
+        "total_ns": 127604100.0,
+        "GB_s": 4.207317100312608
+      },
+      "SF04": {
+        "bytes": 188270263,
+        "reference_bytes": 188270263,
+        "delta_bytes": 0,
+        "read_ns": 40741300.0,
+        "decode_ns": 52281300.0,
+        "total_ns": 92658250.0,
+        "GB_s": 5.794097255236312
+      },
+      "BSZstd3-64K": {
+        "bytes": 381709508,
+        "reference_bytes": 381709508,
+        "delta_bytes": 0,
+        "read_ns": 87607600.0,
+        "decode_ns": 36010550.0,
+        "total_ns": 123744750.0,
+        "GB_s": 4.338534863095202
+      },
+      "raw_over_SF04": 1.3771477445343507,
+      "BS_over_SF04": 1.335496299573972
+    },
+    "hdr_night_f32": {
+      "raw": {
+        "bytes": 536870912,
+        "reference_bytes": 536870912,
+        "delta_bytes": 0,
+        "read_ns": 110137400.0,
+        "decode_ns": 0.0,
+        "total_ns": 110137400.0,
+        "GB_s": 4.874555891096031
+      },
+      "SF04": {
+        "bytes": 137565510,
+        "reference_bytes": 137565510,
+        "delta_bytes": 0,
+        "read_ns": 26853350.0,
+        "decode_ns": 38655350.0,
+        "total_ns": 65575750.0,
+        "GB_s": 8.187034261903218
+      },
+      "BSZstd3-64K": {
+        "bytes": 153617418,
+        "reference_bytes": 153617418,
+        "delta_bytes": 0,
+        "read_ns": 30583350.0,
+        "decode_ns": 36633250.0,
+        "total_ns": 67693550.0,
+        "GB_s": 7.9309020135596375
+      },
+      "raw_over_SF04": 1.679544648745916,
+      "BS_over_SF04": 1.032295475080346
+    },
+    "nyc_taxi2015_f64": {
+      "raw": {
+        "bytes": 713943216,
+        "reference_bytes": 713943216,
+        "delta_bytes": 0,
+        "read_ns": 143492100.0,
+        "decode_ns": 0.0,
+        "total_ns": 143492100.0,
+        "GB_s": 4.9754879606612485
+      },
+      "SF04": {
+        "bytes": 159092564,
+        "reference_bytes": 159092564,
+        "delta_bytes": 0,
+        "read_ns": 31412550.0,
+        "decode_ns": 79178700.0,
+        "total_ns": 110785900.0,
+        "GB_s": 6.444350914692213
+      },
+      "BSZstd3-64K": {
+        "bytes": 328207612,
+        "reference_bytes": 328207612,
+        "delta_bytes": 0,
+        "read_ns": 64598400.0,
+        "decode_ns": 89002950.0,
+        "total_ns": 154195100.0,
+        "GB_s": 4.630129076734605
+      },
+      "raw_over_SF04": 1.2952198790640326,
+      "BS_over_SF04": 1.3918296461914377
+    },
+    "msg_bt_f64": {
+      "raw": {
+        "bytes": 266389432,
+        "reference_bytes": 266389432,
+        "delta_bytes": 0,
+        "read_ns": 51755900.0,
+        "decode_ns": 0.0,
+        "total_ns": 51755900.0,
+        "GB_s": 5.147035062669183
+      },
+      "SF04": {
+        "bytes": 199807228,
+        "reference_bytes": 199807228,
+        "delta_bytes": 0,
+        "read_ns": 39361200.0,
+        "decode_ns": 20170400.0,
+        "total_ns": 59471450.0,
+        "GB_s": 4.479282613758366
+      },
+      "BSZstd3-64K": {
+        "bytes": 202021576,
+        "reference_bytes": 202021576,
+        "delta_bytes": 0,
+        "read_ns": 39711000.0,
+        "decode_ns": 18076900.0,
+        "total_ns": 58584100.0,
+        "GB_s": 4.547128521219921
+      },
+      "raw_over_SF04": 0.8702646395875668,
+      "BS_over_SF04": 0.9850793952392283
+    },
+    "db_food_f64": {
+      "raw": {
+        "bytes": 41732744,
+        "reference_bytes": 41732744,
+        "delta_bytes": 0,
+        "read_ns": 8909450.0,
+        "decode_ns": 0.0,
+        "total_ns": 8909450.0,
+        "GB_s": 4.684098793977181
+      },
+      "SF04": {
+        "bytes": 16379095,
+        "reference_bytes": 16379095,
+        "delta_bytes": 0,
+        "read_ns": 3458050.0,
+        "decode_ns": 3600950.0,
+        "total_ns": 7103100.0,
+        "GB_s": 5.8752860018865
+      },
+      "BSZstd3-64K": {
+        "bytes": 17336223,
+        "reference_bytes": 17336223,
+        "delta_bytes": 0,
+        "read_ns": 3708300.0,
+        "decode_ns": 3990250.0,
+        "total_ns": 7839850.0,
+        "GB_s": 5.323155927728209
+      },
+      "raw_over_SF04": 1.2543044586166603,
+      "BS_over_SF04": 1.1037223184243499
+    },
+    "blind3_sci_copper_d2x_f32": {
+      "raw": {
+        "bytes": 357660280,
+        "reference_bytes": 357660280,
+        "delta_bytes": 0,
+        "read_ns": 69701150.0,
+        "decode_ns": 0.0,
+        "total_ns": 69701150.0,
+        "GB_s": 5.131339726819428
+      },
+      "SF04": {
+        "bytes": 164450233,
+        "reference_bytes": 164450233,
+        "delta_bytes": 0,
+        "read_ns": 32575550.0,
+        "decode_ns": 27021850.0,
+        "total_ns": 59827200.0,
+        "GB_s": 5.978221945870774
+      },
+      "BSZstd3-64K": {
+        "bytes": 267793745,
+        "reference_bytes": 267793745,
+        "delta_bytes": 0,
+        "read_ns": 52300600.0,
+        "decode_ns": 24740650.0,
+        "total_ns": 77496250.0,
+        "GB_s": 4.615194670709873
+      },
+      "raw_over_SF04": 1.1650411518506631,
+      "BS_over_SF04": 1.295334730691057
+    }
+  },
+  "aggregate": {
+    "raw": {
+      "bytes": 3001926056,
+      "reference_bytes": 3001926056,
+      "delta_bytes": 0,
+      "read_ns": 633364800.0,
+      "decode_ns": 0.0,
+      "total_ns": 633364800.0,
+      "GB_s": 4.739647760658628
+    },
+    "SF04": {
+      "bytes": 880442375,
+      "reference_bytes": 880442375,
+      "delta_bytes": 0,
+      "read_ns": 177521750.0,
+      "decode_ns": 252946650.0,
+      "total_ns": 430567250.0,
+      "GB_s": 6.972025986649008
+    },
+    "BSZstd3-64K": {
+      "bytes": 1369767452,
+      "reference_bytes": 1369767452,
+      "delta_bytes": 0,
+      "read_ns": 282544600.0,
+      "decode_ns": 235928050.0,
+      "total_ns": 521161750.0,
+      "GB_s": 5.760065960328055
+    },
+    "raw_over_SF04": 1.4710008715247154,
+    "BS_over_SF04": 1.2104073173238328
+  }
+}

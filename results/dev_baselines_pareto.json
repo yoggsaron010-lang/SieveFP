@@ -1,0 +1,82 @@
+{
+  "datasets": [
+    {"name": "citytemp_f32", "domain": "TS", "dtype": "f32", "results": [
+      {"method": "LZ4", "cr": 1.69659, "comp_gbs": 0.556773, "decomp_gbs": 3.9616, "comp_bytes": 6852159, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-1", "cr": 2.29984, "comp_gbs": 0.381953, "decomp_gbs": 1.17552, "comp_bytes": 5054841, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-3", "cr": 2.65938, "comp_gbs": 0.252573, "decomp_gbs": 1.31803, "comp_bytes": 4371432, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+LZ4", "cr": 1.78754, "comp_gbs": 0.906223, "decomp_gbs": 3.1224, "comp_bytes": 6503536, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd1", "cr": 2.48248, "comp_gbs": 0.535825, "decomp_gbs": 1.0666, "comp_bytes": 4682943, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd3", "cr": 2.43079, "comp_gbs": 0.344161, "decomp_gbs": 1.03196, "comp_bytes": 4782518, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+LZ4", "cr": 2.33741, "comp_gbs": 1.99985, "decomp_gbs": 3.40698, "comp_bytes": 4973581, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+Zstd1", "cr": 2.44955, "comp_gbs": 1.04708, "decomp_gbs": 1.07149, "comp_bytes": 4745887, "bit_exact": true, "diff_elems": 0},
+      {"method": "ALP", "cr": 2.98766, "comp_gbs": 3.14955, "decomp_gbs": 14.0165, "comp_bytes": 3891103, "bit_exact": true, "diff_elems": 0},
+      {"method": "fpzip", "cr": 1.47221, "comp_gbs": 0.118435, "decomp_gbs": 0.0982421, "comp_bytes": 7896497, "bit_exact": true, "diff_elems": 0},
+      {"method": "ndzip-CPU", "cr": 1.30554, "comp_gbs": 4.6268, "decomp_gbs": 3.43578, "comp_bytes": 8904600, "bit_exact": true, "diff_elems": 0}
+    ]},
+    {"name": "hst_wfc3_ir_f32", "domain": "OBS", "dtype": "f32", "results": [
+      {"method": "LZ4", "cr": 1.524, "comp_gbs": 6.18664, "decomp_gbs": 9.02628, "comp_bytes": 15758126, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-1", "cr": 1.76562, "comp_gbs": 1.26907, "decomp_gbs": 1.09762, "comp_bytes": 13601665, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-3", "cr": 1.77271, "comp_gbs": 0.896529, "decomp_gbs": 1.0968, "comp_bytes": 13547225, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+LZ4", "cr": 1.92778, "comp_gbs": 2.65703, "decomp_gbs": 4.59351, "comp_bytes": 12457470, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd1", "cr": 2.00389, "comp_gbs": 1.344, "decomp_gbs": 2.46021, "comp_bytes": 11984330, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd3", "cr": 2.00676, "comp_gbs": 0.686191, "decomp_gbs": 2.56514, "comp_bytes": 11967230, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+LZ4", "cr": 1.86408, "comp_gbs": 1.58493, "decomp_gbs": 3.50277, "comp_bytes": 12883204, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+Zstd1", "cr": 1.90675, "comp_gbs": 0.74268, "decomp_gbs": 2.94183, "comp_bytes": 12594878, "bit_exact": true, "diff_elems": 0},
+      {"method": "ALP", "cr": 1.26113, "comp_gbs": 1.17857, "decomp_gbs": 9.61767, "comp_bytes": 19042625, "bit_exact": true, "diff_elems": 0},
+      {"method": "fpzip", "cr": 1.80404, "comp_gbs": 0.153823, "decomp_gbs": 0.118599, "comp_bytes": 13311936, "bit_exact": true, "diff_elems": 0},
+      {"method": "ndzip-CPU", "cr": 1.74513, "comp_gbs": 3.8151, "decomp_gbs": 3.49828, "comp_bytes": 13761296, "bit_exact": true, "diff_elems": 0}
+    ]},
+    {"name": "turbulence_f32", "domain": "HPC", "dtype": "f32", "results": [
+      {"method": "LZ4", "cr": 0.996092, "comp_gbs": 11.7714, "decomp_gbs": 20.4326, "comp_bytes": 67372132, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-1", "cr": 1.09255, "comp_gbs": 1.25974, "decomp_gbs": 0.640256, "comp_bytes": 61424338, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-3", "cr": 1.09261, "comp_gbs": 0.768414, "decomp_gbs": 0.59794, "comp_bytes": 61420422, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+LZ4", "cr": 1.17784, "comp_gbs": 2.15871, "decomp_gbs": 4.38867, "comp_bytes": 56976076, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd1", "cr": 1.25075, "comp_gbs": 1.24469, "decomp_gbs": 2.62603, "comp_bytes": 53654719, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd3", "cr": 1.25215, "comp_gbs": 1.17998, "decomp_gbs": 2.80798, "comp_bytes": 53594806, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+LZ4", "cr": 1.17465, "comp_gbs": 1.97458, "decomp_gbs": 3.16272, "comp_bytes": 57130748, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+Zstd1", "cr": 1.18663, "comp_gbs": 0.753813, "decomp_gbs": 2.76958, "comp_bytes": 56554244, "bit_exact": true, "diff_elems": 0},
+      {"method": "ALP", "cr": 1.17941, "comp_gbs": 0.645433, "decomp_gbs": 7.62272, "comp_bytes": 56900422, "bit_exact": true, "diff_elems": 0},
+      {"method": "fpzip", "cr": 1.42223, "comp_gbs": 0.130396, "decomp_gbs": 0.103503, "comp_bytes": 47185623, "bit_exact": true, "diff_elems": 0},
+      {"method": "ndzip-CPU", "cr": 1.23219, "comp_gbs": 3.04831, "decomp_gbs": 3.11274, "comp_bytes": 54463060, "bit_exact": true, "diff_elems": 0}
+    ]},
+    {"name": "num_brain_f64", "domain": "HPC", "dtype": "f64", "results": [
+      {"method": "LZ4", "cr": 0.996092, "comp_gbs": 11.5421, "decomp_gbs": 20.0744, "comp_bytes": 142396434, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-1", "cr": 1.06468, "comp_gbs": 1.30334, "decomp_gbs": 0.644268, "comp_bytes": 133223593, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-3", "cr": 1.06574, "comp_gbs": 0.714659, "decomp_gbs": 0.588249, "comp_bytes": 133090607, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+LZ4", "cr": 1.21226, "comp_gbs": 2.63859, "decomp_gbs": 5.47594, "comp_bytes": 117004636, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd1", "cr": 1.2601, "comp_gbs": 1.81819, "decomp_gbs": 3.30661, "comp_bytes": 112562294, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd3", "cr": 1.26505, "comp_gbs": 1.40705, "decomp_gbs": 3.30095, "comp_bytes": 112121745, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+LZ4", "cr": 1.18377, "comp_gbs": 1.969, "decomp_gbs": 3.14401, "comp_bytes": 119820979, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+Zstd1", "cr": 1.18673, "comp_gbs": 0.752365, "decomp_gbs": 2.98686, "comp_bytes": 119522003, "bit_exact": true, "diff_elems": 0},
+      {"method": "ALP", "cr": 1.15813, "comp_gbs": 1.17353, "decomp_gbs": 6.60464, "comp_bytes": 122473390, "bit_exact": true, "diff_elems": 0},
+      {"method": "fpzip", "cr": 1.24521, "comp_gbs": 0.146559, "decomp_gbs": 0.118041, "comp_bytes": 113908359, "bit_exact": true, "diff_elems": 0},
+      {"method": "ndzip-CPU", "cr": 1.16468, "comp_gbs": 4.22897, "decomp_gbs": 4.33212, "comp_bytes": 121784376, "bit_exact": true, "diff_elems": 0}
+    ]},
+    {"name": "spitzer_irac_f32", "domain": "OBS", "dtype": "f32", "results": [
+      {"method": "LZ4", "cr": 1.23371, "comp_gbs": 6.68783, "decomp_gbs": 12.199, "comp_bytes": 133734902, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-1", "cr": 1.32923, "comp_gbs": 1.2702, "decomp_gbs": 0.790744, "comp_bytes": 124123879, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-3", "cr": 1.33073, "comp_gbs": 0.686263, "decomp_gbs": 0.70509, "comp_bytes": 123984378, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+LZ4", "cr": 1.34966, "comp_gbs": 1.42484, "decomp_gbs": 4.47795, "comp_bytes": 122245235, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd1", "cr": 1.46369, "comp_gbs": 0.936084, "decomp_gbs": 3.10139, "comp_bytes": 112721405, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd3", "cr": 1.45052, "comp_gbs": 0.510043, "decomp_gbs": 2.42121, "comp_bytes": 113744880, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+LZ4", "cr": 1.38336, "comp_gbs": 1.9889, "decomp_gbs": 3.18742, "comp_bytes": 119266864, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+Zstd1", "cr": 1.39533, "comp_gbs": 0.818321, "decomp_gbs": 3.01311, "comp_bytes": 118244176, "bit_exact": true, "diff_elems": 0},
+      {"method": "ALP", "cr": 1.13619, "comp_gbs": 0.431203, "decomp_gbs": 7.57723, "comp_bytes": 145213588, "bit_exact": true, "diff_elems": 0},
+      {"method": "fpzip", "cr": 1.31608, "comp_gbs": 0.119945, "decomp_gbs": 0.0968926, "comp_bytes": 125364234, "bit_exact": true, "diff_elems": 0},
+      {"method": "ndzip-CPU", "cr": 1.30403, "comp_gbs": 3.71342, "decomp_gbs": 3.17562, "comp_bytes": 126522800, "bit_exact": true, "diff_elems": 0}
+    ]},
+    {"name": "msg_bt_f64", "domain": "HPC", "dtype": "f64", "results": [
+      {"method": "LZ4", "cr": 1.0579, "comp_gbs": 5.12992, "decomp_gbs": 11.1954, "comp_bytes": 251808576, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-1", "cr": 1.11471, "comp_gbs": 1.02706, "decomp_gbs": 0.677271, "comp_bytes": 238975996, "bit_exact": true, "diff_elems": 0},
+      {"method": "Zstd-3", "cr": 1.1317, "comp_gbs": 0.310649, "decomp_gbs": 0.6149, "comp_bytes": 235389202, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+LZ4", "cr": 1.29534, "comp_gbs": 1.87701, "decomp_gbs": 4.7397, "comp_bytes": 205652786, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd1", "cr": 1.37448, "comp_gbs": 0.96472, "decomp_gbs": 3.14476, "comp_bytes": 193811180, "bit_exact": true, "diff_elems": 0},
+      {"method": "ByteSplit+Zstd3", "cr": 1.38469, "comp_gbs": 0.436166, "decomp_gbs": 2.57888, "comp_bytes": 192381776, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+LZ4", "cr": 1.22566, "comp_gbs": 1.78271, "decomp_gbs": 3.46908, "comp_bytes": 217344042, "bit_exact": true, "diff_elems": 0},
+      {"method": "BitShuffle+Zstd1", "cr": 1.23501, "comp_gbs": 0.745325, "decomp_gbs": 2.9805, "comp_bytes": 215698462, "bit_exact": true, "diff_elems": 0},
+      {"method": "ALP", "cr": 0.989154, "comp_gbs": 1.35335, "decomp_gbs": 6.42818, "comp_bytes": 269310278, "bit_exact": false, "diff_elems": 56},
+      {"method": "fpzip", "cr": 1.19948, "comp_gbs": 0.140629, "decomp_gbs": 0.112069, "comp_bytes": 222088000, "bit_exact": true, "diff_elems": 0},
+      {"method": "ndzip-CPU", "cr": 1.12697, "comp_gbs": 4.35712, "decomp_gbs": 4.3349, "comp_bytes": 236377320, "bit_exact": true, "diff_elems": 0}
+    ]}
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "datasets": [
+    {
+      "bytes": 79110200,
+      "n_elems": 9888775,
+      "sha256": "2a9d26735c272bc85e6e8b43b7b40fb398b8f4982474783e1b539a3576bbca50",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9831,
+      "name": "db_arade4_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        9888775
+      ],
+      "rel_path": "data/external_ood/db_arade4_f64.bin",
+      "col_idx": 3,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/Arade/Arade_1.csv.bz2"
+    },
+    {
+      "bytes": 74303008,
+      "n_elems": 9287876,
+      "sha256": "861202d809e1958c6e77eb14c2bee5874eb8aafbf1f7f61dfcf85df0433776c4",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.3482,
+      "name": "db_cms1_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        9287876
+      ],
+      "rel_path": "data/external_ood/db_cms1_f64.bin",
+      "col_idx": 0,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/CMSprovider/CMSprovider_1.csv.bz2"
+    },
+    {
+      "bytes": 74303008,
+      "n_elems": 9287876,
+      "sha256": "432db2b5cbe4fb21216788a5fc5a69ee7ebb18c14144c8e068272f22487b3cdc",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.0099,
+      "name": "db_cms9_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        9287876
+      ],
+      "rel_path": "data/external_ood/db_cms9_f64.bin",
+      "col_idx": 8,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/CMSprovider/CMSprovider_1.csv.bz2"
+    },
+    {
+      "bytes": 74303008,
+      "n_elems": 9287876,
+      "sha256": "9004f725c2f2ffffdb2f0a67d04f3828b2ceb0bcf13e181d8df6a35337f10c38",
+      "zero_frac": 0.0392,
+      "sample_unique_frac": 0.8684,
+      "name": "db_cms25_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        9287876
+      ],
+      "rel_path": "data/external_ood/db_cms25_f64.bin",
+      "col_idx": 24,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/CMSprovider/CMSprovider_1.csv.bz2"
+    },
+    {
+      "bytes": 91096632,
+      "n_elems": 11387079,
+      "sha256": "2817fecad09e8eb5764eda694770580d5793e6c39d8ef074c473c2bfcaf4bf75",
+      "zero_frac": 0.1546,
+      "sample_unique_frac": 0.5359,
+      "name": "db_gov10_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        11387079
+      ],
+      "rel_path": "data/external_ood/db_gov10_f64.bin",
+      "col_idx": 9,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/CommonGovernment/CommonGovernment_1.csv.bz2"
+    },
+    {
+      "bytes": 91096632,
+      "n_elems": 11387079,
+      "sha256": "2286a0ea1b283c0313bc0aaacc7c77e064b9cc55b40efb806e36ef488c3d6fdf",
+      "zero_frac": 0.9957,
+      "sample_unique_frac": 0.0075,
+      "name": "db_gov26_f64",
+      "group": "DB_SPARSE",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        11387079
+      ],
+      "rel_path": "data/external_ood/db_gov26_f64.bin",
+      "col_idx": 25,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/CommonGovernment/CommonGovernment_1.csv.bz2"
+    },
+    {
+      "bytes": 91096632,
+      "n_elems": 11387079,
+      "sha256": "d2cbbe11dc511bcd91af35cf21f5a19fe1a45a2832bf981b27084ff3e0856b02",
+      "zero_frac": 0.9886,
+      "sample_unique_frac": 0.022,
+      "name": "db_gov40_f64",
+      "group": "DB_SPARSE",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        11387079
+      ],
+      "rel_path": "data/external_ood/db_gov40_f64.bin",
+      "col_idx": 39,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/CommonGovernment/CommonGovernment_1.csv.bz2"
+    },
+    {
+      "bytes": 3196360,
+      "n_elems": 399545,
+      "sha256": "b3d7de77158e66b8f12342b70ced6f35522246673dd0c4456fa57bb9ab6b0b72",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9004,
+      "name": "db_rent_c99_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/Rentabilidad/Rentabilidad_1.csv.bz2",
+      "dtype": "f64",
+      "dims": [
+        399545
+      ],
+      "rel_path": "data/external_ood/db_rent_c99_f64.bin"
+    },
+    {
+      "bytes": 41732744,
+      "n_elems": 5216593,
+      "sha256": "a65d2b7ea6d88125f09ae05af07cd444a65779558faa600a3c864527b37f968b",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.751,
+      "name": "db_food_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        5216593
+      ],
+      "rel_path": "data/external_ood/db_food_f64.bin",
+      "col_idx": 5,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/Food/Food_1.csv.bz2"
+    },
+    {
+      "bytes": 5933784,
+      "n_elems": 741723,
+      "sha256": "2e5ede5960a811c809666e3df79e217d8a57ddad34a294d8bfdfa690331e614e",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 1.0,
+      "name": "db_corp_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        741723
+      ],
+      "rel_path": "data/external_ood/db_corp_f64.bin",
+      "col_idx": 0,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/Corporations/Corporations_1.csv.bz2"
+    },
+    {
+      "bytes": 7301256,
+      "n_elems": 912657,
+      "sha256": "40e9beb5d762a661d8ef9963a62b853d47e20965ec576987d1166537905724d4",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9887,
+      "name": "db_citymax_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        912657
+      ],
+      "rel_path": "data/external_ood/db_citymax_f64.bin",
+      "col_idx": 3,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/CityMaxCapita/CityMaxCapita_1.csv.bz2"
+    },
+    {
+      "bytes": 15547600,
+      "n_elems": 1943450,
+      "sha256": "dc784ec40ae01899cb85a054e82eec0e155f3d55f72e7dbef6cb3c5e56ef7872",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.6212,
+      "name": "db_euro2016_f64",
+      "group": "DB_CLEAN",
+      "source": "CWI_PublicBI",
+      "dtype": "f64",
+      "dims": [
+        1943450
+      ],
+      "rel_path": "data/external_ood/db_euro2016_f64.bin",
+      "col_idx": 8,
+      "source_url": "https://event.cwi.nl/da/PublicBIbenchmark/Euro2016/Euro2016_1.csv.bz2"
+    },
+    {
+      "bytes": 11477760,
+      "n_elems": 2869440,
+      "sha256": "ba223cb24eece46711f4c9acf83ae4e6ec37669e8c879e70867c2bea7068f5a6",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9515,
+      "name": "sci_exaalt_xx_f32",
+      "group": "SCI",
+      "source": "SDRBench",
+      "source_url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/EXAALT/SDRBENCH-EXAALT-2869440.tar.gz",
+      "dtype": "f32",
+      "dims": [
+        2869440
+      ],
+      "rel_path": "data/external_ood/sci_exaalt_xx_f32.bin"
+    },
+    {
+      "bytes": 11477760,
+      "n_elems": 2869440,
+      "sha256": "3fe0ba131760bf547770083926481aabe9734ad2959ed4468ce21dd08b548133",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.8929,
+      "name": "sci_exaalt_zz_f32",
+      "group": "SCI",
+      "source": "SDRBench",
+      "source_url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/EXAALT/SDRBENCH-EXAALT-2869440.tar.gz",
+      "dtype": "f32",
+      "dims": [
+        2869440
+      ],
+      "rel_path": "data/external_ood/sci_exaalt_zz_f32.bin"
+    },
+    {
+      "bytes": 630737280,
+      "n_elems": 157684320,
+      "sha256": "25aa8668b5e6ee24ffe6beb25187822b0f197f9b6c815cecd4550c7c5d9c4b4f",
+      "zero_frac": 0.0,
+      "sample_unique_frac": 0.9312,
+      "name": "sci_qmcpack_einspline_f32",
+      "group": "SCI",
+      "source": "SDRBench",
+      "source_url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/QMCPACK/SDRBENCH-QMCPack.tar.gz",
+      "dtype": "f32",
+      "dims": [
+        7935,
+        69,
+        288
+      ],
+      "rel_path": "data/external_ood/sci_qmcpack_einspline_f32.bin"
+    }
+  ]
+}

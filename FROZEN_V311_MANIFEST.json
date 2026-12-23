@@ -1,0 +1,22 @@
+{
+  "version": "SieveFP-v3.1.1 (SF04) Frozen Security Patch Release",
+  "frozen_at_utc": "2026-12-15T08:14:56Z",
+  "wire_format": "SF04 (100% byte-identical to frozen SieveFP-v3.1 on all valid streams; fixes P0-A 64-bit unsigned tile-count overflow on crafted untrusted headers)",
+  "files": {
+    "src/sievefp_v311/sieve_bitpack.hpp": {
+      "bytes": 13330,
+      "sha256": "e1bec97811c7368ad81ae57adadfa1116739e672ecbe279b77f0c786e48fa7b0",
+      "archive": "archive/sievefp_v311_sf04_frozen/sieve_bitpack.hpp"
+    },
+    "src/sievefp_v311/sieve_rans.hpp": {
+      "bytes": 27489,
+      "sha256": "dbeff9ba7195e09d1dbb4662cac5388a6e81acb777f888cf92d0c5d334a7c848",
+      "archive": "archive/sievefp_v311_sf04_frozen/sieve_rans.hpp"
+    },
+    "src/sievefp_v311/sieve_codec.hpp": {
+      "bytes": 171400,
+      "sha256": "280390dab60a86acaca1ab2af3cc13ab7f88dab2daef169b235b327ff923bba7",
+      "archive": "archive/sievefp_v311_sf04_frozen/sieve_codec.hpp"
+    }
+  }
+}

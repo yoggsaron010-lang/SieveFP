@@ -1,0 +1,62 @@
+{
+  "alp_commit": "31ca0ed11c93c99d3f5b5c30e01a3e1c3832d3ce",
+  "compiler": "LLVM-MinGW Clang 22.1.7 (-O3 -std=c++20 -march=native)",
+  "datasets": [
+  {
+    "dataset": "msg_bt_f64",
+    "dtype": "f64",
+    "n_elems": 33298679,
+    "total_diff_elems": 56,
+    "rowgroups_alp": 108,
+    "rowgroups_alp_rd": 218,
+    "diff_in_alp_path": 56,
+    "diff_in_alp_rd_path": 0,
+    "diff_by_raw_class": {"neg_zero": 0, "nan": 0, "subnormal": 0, "inf": 0, "normal": 56},
+    "first_mismatch": {
+      "elem_index": 17148939,
+      "rowgroup_index": 167,
+      "vector_in_rg": 47,
+      "pos_in_vector": 11,
+      "scheme_path": "ALP",
+      "raw_bits_hex": "0x402203CCAB0E4C6E",
+      "decoded_bits_hex": "0x4022000000000000",
+      "raw_class": "normal",
+      "decoded_class": "normal",
+      "raw_value_str": "9.007420869346074",
+      "decoded_value_str": "9",
+      "vector_exc_count": 968,
+      "alp_exp": 18, "alp_fac": 0, "alp_bit_width": 64,
+      "alprd_right_bw": -1, "alprd_left_bw": -1, "alprd_dict_size": -1,
+      "single_vector_repro_diff_count": 56
+    }
+  },
+  {
+    "dataset": "hst_wfc3_uvis_f32",
+    "dtype": "f32",
+    "n_elems": 27231190,
+    "total_diff_elems": 5269642,
+    "rowgroups_alp": 256,
+    "rowgroups_alp_rd": 10,
+    "diff_in_alp_path": 5269642,
+    "diff_in_alp_rd_path": 0,
+    "diff_by_raw_class": {"neg_zero": 0, "nan": 0, "subnormal": 0, "inf": 0, "normal": 5269642},
+    "first_mismatch": {
+      "elem_index": 726262,
+      "rowgroup_index": 7,
+      "vector_in_rg": 9,
+      "pos_in_vector": 246,
+      "scheme_path": "ALP",
+      "raw_bits_hex": "0x3D247E5B",
+      "decoded_bits_hex": "0x00000000",
+      "raw_class": "normal",
+      "decoded_class": "+0.0",
+      "raw_value_str": "0.040159564465284348",
+      "decoded_value_str": "0",
+      "vector_exc_count": 181,
+      "alp_exp": 10, "alp_fac": 0, "alp_bit_width": 32,
+      "alprd_right_bw": -1, "alprd_left_bw": -1, "alprd_dict_size": -1,
+      "single_vector_repro_diff_count": 564
+    }
+  }
+  ]
+}

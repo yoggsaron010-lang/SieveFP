@@ -1,0 +1,4233 @@
+{
+  "online": {
+    "native_on": {
+      "input_B": 8644269860,
+      "output_B": 3440514704,
+      "tiles": 207768,
+      "bp_tried": 23353,
+      "d10_tried": 14326,
+      "f32_tried": 8426,
+      "bp_won": 15604,
+      "d10_won": 13122,
+      "f32_won": 1213,
+      "raw": 0,
+      "enc_s": 4.40790885,
+      "dec_s": 0.9134084,
+      "datasets": 44,
+      "input_over_output": 2.5124932179333594,
+      "enc_GBps": 1.9610818086676178,
+      "enc_median_dataset_GBps": 1.8991422062311167,
+      "dec_GBps": 9.46375122015519,
+      "dec_median_dataset_GBps": 8.977228280109273
+    },
+    "zstd_on": {
+      "input_B": 8644269860,
+      "output_B": 3429138990,
+      "tiles": 207768,
+      "bp_tried": 23883,
+      "d10_tried": 14177,
+      "f32_tried": 8426,
+      "bp_won": 15940,
+      "d10_won": 13445,
+      "f32_won": 1267,
+      "raw": 0,
+      "enc_s": 5.0477781,
+      "dec_s": 0.9831839,
+      "datasets": 44,
+      "input_over_output": 2.5208280811038226,
+      "enc_GBps": 1.7124900676596697,
+      "enc_median_dataset_GBps": 1.6188909323315146,
+      "dec_GBps": 8.792119012526546,
+      "dec_median_dataset_GBps": 7.560162901513996
+    },
+    "native_off": {
+      "input_B": 8644269860,
+      "output_B": 3440468451,
+      "tiles": 207768,
+      "bp_tried": 96463,
+      "d10_tried": 44428,
+      "f32_tried": 8426,
+      "bp_won": 16050,
+      "d10_won": 13216,
+      "f32_won": 1213,
+      "raw": 0,
+      "enc_s": 5.48322415,
+      "dec_s": 0.91244645,
+      "datasets": 44,
+      "input_over_output": 2.5125269954117653,
+      "enc_GBps": 1.57649397936796,
+      "enc_median_dataset_GBps": 1.4040752416541606,
+      "dec_GBps": 9.473728414418183,
+      "dec_median_dataset_GBps": 8.86374585253522
+    },
+    "zstd_off": {
+      "input_B": 8644269860,
+      "output_B": 3423895554,
+      "tiles": 207768,
+      "bp_tried": 93184,
+      "d10_tried": 43868,
+      "f32_tried": 8426,
+      "bp_won": 19520,
+      "d10_won": 13782,
+      "f32_won": 1350,
+      "raw": 0,
+      "enc_s": 6.0103694,
+      "dec_s": 0.96542525,
+      "datasets": 44,
+      "input_over_output": 2.5246885378560235,
+      "enc_GBps": 1.43822605312745,
+      "enc_median_dataset_GBps": 1.2896274651907764,
+      "dec_GBps": 8.953846877321677,
+      "dec_median_dataset_GBps": 8.505074311327231
+    }
+  },
+  "replay": {
+    "native": {
+      "input_B": 2427463152,
+      "output_B": 1007224479,
+      "enc_s": 1.23327705,
+      "dec_s": 0.55580885,
+      "datasets": 44,
+      "input_over_output": 2.410051783501183,
+      "enc_GBps": 1.9683031902685613,
+      "enc_median_dataset_GBps": 1.9609239458493946,
+      "dec_GBps": 4.367442425574907,
+      "dec_median_dataset_GBps": 4.93118521176461
+    },
+    "zstd": {
+      "input_B": 2427463152,
+      "output_B": 1000212381,
+      "enc_s": 1.91937895,
+      "dec_s": 0.66662455,
+      "datasets": 44,
+      "input_over_output": 2.4269477144174645,
+      "enc_GBps": 1.2647128134858414,
+      "enc_median_dataset_GBps": 1.1863270772386818,
+      "dec_GBps": 3.6414247750101616,
+      "dec_median_dataset_GBps": 3.8275238122880797
+    }
+  },
+  "capture": {
+    "tiles": 207768,
+    "streams": 346856,
+    "input_B": 2427463152,
+    "dictionary_with_headers_B": 38099397,
+    "dict": 7317,
+    "plane": 90168,
+    "d10_low": 14326,
+    "d10_high": 14326,
+    "split_high": 202546,
+    "mask": 18173
+  },
+  "ratios": {
+    "native_on_over_zstd_on": {
+      "output_B": 1.0033173674304756,
+      "enc_GBps": 1.1451639023796965,
+      "dec_GBps": 1.0763902543484385,
+      "enc_median_paired_speedup": 1.1361646184402159,
+      "enc_faster_count": 38,
+      "dec_median_paired_speedup": 1.0666978528140747,
+      "dec_faster_count": 30
+    },
+    "native_off_over_zstd_off": {
+      "output_B": 1.0048403628961866,
+      "enc_GBps": 1.0961378261364711,
+      "dec_GBps": 1.0580623662900985,
+      "enc_median_paired_speedup": 1.0884637229602006,
+      "enc_faster_count": 35,
+      "dec_median_paired_speedup": 1.0970577571147149,
+      "dec_faster_count": 32
+    },
+    "native_on_over_native_off": {
+      "output_B": 1.000013443808789,
+      "enc_GBps": 1.2439513466799568,
+      "dec_GBps": 0.9989468566306157,
+      "enc_median_paired_speedup": 1.2594049657491166,
+      "enc_faster_count": 37,
+      "dec_median_paired_speedup": 1.0014430516321802,
+      "dec_faster_count": 23
+    },
+    "zstd_on_over_zstd_off": {
+      "output_B": 1.001531424051144,
+      "enc_GBps": 1.1906960410957843,
+      "dec_GBps": 0.981937611061369,
+      "enc_median_paired_speedup": 1.2323665966859219,
+      "enc_faster_count": 38,
+      "dec_median_paired_speedup": 1.0119700469144246,
+      "dec_faster_count": 24
+    },
+    "native_over_zstd": {
+      "output_B": 1.007010609079833,
+      "enc_GBps": 1.5563242257690597,
+      "dec_GBps": 1.199377357881221,
+      "enc_median_paired_speedup": 1.6372330571530511,
+      "enc_faster_count": 40,
+      "dec_median_paired_speedup": 1.2642848318834394,
+      "dec_faster_count": 33
+    }
+  },
+  "environment": {
+    "cpu": "AMD Ryzen 7 7745HX with Radeon Graphics",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cpu": 16,
+    "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+    "compiler": "clang version 22.1.7 (https://github.com/llvm/llvm-project.git a255c1ed36a1d06f79bd2633ba9f8d900153007c)",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-march=native",
+      "-fopenmp"
+    ],
+    "started": "2026-12-15T18:47:04.175441+08:00",
+    "sha256": {
+      "build\\libzstd_asm_mt.a": "0c4718443fc5b1cb86c4b27cea3fd0d1701d92a8774614f1991cd524be26e3c2",
+      "src\\sievefp_v311\\sieve_bitpack.hpp": "e1bec97811c7368ad81ae57adadfa1116739e672ecbe279b77f0c786e48fa7b0",
+      "src\\sievefp_v311\\sieve_codec.hpp": "280390dab60a86acaca1ab2af3cc13ab7f88dab2daef169b235b327ff923bba7",
+      "src\\sievefp_v311\\sieve_rans.hpp": "dbeff9ba7195e09d1dbb4662cac5388a6e81acb777f888cf92d0c5d334a7c848",
+      "review\\backend\\bench.cpp": "e32fbe8c49611ea9d3c261b5b2c68b2a43b90db9bf94993337ab2813963c2798",
+      "review\\backend\\run.py": "ee6ff1477b8e3980e91280b05b68d701d60e9a2afed6dfb1117f311c4eef017d"
+    },
+    "finished": "2026-12-15T18:50:03.741651+08:00",
+    "zstd": "1.6.0",
+    "threads": 8
+  },
+  "rounds": 4,
+  "all_roundtrips_byte_exact": true,
+  "datasets": {
+    "citytemp_f32": {
+      "group": "DEV12",
+      "dtype": "f32",
+      "dims": [
+        2906326
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 11625304,
+          "output_B": 2866332,
+          "tiles": 355,
+          "bp_tried": 0,
+          "d10_tried": 6,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.005876299999999999,
+          "dec_s": 0.0016156999999999999
+        },
+        "zstd_on": {
+          "input_B": 11625304,
+          "output_B": 2881929,
+          "tiles": 355,
+          "bp_tried": 0,
+          "d10_tried": 5,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 3,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.00749905,
+          "dec_s": 0.0017641
+        },
+        "native_off": {
+          "input_B": 11625304,
+          "output_B": 2866332,
+          "tiles": 355,
+          "bp_tried": 0,
+          "d10_tried": 351,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0116613,
+          "dec_s": 0.0030889
+        },
+        "zstd_off": {
+          "input_B": 11625304,
+          "output_B": 2881905,
+          "tiles": 355,
+          "bp_tried": 0,
+          "d10_tried": 351,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 4,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.012911249999999999,
+          "dec_s": 0.0018113
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 2974344,
+          "output_B": 1632323,
+          "enc_s": 0.00125305,
+          "dec_s": 0.00051405
+        },
+        "zstd": {
+          "input_B": 2974344,
+          "output_B": 1646535,
+          "enc_s": 0.00399245,
+          "dec_s": 0.0008178
+        }
+      },
+      "capture": {
+        "tiles": 355,
+        "streams": 388,
+        "input_B": 2974344,
+        "dictionary_with_headers_B": 4808,
+        "dict": 0,
+        "plane": 0,
+        "d10_low": 6,
+        "d10_high": 6,
+        "split_high": 355,
+        "mask": 21
+      }
+    },
+    "hst_wfc3_ir_f32": {
+      "group": "DEV12",
+      "dtype": "f32",
+      "dims": [
+        2484,
+        2417
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 24015312,
+          "output_B": 11207404,
+          "tiles": 741,
+          "bp_tried": 164,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 8,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.012752800000000002,
+          "dec_s": 0.0028422
+        },
+        "native_off": {
+          "input_B": 24015312,
+          "output_B": 11110606,
+          "tiles": 741,
+          "bp_tried": 542,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 9,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.01792685,
+          "dec_s": 0.00469765
+        },
+        "zstd_off": {
+          "input_B": 24015312,
+          "output_B": 11207204,
+          "tiles": 741,
+          "bp_tried": 542,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 12,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.01671325,
+          "dec_s": 0.0052643
+        },
+        "native_on": {
+          "input_B": 24015312,
+          "output_B": 11110631,
+          "tiles": 741,
+          "bp_tried": 121,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 7,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0096569,
+          "dec_s": 0.00273315
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 4169938,
+          "output_B": 2336541,
+          "enc_s": 0.007670099999999999,
+          "dec_s": 0.0018005
+        },
+        "native": {
+          "input_B": 4169938,
+          "output_B": 2240712,
+          "enc_s": 0.0050087000000000005,
+          "dec_s": 0.0015861
+        }
+      },
+      "capture": {
+        "tiles": 741,
+        "streams": 715,
+        "input_B": 4169938,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 63,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 544,
+        "mask": 108
+      }
+    },
+    "turbulence_f32": {
+      "group": "DEV12",
+      "dtype": "f32",
+      "dims": [
+        256,
+        256,
+        256
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 67108864,
+          "output_B": 48218829,
+          "tiles": 2048,
+          "bp_tried": 2048,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.05019075,
+          "dec_s": 0.00997445
+        },
+        "zstd_off": {
+          "input_B": 67108864,
+          "output_B": 48854158,
+          "tiles": 2048,
+          "bp_tried": 2048,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 3,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0695718,
+          "dec_s": 0.012438
+        },
+        "native_on": {
+          "input_B": 67108864,
+          "output_B": 48218829,
+          "tiles": 2048,
+          "bp_tried": 11,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.044631500000000005,
+          "dec_s": 0.011961099999999999
+        },
+        "zstd_on": {
+          "input_B": 67108864,
+          "output_B": 48854427,
+          "tiles": 2048,
+          "bp_tried": 21,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.05795695,
+          "dec_s": 0.01076995
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 16777216,
+          "output_B": 7845306,
+          "enc_s": 0.0104969,
+          "dec_s": 0.00420205
+        },
+        "zstd": {
+          "input_B": 16777216,
+          "output_B": 8480904,
+          "enc_s": 0.01820195,
+          "dec_s": 0.00730445
+        }
+      },
+      "capture": {
+        "tiles": 2048,
+        "streams": 2048,
+        "input_B": 16777216,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 0,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 2048,
+        "mask": 0
+      }
+    },
+    "num_brain_f64": {
+      "group": "DEV12",
+      "dtype": "f64",
+      "dims": [
+        17730000
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 141840000,
+          "output_B": 112597572,
+          "tiles": 2165,
+          "bp_tried": 2165,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 11,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.09525955,
+          "dec_s": 0.0163981
+        },
+        "native_on": {
+          "input_B": 141840000,
+          "output_B": 113465876,
+          "tiles": 2165,
+          "bp_tried": 229,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 11,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.07727575,
+          "dec_s": 0.018729549999999998
+        },
+        "zstd_on": {
+          "input_B": 141840000,
+          "output_B": 112597572,
+          "tiles": 2165,
+          "bp_tried": 84,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 11,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.07156145,
+          "dec_s": 0.02281965
+        },
+        "native_off": {
+          "input_B": 141840000,
+          "output_B": 113465876,
+          "tiles": 2165,
+          "bp_tried": 2165,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 11,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0960612,
+          "dec_s": 0.01586285
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 17910224,
+          "output_B": 6028725,
+          "enc_s": 0.0208583,
+          "dec_s": 0.01115395
+        },
+        "native": {
+          "input_B": 17910224,
+          "output_B": 6906851,
+          "enc_s": 0.01884445,
+          "dec_s": 0.0080691
+        }
+      },
+      "capture": {
+        "tiles": 2165,
+        "streams": 2187,
+        "input_B": 17910224,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 22,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 2165,
+        "mask": 0
+      }
+    },
+    "spitzer_irac_f32": {
+      "group": "DEV12",
+      "dtype": "f32",
+      "dims": [
+        6456,
+        6389
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 164989536,
+          "output_B": 111930573,
+          "tiles": 5050,
+          "bp_tried": 4186,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 4176,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.09481375,
+          "dec_s": 0.020983099999999998
+        },
+        "zstd_on": {
+          "input_B": 164989536,
+          "output_B": 113704135,
+          "tiles": 5050,
+          "bp_tried": 4186,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 4182,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.1643241,
+          "dec_s": 0.021395499999999998
+        },
+        "native_off": {
+          "input_B": 164989536,
+          "output_B": 111930569,
+          "tiles": 5050,
+          "bp_tried": 4189,
+          "d10_tried": 4,
+          "f32_tried": 0,
+          "bp_won": 4177,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.11978155,
+          "dec_s": 0.017372
+        },
+        "zstd_off": {
+          "input_B": 164989536,
+          "output_B": 113698317,
+          "tiles": 5050,
+          "bp_tried": 4189,
+          "d10_tried": 4,
+          "f32_tried": 0,
+          "bp_won": 4187,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.15679415,
+          "dec_s": 0.021502149999999998
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 67795523,
+          "output_B": 20954187,
+          "enc_s": 0.044460349999999996,
+          "dec_s": 0.0209513
+        },
+        "zstd": {
+          "input_B": 67795523,
+          "output_B": 25137395,
+          "enc_s": 0.10963824999999999,
+          "dec_s": 0.035797300000000004
+        }
+      },
+      "capture": {
+        "tiles": 5050,
+        "streams": 8806,
+        "input_B": 67795523,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 4372,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 4190,
+        "mask": 244
+      }
+    },
+    "msg_bt_f64": {
+      "group": "DEV12",
+      "dtype": "f64",
+      "dims": [
+        33298679
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 266389432,
+          "output_B": 191801722,
+          "tiles": 4065,
+          "bp_tried": 360,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 305,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.1373758,
+          "dec_s": 0.040977700000000006
+        },
+        "native_off": {
+          "input_B": 266389432,
+          "output_B": 199806359,
+          "tiles": 4065,
+          "bp_tried": 4065,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 315,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.2644087,
+          "dec_s": 0.04044255
+        },
+        "zstd_off": {
+          "input_B": 266389432,
+          "output_B": 190173387,
+          "tiles": 4065,
+          "bp_tried": 4065,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 932,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.2406072,
+          "dec_s": 0.0422037
+        },
+        "native_on": {
+          "input_B": 266389432,
+          "output_B": 199807228,
+          "tiles": 4065,
+          "bp_tried": 473,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 309,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.14397064999999998,
+          "dec_s": 0.04606125
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 51502294,
+          "output_B": 19620793,
+          "enc_s": 0.0485014,
+          "dec_s": 0.0133498
+        },
+        "native": {
+          "input_B": 51502294,
+          "output_B": 28297292,
+          "enc_s": 0.051427650000000005,
+          "dec_s": 0.01537235
+        }
+      },
+      "capture": {
+        "tiles": 4065,
+        "streams": 6586,
+        "input_B": 51502294,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 2238,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 4065,
+        "mask": 283
+      }
+    },
+    "rsim_f32": {
+      "group": "DEV12",
+      "dtype": "f32",
+      "dims": [
+        2048,
+        11509
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 94281728,
+          "output_B": 38175302,
+          "tiles": 2880,
+          "bp_tried": 1759,
+          "d10_tried": 81,
+          "f32_tried": 0,
+          "bp_won": 68,
+          "d10_won": 43,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.06019805,
+          "dec_s": 0.0116778
+        },
+        "zstd_off": {
+          "input_B": 94281728,
+          "output_B": 37309934,
+          "tiles": 2880,
+          "bp_tried": 1613,
+          "d10_tried": 81,
+          "f32_tried": 0,
+          "bp_won": 156,
+          "d10_won": 42,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.05247755,
+          "dec_s": 0.01115685
+        },
+        "native_on": {
+          "input_B": 94281728,
+          "output_B": 38175644,
+          "tiles": 2880,
+          "bp_tried": 148,
+          "d10_tried": 45,
+          "f32_tried": 0,
+          "bp_won": 56,
+          "d10_won": 43,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0377539,
+          "dec_s": 0.0171375
+        },
+        "zstd_on": {
+          "input_B": 94281728,
+          "output_B": 37458744,
+          "tiles": 2880,
+          "bp_tried": 81,
+          "d10_tried": 43,
+          "f32_tried": 0,
+          "bp_won": 49,
+          "d10_won": 43,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.04986725,
+          "dec_s": 0.01322955
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 19216333,
+          "output_B": 9640188,
+          "enc_s": 0.0162007,
+          "dec_s": 0.005171749999999999
+        },
+        "zstd": {
+          "input_B": 19216333,
+          "output_B": 8744478,
+          "enc_s": 0.03622385,
+          "dec_s": 0.00819125
+        }
+      },
+      "capture": {
+        "tiles": 2880,
+        "streams": 3245,
+        "input_B": 19216333,
+        "dictionary_with_headers_B": 66659,
+        "dict": 41,
+        "plane": 368,
+        "d10_low": 45,
+        "d10_high": 45,
+        "split_high": 2401,
+        "mask": 345
+      }
+    },
+    "h3d_temp_f32": {
+      "group": "DEV12",
+      "dtype": "f32",
+      "dims": [
+        100,
+        500,
+        500
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 100000000,
+          "output_B": 45921483,
+          "tiles": 4096,
+          "bp_tried": 1022,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0786255,
+          "dec_s": 0.017379699999999998
+        },
+        "native_on": {
+          "input_B": 100000000,
+          "output_B": 48779028,
+          "tiles": 4096,
+          "bp_tried": 1,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.056590600000000005,
+          "dec_s": 0.01681245
+        },
+        "zstd_on": {
+          "input_B": 100000000,
+          "output_B": 45921483,
+          "tiles": 4096,
+          "bp_tried": 1,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.06441469999999999,
+          "dec_s": 0.017732949999999997
+        },
+        "native_off": {
+          "input_B": 100000000,
+          "output_B": 48779028,
+          "tiles": 4096,
+          "bp_tried": 1070,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.07798415,
+          "dec_s": 0.022281099999999998
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 25000256,
+          "output_B": 9952300,
+          "enc_s": 0.0363897,
+          "dec_s": 0.01188925
+        },
+        "native": {
+          "input_B": 25000256,
+          "output_B": 12809822,
+          "enc_s": 0.02168645,
+          "dec_s": 0.00984735
+        }
+      },
+      "capture": {
+        "tiles": 4096,
+        "streams": 4100,
+        "input_B": 25000256,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 4,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 4096,
+        "mask": 0
+      }
+    },
+    "hst_wfc3_uvis_f32": {
+      "group": "DEV12",
+      "dtype": "f32",
+      "dims": [
+        5329,
+        5110
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 108924760,
+          "output_B": 55592956,
+          "tiles": 3360,
+          "bp_tried": 2081,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 1857,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.05841185,
+          "dec_s": 0.00942415
+        },
+        "zstd_on": {
+          "input_B": 108924760,
+          "output_B": 56207698,
+          "tiles": 3360,
+          "bp_tried": 2101,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 1847,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.07234594999999999,
+          "dec_s": 0.0159133
+        },
+        "native_off": {
+          "input_B": 108924760,
+          "output_B": 55590505,
+          "tiles": 3360,
+          "bp_tried": 2170,
+          "d10_tried": 6,
+          "f32_tried": 0,
+          "bp_won": 1891,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.07372035,
+          "dec_s": 0.0126736
+        },
+        "zstd_off": {
+          "input_B": 108924760,
+          "output_B": 56198592,
+          "tiles": 3360,
+          "bp_tried": 2170,
+          "d10_tried": 6,
+          "f32_tried": 0,
+          "bp_won": 1892,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.07452829999999999,
+          "dec_s": 0.00976925
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 32642968,
+          "output_B": 11430165,
+          "enc_s": 0.03243885,
+          "dec_s": 0.01750405
+        },
+        "zstd": {
+          "input_B": 32642968,
+          "output_B": 12714126,
+          "enc_s": 0.0554298,
+          "dec_s": 0.015540249999999999
+        }
+      },
+      "capture": {
+        "tiles": 3360,
+        "streams": 4484,
+        "input_B": 32642968,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 2101,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 2178,
+        "mask": 205
+      }
+    },
+    "num_control_f64": {
+      "group": "DEV12",
+      "dtype": "f64",
+      "dims": [
+        19938093
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 159504744,
+          "output_B": 139821902,
+          "tiles": 2434,
+          "bp_tried": 2372,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 1994,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.12131215000000001,
+          "dec_s": 0.018761899999999998
+        },
+        "native_off": {
+          "input_B": 159504744,
+          "output_B": 140341629,
+          "tiles": 2434,
+          "bp_tried": 2416,
+          "d10_tried": 18,
+          "f32_tried": 0,
+          "bp_won": 1924,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.11496245,
+          "dec_s": 0.0195094
+        },
+        "zstd_off": {
+          "input_B": 159504744,
+          "output_B": 139770761,
+          "tiles": 2434,
+          "bp_tried": 2416,
+          "d10_tried": 18,
+          "f32_tried": 0,
+          "bp_won": 2148,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.12210584999999999,
+          "dec_s": 0.02090765
+        },
+        "native_on": {
+          "input_B": 159504744,
+          "output_B": 140356120,
+          "tiles": 2434,
+          "bp_tried": 2374,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 1832,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.1279715,
+          "dec_s": 0.0225608
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 52916737,
+          "output_B": 28215768,
+          "enc_s": 0.05595685,
+          "dec_s": 0.024543250000000003
+        },
+        "native": {
+          "input_B": 52916737,
+          "output_B": 28769657,
+          "enc_s": 0.0306296,
+          "dec_s": 0.01867585
+        }
+      },
+      "capture": {
+        "tiles": 2434,
+        "streams": 6534,
+        "input_B": 52916737,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 4054,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 2434,
+        "mask": 46
+      }
+    },
+    "jw_mirimage_f32": {
+      "group": "DEV12",
+      "dtype": "f32",
+      "dims": [
+        40,
+        1024,
+        1032
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 169082880,
+          "output_B": 99777667,
+          "tiles": 8320,
+          "bp_tried": 6053,
+          "d10_tried": 4120,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 3355,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.21241290000000002,
+          "dec_s": 0.02725735
+        },
+        "zstd_off": {
+          "input_B": 169082880,
+          "output_B": 94030545,
+          "tiles": 8320,
+          "bp_tried": 4453,
+          "d10_tried": 4120,
+          "f32_tried": 0,
+          "bp_won": 426,
+          "d10_won": 3836,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.18715015000000002,
+          "dec_s": 0.0277589
+        },
+        "native_on": {
+          "input_B": 169082880,
+          "output_B": 99777984,
+          "tiles": 8320,
+          "bp_tried": 1174,
+          "d10_tried": 3416,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 3327,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.1390167,
+          "dec_s": 0.0277002
+        },
+        "zstd_on": {
+          "input_B": 169082880,
+          "output_B": 95035424,
+          "tiles": 8320,
+          "bp_tried": 923,
+          "d10_tried": 3386,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 3386,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.1390668,
+          "dec_s": 0.027407149999999998
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 56254464,
+          "output_B": 28259248,
+          "enc_s": 0.04419575,
+          "dec_s": 0.0172847
+        },
+        "zstd": {
+          "input_B": 56254464,
+          "output_B": 23476942,
+          "enc_s": 0.06560205,
+          "dec_s": 0.02982335
+        }
+      },
+      "capture": {
+        "tiles": 8320,
+        "streams": 15192,
+        "input_B": 56254464,
+        "dictionary_with_headers_B": 6900612,
+        "dict": 40,
+        "plane": 0,
+        "d10_low": 3416,
+        "d10_high": 3416,
+        "split_high": 8320,
+        "mask": 0
+      }
+    },
+    "wesad_chest_f64": {
+      "group": "DEV12",
+      "dtype": "f64",
+      "dims": [
+        4255300,
+        8
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 272339200,
+          "output_B": 50058834,
+          "tiles": 4160,
+          "bp_tried": 0,
+          "d10_tried": 2182,
+          "f32_tried": 4160,
+          "bp_won": 0,
+          "d10_won": 1944,
+          "f32_won": 1136,
+          "raw": 0,
+          "enc_s": 0.2163335,
+          "dec_s": 0.02425475
+        },
+        "native_on": {
+          "input_B": 272339200,
+          "output_B": 50747372,
+          "tiles": 4160,
+          "bp_tried": 0,
+          "d10_tried": 2132,
+          "f32_tried": 4160,
+          "bp_won": 0,
+          "d10_won": 1960,
+          "f32_won": 1086,
+          "raw": 0,
+          "enc_s": 0.18471215,
+          "dec_s": 0.02220315
+        },
+        "zstd_on": {
+          "input_B": 272339200,
+          "output_B": 50062744,
+          "tiles": 4160,
+          "bp_tried": 0,
+          "d10_tried": 2134,
+          "f32_tried": 4160,
+          "bp_won": 0,
+          "d10_won": 1941,
+          "f32_won": 1134,
+          "raw": 0,
+          "enc_s": 0.2205396,
+          "dec_s": 0.02626155
+        },
+        "native_off": {
+          "input_B": 272339200,
+          "output_B": 50747360,
+          "tiles": 4160,
+          "bp_tried": 0,
+          "d10_tried": 2182,
+          "f32_tried": 4160,
+          "bp_won": 0,
+          "d10_won": 1961,
+          "f32_won": 1086,
+          "raw": 0,
+          "enc_s": 0.2331074,
+          "dec_s": 0.02425765
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 206733912,
+          "output_B": 94268755,
+          "enc_s": 0.13498605000000002,
+          "dec_s": 0.05957975
+        },
+        "native": {
+          "input_B": 206733912,
+          "output_B": 95106521,
+          "enc_s": 0.0899594,
+          "dec_s": 0.0416862
+        }
+      },
+      "capture": {
+        "tiles": 4160,
+        "streams": 25266,
+        "input_B": 206733912,
+        "dictionary_with_headers_B": 6365003,
+        "dict": 387,
+        "plane": 12295,
+        "d10_low": 2132,
+        "d10_high": 2132,
+        "split_high": 8320,
+        "mask": 0
+      }
+    },
+    "wave_f32": {
+      "group": "BLIND10",
+      "dtype": "f32",
+      "dims": [
+        512,
+        512,
+        512
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 536870912,
+          "output_B": 188270263,
+          "tiles": 16384,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.2515825,
+          "dec_s": 0.08694
+        },
+        "zstd_on": {
+          "input_B": 536870912,
+          "output_B": 176318695,
+          "tiles": 16384,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.24213275,
+          "dec_s": 0.0799637
+        },
+        "native_off": {
+          "input_B": 536870912,
+          "output_B": 188270263,
+          "tiles": 16384,
+          "bp_tried": 270,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.24448095,
+          "dec_s": 0.09512175
+        },
+        "zstd_off": {
+          "input_B": 536870912,
+          "output_B": 176318695,
+          "tiles": 16384,
+          "bp_tried": 154,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.24885619999999997,
+          "dec_s": 0.08991640000000001
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 134217728,
+          "output_B": 34731394,
+          "enc_s": 0.09418065,
+          "dec_s": 0.0474513
+        },
+        "zstd": {
+          "input_B": 134217728,
+          "output_B": 22779826,
+          "enc_s": 0.09124185,
+          "dec_s": 0.04394235
+        }
+      },
+      "capture": {
+        "tiles": 16384,
+        "streams": 16384,
+        "input_B": 134217728,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 0,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 16384,
+        "mask": 0
+      }
+    },
+    "astro_mhd_f64": {
+      "group": "BLIND10",
+      "dtype": "f64",
+      "dims": [
+        130,
+        514,
+        1026
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 548458560,
+          "output_B": 14481898,
+          "tiles": 10725,
+          "bp_tried": 486,
+          "d10_tried": 256,
+          "f32_tried": 0,
+          "bp_won": 176,
+          "d10_won": 254,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0527319,
+          "dec_s": 0.03895625
+        },
+        "native_off": {
+          "input_B": 548458560,
+          "output_B": 14870982,
+          "tiles": 10725,
+          "bp_tried": 1378,
+          "d10_tried": 1086,
+          "f32_tried": 0,
+          "bp_won": 257,
+          "d10_won": 354,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.061210799999999996,
+          "dec_s": 0.03779905
+        },
+        "zstd_off": {
+          "input_B": 548458560,
+          "output_B": 13872345,
+          "tiles": 10725,
+          "bp_tried": 1376,
+          "d10_tried": 1086,
+          "f32_tried": 0,
+          "bp_won": 965,
+          "d10_won": 5,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.05566715,
+          "dec_s": 0.04232715
+        },
+        "native_on": {
+          "input_B": 548458560,
+          "output_B": 14877482,
+          "tiles": 10725,
+          "bp_tried": 525,
+          "d10_tried": 354,
+          "f32_tried": 0,
+          "bp_won": 162,
+          "d10_won": 353,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.048022949999999995,
+          "dec_s": 0.036543000000000006
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 8606750,
+          "output_B": 4197271,
+          "enc_s": 0.013076,
+          "dec_s": 0.0046171
+        },
+        "native": {
+          "input_B": 8606750,
+          "output_B": 4748705,
+          "enc_s": 0.0135891,
+          "dec_s": 0.00589005
+        }
+      },
+      "capture": {
+        "tiles": 10725,
+        "streams": 6170,
+        "input_B": 8606750,
+        "dictionary_with_headers_B": 707603,
+        "dict": 31,
+        "plane": 2020,
+        "d10_low": 354,
+        "d10_high": 354,
+        "split_high": 2088,
+        "mask": 1323
+      }
+    },
+    "ts_gas_f32": {
+      "group": "BLIND10",
+      "dtype": "f32",
+      "dims": [
+        76863200
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 307452800,
+          "output_B": 110663525,
+          "tiles": 9383,
+          "bp_tried": 3257,
+          "d10_tried": 3424,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 2355,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.26173575,
+          "dec_s": 0.0380355
+        },
+        "zstd_off": {
+          "input_B": 307452800,
+          "output_B": 108639575,
+          "tiles": 9383,
+          "bp_tried": 2462,
+          "d10_tried": 3424,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 2355,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.26545035,
+          "dec_s": 0.03261185
+        },
+        "native_on": {
+          "input_B": 307452800,
+          "output_B": 110663525,
+          "tiles": 9383,
+          "bp_tried": 1,
+          "d10_tried": 2356,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 2355,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.15901255,
+          "dec_s": 0.033431550000000004
+        },
+        "zstd_on": {
+          "input_B": 307452800,
+          "output_B": 108639575,
+          "tiles": 9383,
+          "bp_tried": 1,
+          "d10_tried": 2377,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 2355,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.20268345,
+          "dec_s": 0.04684335
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 104541635,
+          "output_B": 46402376,
+          "enc_s": 0.0934977,
+          "dec_s": 0.040589
+        },
+        "zstd": {
+          "input_B": 104541635,
+          "output_B": 44699861,
+          "enc_s": 0.12741485,
+          "dec_s": 0.04073335
+        }
+      },
+      "capture": {
+        "tiles": 9383,
+        "streams": 15977,
+        "input_B": 104541635,
+        "dictionary_with_headers_B": 7878888,
+        "dict": 0,
+        "plane": 0,
+        "d10_low": 2356,
+        "d10_high": 2356,
+        "split_high": 9382,
+        "mask": 1883
+      }
+    },
+    "phone_gyro_f64": {
+      "group": "BLIND10",
+      "dtype": "f64",
+      "dims": [
+        13932632,
+        3
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 334383168,
+          "output_B": 149858096,
+          "tiles": 5103,
+          "bp_tried": 3610,
+          "d10_tried": 1025,
+          "f32_tried": 0,
+          "bp_won": 66,
+          "d10_won": 1025,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.28763574999999997,
+          "dec_s": 0.03020345
+        },
+        "native_on": {
+          "input_B": 334383168,
+          "output_B": 150437224,
+          "tiles": 5103,
+          "bp_tried": 76,
+          "d10_tried": 1025,
+          "f32_tried": 0,
+          "bp_won": 53,
+          "d10_won": 1025,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.17160205,
+          "dec_s": 0.025936050000000002
+        },
+        "zstd_on": {
+          "input_B": 334383168,
+          "output_B": 149865544,
+          "tiles": 5103,
+          "bp_tried": 76,
+          "d10_tried": 1025,
+          "f32_tried": 0,
+          "bp_won": 60,
+          "d10_won": 1025,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.20304309999999998,
+          "dec_s": 0.031876550000000003
+        },
+        "native_off": {
+          "input_B": 334383168,
+          "output_B": 150437224,
+          "tiles": 5103,
+          "bp_tried": 3600,
+          "d10_tried": 1025,
+          "f32_tried": 0,
+          "bp_won": 53,
+          "d10_won": 1025,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.2678089,
+          "dec_s": 0.02757865
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 62737746,
+          "output_B": 32686980,
+          "enc_s": 0.0486192,
+          "dec_s": 0.015030950000000001
+        },
+        "native": {
+          "input_B": 62737746,
+          "output_B": 33070067,
+          "enc_s": 0.0266425,
+          "dec_s": 0.0105831
+        }
+      },
+      "capture": {
+        "tiles": 5103,
+        "streams": 8432,
+        "input_B": 62737746,
+        "dictionary_with_headers_B": 4180881,
+        "dict": 383,
+        "plane": 393,
+        "d10_low": 1025,
+        "d10_high": 1025,
+        "split_high": 5103,
+        "mask": 503
+      }
+    },
+    "solar_wind_f32": {
+      "group": "BLIND10",
+      "dtype": "f32",
+      "dims": [
+        7571081,
+        14
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 423980536,
+          "output_B": 126534842,
+          "tiles": 12950,
+          "bp_tried": 5,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 1,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.1358912,
+          "dec_s": 0.043171799999999996
+        },
+        "zstd_on": {
+          "input_B": 423980536,
+          "output_B": 130267261,
+          "tiles": 12950,
+          "bp_tried": 8,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 1,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.21525165000000002,
+          "dec_s": 0.06234434999999999
+        },
+        "native_off": {
+          "input_B": 423980536,
+          "output_B": 126534842,
+          "tiles": 12950,
+          "bp_tried": 412,
+          "d10_tried": 1643,
+          "f32_tried": 0,
+          "bp_won": 1,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.18727,
+          "dec_s": 0.0439043
+        },
+        "zstd_off": {
+          "input_B": 423980536,
+          "output_B": 130266858,
+          "tiles": 12950,
+          "bp_tried": 495,
+          "d10_tried": 1643,
+          "f32_tried": 0,
+          "bp_won": 3,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.25106405,
+          "dec_s": 0.0575232
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 106049992,
+          "output_B": 52145187,
+          "enc_s": 0.0583635,
+          "dec_s": 0.01932035
+        },
+        "zstd": {
+          "input_B": 106049992,
+          "output_B": 55877761,
+          "enc_s": 0.08893575000000001,
+          "dec_s": 0.03023765
+        }
+      },
+      "capture": {
+        "tiles": 12950,
+        "streams": 12958,
+        "input_B": 106049992,
+        "dictionary_with_headers_B": 3775,
+        "dict": 1,
+        "plane": 4,
+        "d10_low": 1,
+        "d10_high": 1,
+        "split_high": 12950,
+        "mask": 1
+      }
+    },
+    "acs_wht_f32": {
+      "group": "BLIND10",
+      "dtype": "f32",
+      "dims": [
+        7500,
+        7500
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 225000000,
+          "output_B": 134286552,
+          "tiles": 6962,
+          "bp_tried": 3105,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 207,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.16884890000000002,
+          "dec_s": 0.0316162
+        },
+        "native_off": {
+          "input_B": 225000000,
+          "output_B": 133468287,
+          "tiles": 6962,
+          "bp_tried": 6033,
+          "d10_tried": 9,
+          "f32_tried": 0,
+          "bp_won": 222,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.18178614999999998,
+          "dec_s": 0.0249743
+        },
+        "zstd_off": {
+          "input_B": 225000000,
+          "output_B": 134263360,
+          "tiles": 6962,
+          "bp_tried": 6033,
+          "d10_tried": 9,
+          "f32_tried": 0,
+          "bp_won": 327,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.20898945,
+          "dec_s": 0.02876075
+        },
+        "native_on": {
+          "input_B": 225000000,
+          "output_B": 133472442,
+          "tiles": 6962,
+          "bp_tried": 2468,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 143,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.13254425,
+          "dec_s": 0.022754749999999997
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 55100899,
+          "output_B": 30055817,
+          "enc_s": 0.07969514999999999,
+          "dec_s": 0.026725899999999997
+        },
+        "native": {
+          "input_B": 55100899,
+          "output_B": 29335052,
+          "enc_s": 0.0308563,
+          "dec_s": 0.01505675
+        }
+      },
+      "capture": {
+        "tiles": 6962,
+        "streams": 7369,
+        "input_B": 55100899,
+        "dictionary_with_headers_B": 366,
+        "dict": 0,
+        "plane": 1058,
+        "d10_low": 1,
+        "d10_high": 1,
+        "split_high": 6040,
+        "mask": 269
+      }
+    },
+    "hdr_night_f32": {
+      "group": "BLIND10",
+      "dtype": "f32",
+      "dims": [
+        8192,
+        16384
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 536870912,
+          "output_B": 137564354,
+          "tiles": 16384,
+          "bp_tried": 0,
+          "d10_tried": 13340,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 3497,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.28325279999999997,
+          "dec_s": 0.0456854
+        },
+        "zstd_off": {
+          "input_B": 536870912,
+          "output_B": 137299325,
+          "tiles": 16384,
+          "bp_tried": 0,
+          "d10_tried": 13117,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 3580,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.39201015,
+          "dec_s": 0.057938100000000006
+        },
+        "native_on": {
+          "input_B": 536870912,
+          "output_B": 137565510,
+          "tiles": 16384,
+          "bp_tried": 0,
+          "d10_tried": 3841,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 3452,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.2261958,
+          "dec_s": 0.05292075
+        },
+        "zstd_on": {
+          "input_B": 536870912,
+          "output_B": 137299658,
+          "tiles": 16384,
+          "bp_tried": 0,
+          "d10_tried": 3987,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 3564,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.26505775,
+          "dec_s": 0.05231115
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 211906515,
+          "output_B": 99689344,
+          "enc_s": 0.0775331,
+          "dec_s": 0.0323759
+        },
+        "zstd": {
+          "input_B": 211906515,
+          "output_B": 100918482,
+          "enc_s": 0.12377954999999999,
+          "dec_s": 0.0408168
+        }
+      },
+      "capture": {
+        "tiles": 16384,
+        "streams": 30409,
+        "input_B": 211906515,
+        "dictionary_with_headers_B": 5046291,
+        "dict": 2549,
+        "plane": 0,
+        "d10_low": 3841,
+        "d10_high": 3841,
+        "split_high": 16384,
+        "mask": 3794
+      }
+    },
+    "astro_pt_f64": {
+      "group": "BLIND10",
+      "dtype": "f64",
+      "dims": [
+        512,
+        256,
+        640
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 671088640,
+          "output_B": 424907619,
+          "tiles": 10240,
+          "bp_tried": 9962,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 44,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.40531174999999997,
+          "dec_s": 0.0663462
+        },
+        "native_on": {
+          "input_B": 671088640,
+          "output_B": 427209257,
+          "tiles": 10240,
+          "bp_tried": 135,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.32580865000000003,
+          "dec_s": 0.06324995
+        },
+        "zstd_on": {
+          "input_B": 671088640,
+          "output_B": 424932068,
+          "tiles": 10240,
+          "bp_tried": 142,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 2,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.3164409,
+          "dec_s": 0.0656025
+        },
+        "native_off": {
+          "input_B": 671088640,
+          "output_B": 427209257,
+          "tiles": 10240,
+          "bp_tried": 10080,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.3728594,
+          "dec_s": 0.06330559999999999
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 83935232,
+          "output_B": 28884740,
+          "enc_s": 0.0516653,
+          "dec_s": 0.0180441
+        },
+        "native": {
+          "input_B": 83935232,
+          "output_B": 31167422,
+          "enc_s": 0.030669500000000002,
+          "dec_s": 0.014232
+        }
+      },
+      "capture": {
+        "tiles": 10240,
+        "streams": 10246,
+        "input_B": 83935232,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 6,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 10240,
+        "mask": 0
+      }
+    },
+    "nyc_taxi2015_f64": {
+      "group": "BLIND10",
+      "dtype": "f64",
+      "dims": [
+        12748986,
+        7
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 713943216,
+          "output_B": 159092564,
+          "tiles": 10899,
+          "bp_tried": 6228,
+          "d10_tried": 56,
+          "f32_tried": 1557,
+          "bp_won": 6228,
+          "d10_won": 53,
+          "f32_won": 25,
+          "raw": 0,
+          "enc_s": 0.4538306,
+          "dec_s": 0.10092695
+        },
+        "zstd_on": {
+          "input_B": 713943216,
+          "output_B": 178812329,
+          "tiles": 10899,
+          "bp_tried": 6228,
+          "d10_tried": 56,
+          "f32_tried": 1557,
+          "bp_won": 6228,
+          "d10_won": 56,
+          "f32_won": 1,
+          "raw": 0,
+          "enc_s": 0.566064,
+          "dec_s": 0.09636275
+        },
+        "native_off": {
+          "input_B": 713943216,
+          "output_B": 159092564,
+          "tiles": 10899,
+          "bp_tried": 6228,
+          "d10_tried": 2756,
+          "f32_tried": 1557,
+          "bp_won": 6228,
+          "d10_won": 53,
+          "f32_won": 25,
+          "raw": 0,
+          "enc_s": 0.4511714,
+          "dec_s": 0.09671450000000001
+        },
+        "zstd_off": {
+          "input_B": 713943216,
+          "output_B": 178812329,
+          "tiles": 10899,
+          "bp_tried": 6228,
+          "d10_tried": 2756,
+          "f32_tried": 1557,
+          "bp_won": 6228,
+          "d10_won": 56,
+          "f32_won": 1,
+          "raw": 0,
+          "enc_s": 0.5581533000000001,
+          "dec_s": 0.0956327
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 523175370,
+          "output_B": 133923927,
+          "enc_s": 0.19775465,
+          "dec_s": 0.10399585
+        },
+        "zstd": {
+          "input_B": 523175370,
+          "output_B": 156229657,
+          "enc_s": 0.28282430000000003,
+          "dec_s": 0.0981338
+        }
+      },
+      "capture": {
+        "tiles": 10899,
+        "streams": 63894,
+        "input_B": 523175370,
+        "dictionary_with_headers_B": 1911966,
+        "dict": 1502,
+        "plane": 49824,
+        "d10_low": 56,
+        "d10_high": 56,
+        "split_high": 12456,
+        "mask": 0
+      }
+    },
+    "spain_gas_price_f64": {
+      "group": "BLIND10",
+      "dtype": "f64",
+      "dims": [
+        36942486,
+        3
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 886619664,
+          "output_B": 95076223,
+          "tiles": 13530,
+          "bp_tried": 0,
+          "d10_tried": 330,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 264,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.2152984,
+          "dec_s": 0.054569599999999996
+        },
+        "native_off": {
+          "input_B": 886619664,
+          "output_B": 95460779,
+          "tiles": 13530,
+          "bp_tried": 0,
+          "d10_tried": 9542,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 84,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.25774094999999997,
+          "dec_s": 0.051401
+        },
+        "zstd_off": {
+          "input_B": 886619664,
+          "output_B": 95068211,
+          "tiles": 13530,
+          "bp_tried": 0,
+          "d10_tried": 9205,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 335,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.29211915,
+          "dec_s": 0.05320205
+        },
+        "native_on": {
+          "input_B": 886619664,
+          "output_B": 95460849,
+          "tiles": 13530,
+          "bp_tried": 0,
+          "d10_tried": 525,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 80,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.18788235,
+          "dec_s": 0.0504719
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 98053644,
+          "output_B": 53624870,
+          "enc_s": 0.0646818,
+          "dec_s": 0.01848435
+        },
+        "native": {
+          "input_B": 98053644,
+          "output_B": 54122269,
+          "enc_s": 0.035444699999999996,
+          "dec_s": 0.015792
+        }
+      },
+      "capture": {
+        "tiles": 13530,
+        "streams": 19315,
+        "input_B": 98053644,
+        "dictionary_with_headers_B": 2700419,
+        "dict": 1545,
+        "plane": 0,
+        "d10_low": 525,
+        "d10_high": 525,
+        "split_high": 12261,
+        "mask": 4459
+      }
+    },
+    "db_arade4_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        9888775
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 79110200,
+          "output_B": 28014478,
+          "tiles": 1208,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0260943,
+          "dec_s": 0.0052748
+        },
+        "zstd_off": {
+          "input_B": 79110200,
+          "output_B": 28361832,
+          "tiles": 1208,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.02917145,
+          "dec_s": 0.00584095
+        },
+        "native_on": {
+          "input_B": 79110200,
+          "output_B": 28014478,
+          "tiles": 1208,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.02622255,
+          "dec_s": 0.00502235
+        },
+        "zstd_on": {
+          "input_B": 79110200,
+          "output_B": 28361832,
+          "tiles": 1208,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.03037045,
+          "dec_s": 0.00588695
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 9888775,
+          "output_B": 4693465,
+          "enc_s": 0.004224749999999999,
+          "dec_s": 0.0016952
+        },
+        "zstd": {
+          "input_B": 9888775,
+          "output_B": 5040819,
+          "enc_s": 0.0089405,
+          "dec_s": 0.0026156
+        }
+      },
+      "capture": {
+        "tiles": 1208,
+        "streams": 1208,
+        "input_B": 9888775,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 0,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 1208,
+        "mask": 0
+      }
+    },
+    "db_cms1_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        9287876
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 74303008,
+          "output_B": 29184972,
+          "tiles": 1134,
+          "bp_tried": 1133,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 99,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0587513,
+          "dec_s": 0.007333849999999999
+        },
+        "native_on": {
+          "input_B": 74303008,
+          "output_B": 29343881,
+          "tiles": 1134,
+          "bp_tried": 102,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 79,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.03281375,
+          "dec_s": 0.00685235
+        },
+        "zstd_on": {
+          "input_B": 74303008,
+          "output_B": 29189613,
+          "tiles": 1134,
+          "bp_tried": 102,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 94,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.03498665,
+          "dec_s": 0.00712065
+        },
+        "native_off": {
+          "input_B": 74303008,
+          "output_B": 29343773,
+          "tiles": 1134,
+          "bp_tried": 1133,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 81,
+          "d10_won": 1,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.06050585,
+          "dec_s": 0.0065661
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 10202382,
+          "output_B": 6011605,
+          "enc_s": 0.0096738,
+          "dec_s": 0.00325525
+        },
+        "native": {
+          "input_B": 10202382,
+          "output_B": 6162950,
+          "enc_s": 0.00736875,
+          "dec_s": 0.0025851
+        }
+      },
+      "capture": {
+        "tiles": 1134,
+        "streams": 2908,
+        "input_B": 10202382,
+        "dictionary_with_headers_B": 7562,
+        "dict": 0,
+        "plane": 721,
+        "d10_low": 1,
+        "d10_high": 1,
+        "split_high": 1134,
+        "mask": 1051
+      }
+    },
+    "db_cms9_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        9287876
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 74303008,
+          "output_B": 10547014,
+          "tiles": 1134,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 1133,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 17,
+          "raw": 0,
+          "enc_s": 0.0459912,
+          "dec_s": 0.004618199999999999
+        },
+        "zstd_on": {
+          "input_B": 74303008,
+          "output_B": 10848173,
+          "tiles": 1134,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 1133,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 19,
+          "raw": 0,
+          "enc_s": 0.05348795,
+          "dec_s": 0.0057074
+        },
+        "native_off": {
+          "input_B": 74303008,
+          "output_B": 10547014,
+          "tiles": 1134,
+          "bp_tried": 0,
+          "d10_tried": 891,
+          "f32_tried": 1133,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 17,
+          "raw": 0,
+          "enc_s": 0.0545811,
+          "dec_s": 0.0049131999999999995
+        },
+        "zstd_off": {
+          "input_B": 74303008,
+          "output_B": 10848173,
+          "tiles": 1134,
+          "bp_tried": 0,
+          "d10_tried": 891,
+          "f32_tried": 1133,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 19,
+          "raw": 0,
+          "enc_s": 0.059055449999999995,
+          "dec_s": 0.0051415
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 55694488,
+          "output_B": 21117362,
+          "enc_s": 0.02015855,
+          "dec_s": 0.00914505
+        },
+        "zstd": {
+          "input_B": 55694488,
+          "output_B": 21795001,
+          "enc_s": 0.026117599999999998,
+          "dec_s": 0.0095
+        }
+      },
+      "capture": {
+        "tiles": 1134,
+        "streams": 6800,
+        "input_B": 55694488,
+        "dictionary_with_headers_B": 2025,
+        "dict": 1,
+        "plane": 4532,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 2267,
+        "mask": 0
+      }
+    },
+    "db_cms25_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        9287876
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 74303008,
+          "output_B": 44182538,
+          "tiles": 1134,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.035069,
+          "dec_s": 0.00557075
+        },
+        "native_off": {
+          "input_B": 74303008,
+          "output_B": 44059309,
+          "tiles": 1134,
+          "bp_tried": 1134,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.046751,
+          "dec_s": 0.0054739
+        },
+        "zstd_off": {
+          "input_B": 74303008,
+          "output_B": 44182538,
+          "tiles": 1134,
+          "bp_tried": 1134,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.049240900000000004,
+          "dec_s": 0.00606395
+        },
+        "native_on": {
+          "input_B": 74303008,
+          "output_B": 44059309,
+          "tiles": 1134,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.030923100000000002,
+          "dec_s": 0.0052192
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 9273727,
+          "output_B": 5116328,
+          "enc_s": 0.0070009,
+          "dec_s": 0.0022356499999999996
+        },
+        "native": {
+          "input_B": 9273727,
+          "output_B": 4993099,
+          "enc_s": 0.0035804499999999998,
+          "dec_s": 0.0015069
+        }
+      },
+      "capture": {
+        "tiles": 1134,
+        "streams": 1146,
+        "input_B": 9273727,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 0,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 1134,
+        "mask": 12
+      }
+    },
+    "db_gov10_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        11387079
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 91096632,
+          "output_B": 30689021,
+          "tiles": 1391,
+          "bp_tried": 3,
+          "d10_tried": 1,
+          "f32_tried": 1,
+          "bp_won": 3,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0342578,
+          "dec_s": 0.005986
+        },
+        "zstd_off": {
+          "input_B": 91096632,
+          "output_B": 30959370,
+          "tiles": 1391,
+          "bp_tried": 3,
+          "d10_tried": 1,
+          "f32_tried": 1,
+          "bp_won": 3,
+          "d10_won": 0,
+          "f32_won": 1,
+          "raw": 0,
+          "enc_s": 0.0372279,
+          "dec_s": 0.007033
+        },
+        "native_on": {
+          "input_B": 91096632,
+          "output_B": 30689021,
+          "tiles": 1391,
+          "bp_tried": 3,
+          "d10_tried": 0,
+          "f32_tried": 1,
+          "bp_won": 3,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0337502,
+          "dec_s": 0.00669385
+        },
+        "zstd_on": {
+          "input_B": 91096632,
+          "output_B": 30959370,
+          "tiles": 1391,
+          "bp_tried": 3,
+          "d10_tried": 0,
+          "f32_tried": 1,
+          "bp_won": 3,
+          "d10_won": 0,
+          "f32_won": 1,
+          "raw": 0,
+          "enc_s": 0.03783265,
+          "dec_s": 0.00681555
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 10913769,
+          "output_B": 4541894,
+          "enc_s": 0.0048344,
+          "dec_s": 0.0022259000000000003
+        },
+        "zstd": {
+          "input_B": 10913769,
+          "output_B": 4811325,
+          "enc_s": 0.008806350000000001,
+          "dec_s": 0.0027172000000000003
+        }
+      },
+      "capture": {
+        "tiles": 1391,
+        "streams": 2104,
+        "input_B": 10913769,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 27,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 1392,
+        "mask": 685
+      }
+    },
+    "db_rent_c99_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        399545
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 3196360,
+          "output_B": 2811307,
+          "tiles": 49,
+          "bp_tried": 49,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 46,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0038233499999999997,
+          "dec_s": 0.0007825
+        },
+        "native_on": {
+          "input_B": 3196360,
+          "output_B": 2810948,
+          "tiles": 49,
+          "bp_tried": 49,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 40,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.00356575,
+          "dec_s": 0.00073385
+        },
+        "zstd_on": {
+          "input_B": 3196360,
+          "output_B": 2811730,
+          "tiles": 49,
+          "bp_tried": 49,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 44,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.00378895,
+          "dec_s": 0.00072205
+        },
+        "native_off": {
+          "input_B": 3196360,
+          "output_B": 2810948,
+          "tiles": 49,
+          "bp_tried": 49,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 40,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0038379,
+          "dec_s": 0.0007096
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 1220234,
+          "output_B": 750997,
+          "enc_s": 0.0012746,
+          "dec_s": 0.0002785
+        },
+        "native": {
+          "input_B": 1220234,
+          "output_B": 751852,
+          "enc_s": 0.00096075,
+          "dec_s": 0.0003635
+        }
+      },
+      "capture": {
+        "tiles": 49,
+        "streams": 155,
+        "input_B": 1220234,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 104,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 49,
+        "mask": 2
+      }
+    },
+    "db_food_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        5216593
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 41732744,
+          "output_B": 16379095,
+          "tiles": 637,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 567,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0263935,
+          "dec_s": 0.00284175
+        },
+        "zstd_on": {
+          "input_B": 41732744,
+          "output_B": 16393221,
+          "tiles": 637,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 567,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.03315155,
+          "dec_s": 0.00319925
+        },
+        "native_off": {
+          "input_B": 41732744,
+          "output_B": 16379095,
+          "tiles": 637,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 567,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0259011,
+          "dec_s": 0.00311775
+        },
+        "zstd_off": {
+          "input_B": 41732744,
+          "output_B": 16393221,
+          "tiles": 637,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 567,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0339906,
+          "dec_s": 0.003265
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 22683285,
+          "output_B": 12199177,
+          "enc_s": 0.010750699999999998,
+          "dec_s": 0.00409415
+        },
+        "zstd": {
+          "input_B": 22683285,
+          "output_B": 12053943,
+          "enc_s": 0.0182253,
+          "dec_s": 0.0053948
+        }
+      },
+      "capture": {
+        "tiles": 637,
+        "streams": 2770,
+        "input_B": 22683285,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 1566,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 1204,
+        "mask": 0
+      }
+    },
+    "db_corp_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        741723
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 5933784,
+          "output_B": 1793474,
+          "tiles": 91,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 91,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 27,
+          "raw": 0,
+          "enc_s": 0.0056123,
+          "dec_s": 0.0011080999999999999
+        },
+        "native_off": {
+          "input_B": 5933784,
+          "output_B": 1778490,
+          "tiles": 91,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 91,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 48,
+          "raw": 0,
+          "enc_s": 0.0053859,
+          "dec_s": 0.0010852
+        },
+        "zstd_off": {
+          "input_B": 5933784,
+          "output_B": 1793474,
+          "tiles": 91,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 91,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 27,
+          "raw": 0,
+          "enc_s": 0.00628645,
+          "dec_s": 0.0013035
+        },
+        "native_on": {
+          "input_B": 5933784,
+          "output_B": 1778490,
+          "tiles": 91,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 91,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 48,
+          "raw": 0,
+          "enc_s": 0.005020800000000001,
+          "dec_s": 0.00114395
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 3667655,
+          "output_B": 1995859,
+          "enc_s": 0.00256115,
+          "dec_s": 0.00070125
+        },
+        "native": {
+          "input_B": 3667655,
+          "output_B": 1963938,
+          "enc_s": 0.00135955,
+          "dec_s": 0.0006598
+        }
+      },
+      "capture": {
+        "tiles": 91,
+        "streams": 450,
+        "input_B": 3667655,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 268,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 182,
+        "mask": 0
+      }
+    },
+    "db_citymax_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        912657
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 7301256,
+          "output_B": 4856967,
+          "tiles": 112,
+          "bp_tried": 112,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 6,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0054311,
+          "dec_s": 0.0009523
+        },
+        "zstd_off": {
+          "input_B": 7301256,
+          "output_B": 4866857,
+          "tiles": 112,
+          "bp_tried": 112,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 9,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.006944850000000001,
+          "dec_s": 0.0011469499999999999
+        },
+        "native_on": {
+          "input_B": 7301256,
+          "output_B": 4857340,
+          "tiles": 112,
+          "bp_tried": 9,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 4,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.00432135,
+          "dec_s": 0.00109995
+        },
+        "zstd_on": {
+          "input_B": 7301256,
+          "output_B": 4867141,
+          "tiles": 112,
+          "bp_tried": 9,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 8,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0048438,
+          "dec_s": 0.00111325
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 1101073,
+          "output_B": 606121,
+          "enc_s": 0.0006748500000000001,
+          "dec_s": 0.0002525
+        },
+        "zstd": {
+          "input_B": 1101073,
+          "output_B": 616708,
+          "enc_s": 0.0008516999999999999,
+          "dec_s": 0.00018965
+        }
+      },
+      "capture": {
+        "tiles": 112,
+        "streams": 135,
+        "input_B": 1101073,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 23,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 112,
+        "mask": 0
+      }
+    },
+    "db_euro2016_f64": {
+      "group": "DB_CLEAN",
+      "dtype": "f64",
+      "dims": [
+        1943450
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 15547600,
+          "output_B": 7261436,
+          "tiles": 238,
+          "bp_tried": 238,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 238,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.011055800000000001,
+          "dec_s": 0.00201055
+        },
+        "native_on": {
+          "input_B": 15547600,
+          "output_B": 7180787,
+          "tiles": 238,
+          "bp_tried": 238,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 238,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.010391250000000001,
+          "dec_s": 0.00175985
+        },
+        "zstd_on": {
+          "input_B": 15547600,
+          "output_B": 7261436,
+          "tiles": 238,
+          "bp_tried": 238,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 238,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0112683,
+          "dec_s": 0.00246625
+        },
+        "native_off": {
+          "input_B": 15547600,
+          "output_B": 7180787,
+          "tiles": 238,
+          "bp_tried": 238,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 238,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.01014395,
+          "dec_s": 0.00178445
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 7749086,
+          "output_B": 4655345,
+          "enc_s": 0.0052828,
+          "dec_s": 0.00160465
+        },
+        "native": {
+          "input_B": 7749086,
+          "output_B": 4521320,
+          "enc_s": 0.00428485,
+          "dec_s": 0.0014658499999999999
+        }
+      },
+      "capture": {
+        "tiles": 238,
+        "streams": 1734,
+        "input_B": 7749086,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 1258,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 238,
+        "mask": 238
+      }
+    },
+    "sci_exaalt_xx_f32": {
+      "group": "SCI",
+      "dtype": "f32",
+      "dims": [
+        2869440
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 11477760,
+          "output_B": 9084211,
+          "tiles": 351,
+          "bp_tried": 47,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 29,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0068887,
+          "dec_s": 0.0012786
+        },
+        "zstd_on": {
+          "input_B": 11477760,
+          "output_B": 9086421,
+          "tiles": 351,
+          "bp_tried": 46,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 29,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0072118,
+          "dec_s": 0.001422
+        },
+        "native_off": {
+          "input_B": 11477760,
+          "output_B": 9084211,
+          "tiles": 351,
+          "bp_tried": 351,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 29,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.00810785,
+          "dec_s": 0.0013741500000000002
+        },
+        "zstd_off": {
+          "input_B": 11477760,
+          "output_B": 9086421,
+          "tiles": 351,
+          "bp_tried": 351,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 29,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.01015395,
+          "dec_s": 0.00127205
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 3107008,
+          "output_B": 1845887,
+          "enc_s": 0.000944,
+          "dec_s": 0.0004712
+        },
+        "zstd": {
+          "input_B": 3107008,
+          "output_B": 1856090,
+          "enc_s": 0.0014402500000000001,
+          "dec_s": 0.00044725
+        }
+      },
+      "capture": {
+        "tiles": 351,
+        "streams": 380,
+        "input_B": 3107008,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 29,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 351,
+        "mask": 0
+      }
+    },
+    "sci_exaalt_zz_f32": {
+      "group": "SCI",
+      "dtype": "f32",
+      "dims": [
+        2869440
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 11477760,
+          "output_B": 9011745,
+          "tiles": 351,
+          "bp_tried": 87,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 63,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.00784755,
+          "dec_s": 0.0012222499999999998
+        },
+        "native_off": {
+          "input_B": 11477760,
+          "output_B": 8989326,
+          "tiles": 351,
+          "bp_tried": 351,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 63,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.008437199999999999,
+          "dec_s": 0.0015008
+        },
+        "zstd_off": {
+          "input_B": 11477760,
+          "output_B": 9011745,
+          "tiles": 351,
+          "bp_tried": 351,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 63,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.009793099999999999,
+          "dec_s": 0.0012986999999999999
+        },
+        "native_on": {
+          "input_B": 11477760,
+          "output_B": 8989326,
+          "tiles": 351,
+          "bp_tried": 87,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 63,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0070163,
+          "dec_s": 0.00125055
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 3385536,
+          "output_B": 1884440,
+          "enc_s": 0.0017511,
+          "dec_s": 0.0005356499999999999
+        },
+        "native": {
+          "input_B": 3385536,
+          "output_B": 1855992,
+          "enc_s": 0.00116275,
+          "dec_s": 0.0005222499999999999
+        }
+      },
+      "capture": {
+        "tiles": 351,
+        "streams": 414,
+        "input_B": 3385536,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 63,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 351,
+        "mask": 0
+      }
+    },
+    "sci_qmcpack_einspline_f32": {
+      "group": "SCI",
+      "dtype": "f32",
+      "dims": [
+        7935,
+        69,
+        288
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 630737280,
+          "output_B": 462546357,
+          "tiles": 22320,
+          "bp_tried": 22320,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 1,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.8756515,
+          "dec_s": 0.07014414999999999
+        },
+        "zstd_off": {
+          "input_B": 630737280,
+          "output_B": 466250003,
+          "tiles": 22320,
+          "bp_tried": 22320,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 276,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.95992575,
+          "dec_s": 0.0835997
+        },
+        "native_on": {
+          "input_B": 630737280,
+          "output_B": 462546357,
+          "tiles": 22320,
+          "bp_tried": 1492,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 1,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.7974668,
+          "dec_s": 0.0703413
+        },
+        "zstd_on": {
+          "input_B": 630737280,
+          "output_B": 466285943,
+          "tiles": 22320,
+          "bp_tried": 1971,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 11,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.8853015,
+          "dec_s": 0.08682665
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 157689440,
+          "output_B": 73936318,
+          "enc_s": 0.057259950000000004,
+          "dec_s": 0.024784849999999997
+        },
+        "zstd": {
+          "input_B": 157689440,
+          "output_B": 77677971,
+          "enc_s": 0.1272167,
+          "dec_s": 0.03863515
+        }
+      },
+      "capture": {
+        "tiles": 22320,
+        "streams": 22322,
+        "input_B": 157689440,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 2,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 22320,
+        "mask": 0
+      }
+    },
+    "blind3_db_eixo_f64": {
+      "group": "BLIND_V3_DB",
+      "dtype": "f64",
+      "dims": [
+        7505003
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 60040024,
+          "output_B": 14799959,
+          "tiles": 917,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 917,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 166,
+          "raw": 0,
+          "enc_s": 0.04234335,
+          "dec_s": 0.0052146499999999995
+        },
+        "native_on": {
+          "input_B": 60040024,
+          "output_B": 14594321,
+          "tiles": 917,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 917,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 37,
+          "raw": 0,
+          "enc_s": 0.02820835,
+          "dec_s": 0.0046751499999999994
+        },
+        "zstd_on": {
+          "input_B": 60040024,
+          "output_B": 14838911,
+          "tiles": 917,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 917,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 85,
+          "raw": 0,
+          "enc_s": 0.03655385,
+          "dec_s": 0.0060464
+        },
+        "native_off": {
+          "input_B": 60040024,
+          "output_B": 14594321,
+          "tiles": 917,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 917,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 37,
+          "raw": 0,
+          "enc_s": 0.033532,
+          "dec_s": 0.0046598
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 20875478,
+          "output_B": 10040277,
+          "enc_s": 0.01962915,
+          "dec_s": 0.00643165
+        },
+        "native": {
+          "input_B": 20875478,
+          "output_B": 9689668,
+          "enc_s": 0.0116282,
+          "dec_s": 0.00466545
+        }
+      },
+      "capture": {
+        "tiles": 917,
+        "streams": 2550,
+        "input_B": 20875478,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 716,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 1834,
+        "mask": 0
+      }
+    },
+    "blind3_db_salaries_f64": {
+      "group": "BLIND_V3_DB",
+      "dtype": "f64",
+      "dims": [
+        1173455
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 9387640,
+          "output_B": 8283042,
+          "tiles": 144,
+          "bp_tried": 144,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 45,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.00684975,
+          "dec_s": 0.0014114000000000002
+        },
+        "zstd_on": {
+          "input_B": 9387640,
+          "output_B": 8302424,
+          "tiles": 144,
+          "bp_tried": 144,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 17,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0068513,
+          "dec_s": 0.00127195
+        },
+        "native_off": {
+          "input_B": 9387640,
+          "output_B": 8271003,
+          "tiles": 144,
+          "bp_tried": 144,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 123,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0067415,
+          "dec_s": 0.00139265
+        },
+        "zstd_off": {
+          "input_B": 9387640,
+          "output_B": 8297150,
+          "tiles": 144,
+          "bp_tried": 144,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 62,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0075778500000000006,
+          "dec_s": 0.00119615
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 4236871,
+          "output_B": 2797941,
+          "enc_s": 0.0022737499999999997,
+          "dec_s": 0.0008985499999999999
+        },
+        "zstd": {
+          "input_B": 4236871,
+          "output_B": 2838072,
+          "enc_s": 0.0022261,
+          "dec_s": 0.00070045
+        }
+      },
+      "capture": {
+        "tiles": 144,
+        "streams": 524,
+        "input_B": 4236871,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 380,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 144,
+        "mask": 0
+      }
+    },
+    "blind3_db_taxpayer_f64": {
+      "group": "BLIND_V3_DB",
+      "dtype": "f64",
+      "dims": [
+        9153272
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 73226176,
+          "output_B": 45685504,
+          "tiles": 1118,
+          "bp_tried": 12,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 7,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.03482665,
+          "dec_s": 0.00580605
+        },
+        "native_off": {
+          "input_B": 73226176,
+          "output_B": 45322566,
+          "tiles": 1118,
+          "bp_tried": 1118,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.06267824999999999,
+          "dec_s": 0.005694599999999999
+        },
+        "zstd_off": {
+          "input_B": 73226176,
+          "output_B": 45684211,
+          "tiles": 1118,
+          "bp_tried": 1118,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 9,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0644702,
+          "dec_s": 0.0059945499999999995
+        },
+        "native_on": {
+          "input_B": 73226176,
+          "output_B": 45322566,
+          "tiles": 1118,
+          "bp_tried": 12,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.030870250000000002,
+          "dec_s": 0.0052739
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 9339920,
+          "output_B": 4442213,
+          "enc_s": 0.0070393999999999995,
+          "dec_s": 0.00227735
+        },
+        "native": {
+          "input_B": 9339920,
+          "output_B": 4076188,
+          "enc_s": 0.00369045,
+          "dec_s": 0.0015649000000000001
+        }
+      },
+      "capture": {
+        "tiles": 1118,
+        "streams": 1185,
+        "input_B": 9339920,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 29,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 1118,
+        "mask": 38
+      }
+    },
+    "blind3_db_motos_f64": {
+      "group": "BLIND_V3_DB",
+      "dtype": "f64",
+      "dims": [
+        14107171
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 112857368,
+          "output_B": 16011911,
+          "tiles": 1723,
+          "bp_tried": 0,
+          "d10_tried": 1712,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 400,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.041600700000000004,
+          "dec_s": 0.008045900000000002
+        },
+        "zstd_off": {
+          "input_B": 112857368,
+          "output_B": 15738377,
+          "tiles": 1723,
+          "bp_tried": 0,
+          "d10_tried": 1712,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 512,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.046252749999999995,
+          "dec_s": 0.0094256
+        },
+        "native_on": {
+          "input_B": 112857368,
+          "output_B": 16012144,
+          "tiles": 1723,
+          "bp_tried": 0,
+          "d10_tried": 482,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 385,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.03377795,
+          "dec_s": 0.00838345
+        },
+        "zstd_on": {
+          "input_B": 112857368,
+          "output_B": 15743953,
+          "tiles": 1723,
+          "bp_tried": 0,
+          "d10_tried": 490,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 466,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.03592735,
+          "dec_s": 0.009236049999999999
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 12708962,
+          "output_B": 6984761,
+          "enc_s": 0.008255950000000001,
+          "dec_s": 0.0025992
+        },
+        "zstd": {
+          "input_B": 12708962,
+          "output_B": 6712441,
+          "enc_s": 0.011829699999999999,
+          "dec_s": 0.0036418500000000003
+        }
+      },
+      "capture": {
+        "tiles": 1723,
+        "streams": 4410,
+        "input_B": 12708962,
+        "dictionary_with_headers_B": 1956036,
+        "dict": 0,
+        "plane": 0,
+        "d10_low": 482,
+        "d10_high": 482,
+        "split_high": 1723,
+        "mask": 1723
+      }
+    },
+    "blind3_sci_cesm_0_f32": {
+      "group": "BLIND_V3_SCI",
+      "dtype": "f32",
+      "dims": [
+        1800,
+        3600
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 25920000,
+          "output_B": 11879738,
+          "tiles": 841,
+          "bp_tried": 554,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.01681005,
+          "dec_s": 0.00365235
+        },
+        "native_on": {
+          "input_B": 25920000,
+          "output_B": 11932168,
+          "tiles": 841,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.00965545,
+          "dec_s": 0.00333765
+        },
+        "zstd_on": {
+          "input_B": 25920000,
+          "output_B": 11879738,
+          "tiles": 841,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.012367449999999999,
+          "dec_s": 0.00382405
+        },
+        "native_off": {
+          "input_B": 25920000,
+          "output_B": 11932168,
+          "tiles": 841,
+          "bp_tried": 538,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.013243000000000001,
+          "dec_s": 0.00325425
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 5881770,
+          "output_B": 2864008,
+          "enc_s": 0.0052704,
+          "dec_s": 0.001549
+        },
+        "native": {
+          "input_B": 5881770,
+          "output_B": 2916438,
+          "enc_s": 0.00259415,
+          "dec_s": 0.001033
+        }
+      },
+      "capture": {
+        "tiles": 841,
+        "streams": 783,
+        "input_B": 5881770,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 0,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 754,
+        "mask": 29
+      }
+    },
+    "blind3_sci_cesm_1_f32": {
+      "group": "BLIND_V3_SCI",
+      "dtype": "f32",
+      "dims": [
+        1800,
+        3600
+      ],
+      "online": {
+        "native_on": {
+          "input_B": 25920000,
+          "output_B": 14477486,
+          "tiles": 841,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.01151125,
+          "dec_s": 0.0035139999999999998
+        },
+        "zstd_on": {
+          "input_B": 25920000,
+          "output_B": 14405653,
+          "tiles": 841,
+          "bp_tried": 0,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0138516,
+          "dec_s": 0.0039442
+        },
+        "native_off": {
+          "input_B": 25920000,
+          "output_B": 14477486,
+          "tiles": 841,
+          "bp_tried": 679,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0162417,
+          "dec_s": 0.0035210500000000004
+        },
+        "zstd_off": {
+          "input_B": 25920000,
+          "output_B": 14405653,
+          "tiles": 841,
+          "bp_tried": 674,
+          "d10_tried": 1,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.01946205,
+          "dec_s": 0.0039988
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 6480000,
+          "output_B": 3187974,
+          "enc_s": 0.0026598999999999998,
+          "dec_s": 0.0011719999999999999
+        },
+        "zstd": {
+          "input_B": 6480000,
+          "output_B": 3116141,
+          "enc_s": 0.0054905,
+          "dec_s": 0.00157095
+        }
+      },
+      "capture": {
+        "tiles": 841,
+        "streams": 841,
+        "input_B": 6480000,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 0,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 841,
+        "mask": 0
+      }
+    },
+    "blind3_sci_cesm_2_f32": {
+      "group": "BLIND_V3_SCI",
+      "dtype": "f32",
+      "dims": [
+        1800,
+        3600
+      ],
+      "online": {
+        "zstd_on": {
+          "input_B": 25920000,
+          "output_B": 13368929,
+          "tiles": 841,
+          "bp_tried": 3,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.013381500000000001,
+          "dec_s": 0.0038837999999999998
+        },
+        "native_off": {
+          "input_B": 25920000,
+          "output_B": 13439292,
+          "tiles": 841,
+          "bp_tried": 606,
+          "d10_tried": 5,
+          "f32_tried": 0,
+          "bp_won": 1,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0153753,
+          "dec_s": 0.0029502
+        },
+        "zstd_off": {
+          "input_B": 25920000,
+          "output_B": 13368909,
+          "tiles": 841,
+          "bp_tried": 614,
+          "d10_tried": 5,
+          "f32_tried": 0,
+          "bp_won": 1,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.018216000000000003,
+          "dec_s": 0.0039327500000000005
+        },
+        "native_on": {
+          "input_B": 25920000,
+          "output_B": 13439292,
+          "tiles": 841,
+          "bp_tried": 2,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 1,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.010731999999999998,
+          "dec_s": 0.0032457
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 6222318,
+          "output_B": 2965709,
+          "enc_s": 0.0054418999999999995,
+          "dec_s": 0.0018046
+        },
+        "native": {
+          "input_B": 6222318,
+          "output_B": 3036043,
+          "enc_s": 0.0024460999999999997,
+          "dec_s": 0.0011031
+        }
+      },
+      "capture": {
+        "tiles": 841,
+        "streams": 877,
+        "input_B": 6222318,
+        "dictionary_with_headers_B": 0,
+        "dict": 0,
+        "plane": 8,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 827,
+        "mask": 42
+      }
+    },
+    "blind3_sci_copper_d1x_f32": {
+      "group": "BLIND_V3_SCI",
+      "dtype": "f32",
+      "dims": [
+        5423,
+        3137
+      ],
+      "online": {
+        "native_off": {
+          "input_B": 68047804,
+          "output_B": 31307556,
+          "tiles": 2125,
+          "bp_tried": 1190,
+          "d10_tried": 85,
+          "f32_tried": 0,
+          "bp_won": 309,
+          "d10_won": 85,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0522596,
+          "dec_s": 0.00723415
+        },
+        "zstd_off": {
+          "input_B": 68047804,
+          "output_B": 26171774,
+          "tiles": 2125,
+          "bp_tried": 1190,
+          "d10_tried": 85,
+          "f32_tried": 0,
+          "bp_won": 989,
+          "d10_won": 85,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.052338899999999994,
+          "dec_s": 0.0079499
+        },
+        "native_on": {
+          "input_B": 68047804,
+          "output_B": 31310664,
+          "tiles": 2125,
+          "bp_tried": 810,
+          "d10_tried": 85,
+          "f32_tried": 0,
+          "bp_won": 266,
+          "d10_won": 85,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.04295925,
+          "dec_s": 0.0075797
+        },
+        "zstd_on": {
+          "input_B": 68047804,
+          "output_B": 27386439,
+          "tiles": 2125,
+          "bp_tried": 769,
+          "d10_tried": 85,
+          "f32_tried": 0,
+          "bp_won": 356,
+          "d10_won": 85,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.0426559,
+          "dec_s": 0.0069363
+        }
+      },
+      "replay": {
+        "native": {
+          "input_B": 32929659,
+          "output_B": 19096902,
+          "enc_s": 0.01331265,
+          "dec_s": 0.0057071
+        },
+        "zstd": {
+          "input_B": 32929659,
+          "output_B": 13405529,
+          "enc_s": 0.0143085,
+          "dec_s": 0.004739449999999999
+        }
+      },
+      "capture": {
+        "tiles": 2125,
+        "streams": 5549,
+        "input_B": 32929659,
+        "dictionary_with_headers_B": 301643,
+        "dict": 765,
+        "plane": 1620,
+        "d10_low": 85,
+        "d10_high": 85,
+        "split_high": 2125,
+        "mask": 869
+      }
+    },
+    "blind3_sci_copper_d2x_f32": {
+      "group": "BLIND_V3_SCI",
+      "dtype": "f32",
+      "dims": [
+        83,
+        1077290
+      ],
+      "online": {
+        "zstd_off": {
+          "input_B": 357660280,
+          "output_B": 160529329,
+          "tiles": 16834,
+          "bp_tried": 8196,
+          "d10_tried": 2145,
+          "f32_tried": 0,
+          "bp_won": 296,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.17914205,
+          "dec_s": 0.0326618
+        },
+        "native_on": {
+          "input_B": 357660280,
+          "output_B": 164450233,
+          "tiles": 16834,
+          "bp_tried": 122,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.1295249,
+          "dec_s": 0.0328629
+        },
+        "zstd_on": {
+          "input_B": 357660280,
+          "output_B": 160939815,
+          "tiles": 16834,
+          "bp_tried": 111,
+          "d10_tried": 0,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.13402065000000002,
+          "dec_s": 0.0327321
+        },
+        "native_off": {
+          "input_B": 357660280,
+          "output_B": 164450233,
+          "tiles": 16834,
+          "bp_tried": 8762,
+          "d10_tried": 2145,
+          "f32_tried": 0,
+          "bp_won": 0,
+          "d10_won": 0,
+          "f32_won": 0,
+          "raw": 0,
+          "enc_s": 0.1747328,
+          "dec_s": 0.033196100000000006
+        }
+      },
+      "replay": {
+        "zstd": {
+          "input_B": 89991996,
+          "output_B": 38983033,
+          "enc_s": 0.06361605000000001,
+          "dec_s": 0.0192414
+        },
+        "native": {
+          "input_B": 89991996,
+          "output_B": 43021174,
+          "enc_s": 0.04371805,
+          "dec_s": 0.02114215
+        }
+      },
+      "capture": {
+        "tiles": 16834,
+        "streams": 16906,
+        "input_B": 89991996,
+        "dictionary_with_headers_B": 64860,
+        "dict": 72,
+        "plane": 0,
+        "d10_low": 0,
+        "d10_high": 0,
+        "split_high": 16834,
+        "mask": 0
+      }
+    }
+  }
+}

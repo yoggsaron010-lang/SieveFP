@@ -1,0 +1,24 @@
+{
+  "cpu": "AMD Ryzen 7 7745HX with Radeon Graphics",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "logical_cpu": 16,
+  "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+  "compiler": "clang version 22.1.7 (https://github.com/llvm/llvm-project.git a255c1ed36a1d06f79bd2633ba9f8d900153007c)",
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-march=native",
+    "-fopenmp"
+  ],
+  "started": "2026-12-15T18:47:04.175441+08:00",
+  "sha256": {
+    "build\\libzstd_asm_mt.a": "0c4718443fc5b1cb86c4b27cea3fd0d1701d92a8774614f1991cd524be26e3c2",
+    "src\\sievefp_v311\\sieve_bitpack.hpp": "e1bec97811c7368ad81ae57adadfa1116739e672ecbe279b77f0c786e48fa7b0",
+    "src\\sievefp_v311\\sieve_codec.hpp": "280390dab60a86acaca1ab2af3cc13ab7f88dab2daef169b235b327ff923bba7",
+    "src\\sievefp_v311\\sieve_rans.hpp": "dbeff9ba7195e09d1dbb4662cac5388a6e81acb777f888cf92d0c5d334a7c848",
+    "review\\backend\\bench.cpp": "e32fbe8c49611ea9d3c261b5b2c68b2a43b90db9bf94993337ab2813963c2798",
+    "review\\backend\\run.py": "ee6ff1477b8e3980e91280b05b68d701d60e9a2afed6dfb1117f311c4eef017d"
+  },
+  "finished": "2026-12-15T18:50:03.741651+08:00"
+}
